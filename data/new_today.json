@@ -1,5 +1,270 @@
 {
- "generated_at": "2026-11-29T13:26:11+00:00",
- "date": "2026-11-29",
- "jobs": []
+ "generated_at": "2026-11-30T15:30:22+00:00",
+ "date": "2026-11-30",
+ "jobs": [
+  {
+   "id": "state-street-d98bbbfba5b9",
+   "employer": "State Street",
+   "employer_type": "intl_bank",
+   "platform": "workday",
+   "title": "State Street Model Risk Management - Quantitative Analyst - 2027 Summer Internship",
+   "location": "Boston, Massachusetts",
+   "countries": [
+    "US"
+   ],
+   "country_names": [
+    "United States"
+   ],
+   "region": "Rest of world",
+   "family": "Pricing / Quant",
+   "role_level": "high",
+   "score": 62,
+   "score_breakdown": {
+    "role": 50,
+    "geo": 0,
+    "city": 0,
+    "timing": 12
+   },
+   "timing": "summer",
+   "start": "2027",
+   "deadline": "2026-11-30",
+   "deadline_source": "estimée",
+   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Model-Risk-Management---Quantitative-Analyst---2027-Summer-Internship_R-801343",
+   "posted_at": "",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "active": true
+  },
+  {
+   "id": "state-street-a5af3286fe63",
+   "employer": "State Street",
+   "employer_type": "intl_bank",
+   "platform": "workday",
+   "title": "State Street’s Model Risk Management - Quantitative Analyst - 2027 Summer Internship",
+   "location": "Boston, Massachusetts",
+   "countries": [
+    "US"
+   ],
+   "country_names": [
+    "United States"
+   ],
+   "region": "Rest of world",
+   "family": "Pricing / Quant",
+   "role_level": "high",
+   "score": 62,
+   "score_breakdown": {
+    "role": 50,
+    "geo": 0,
+    "city": 0,
+    "timing": 12
+   },
+   "timing": "summer",
+   "start": "2027",
+   "deadline": "2026-11-30",
+   "deadline_source": "estimée",
+   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-s-Model-Risk-Management---Quantitative-Analyst---2027-Summer-Internship_R-801342",
+   "posted_at": "2026-11-20",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "active": true
+  },
+  {
+   "id": "cme-group-a3cac4a3da35",
+   "employer": "CME Group",
+   "employer_type": "infrastructure",
+   "platform": "workday",
+   "title": "Quantitative Data & AI Analytics Intern - Year Round",
+   "location": "New York - 300 Vesey Street",
+   "countries": [
+    "US"
+   ],
+   "country_names": [
+    "United States"
+   ],
+   "region": "Rest of world",
+   "family": "Pricing / Quant",
+   "role_level": "medium",
+   "score": 30,
+   "score_breakdown": {
+    "role": 30,
+    "geo": 0,
+    "city": 0,
+    "timing": 0
+   },
+   "timing": "unknown",
+   "start": "",
+   "deadline": "2026-11-30",
+   "deadline_source": "estimée",
+   "url": "https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/New-York---300-Vesey-Street/Quantitative-Data---AI-Analytics-Intern---Year-Round_35061",
+   "posted_at": "2026-11-18",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "active": true
+  },
+  {
+   "id": "cme-group-8862b27bd017",
+   "employer": "CME Group",
+   "employer_type": "infrastructure",
+   "platform": "workday",
+   "title": "Client Development & Sales Intern - Summer 2027",
+   "location": "Chicago - 20 S. Wacker",
+   "countries": [
+    "US"
+   ],
+   "country_names": [
+    "United States"
+   ],
+   "region": "Rest of world",
+   "family": "Markets (other)",
+   "role_level": "low",
+   "score": 22,
+   "score_breakdown": {
+    "role": 10,
+    "geo": 0,
+    "city": 0,
+    "timing": 12
+   },
+   "timing": "summer",
+   "start": "2027",
+   "deadline": "2026-11-30",
+   "deadline_source": "estimée",
+   "url": "https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Chicago---20-S-Wacker/Client-Development---Sales-Intern---Summer-2027_35059-1",
+   "posted_at": "2026-11-23",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "active": true
+  },
+  {
+   "id": "state-street-e2a686e880fd",
+   "employer": "State Street",
+   "employer_type": "intl_bank",
+   "platform": "workday",
+   "title": "State Street Global Credit Finance - Client Strategy - 2027 Summer Internship",
+   "location": "Boston, Massachusetts",
+   "countries": [
+    "US"
+   ],
+   "country_names": [
+    "United States"
+   ],
+   "region": "Rest of world",
+   "family": "Markets (other)",
+   "role_level": "low",
+   "score": 22,
+   "score_breakdown": {
+    "role": 10,
+    "geo": 0,
+    "city": 0,
+    "timing": 12
+   },
+   "timing": "summer",
+   "start": "2027",
+   "deadline": "2026-11-30",
+   "deadline_source": "estimée",
+   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Global-Credit-Finance---Client-Strategy---2027-Summer-Internship_R-801224",
+   "posted_at": "2026-11-17",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "active": true
+  },
+  {
+   "id": "state-street-10edc114d4c2",
+   "employer": "State Street",
+   "employer_type": "intl_bank",
+   "platform": "workday",
+   "title": "State Street Investment Management - Business Architecture - 2027 Summer Internship",
+   "location": "Boston, Massachusetts",
+   "countries": [
+    "US"
+   ],
+   "country_names": [
+    "United States"
+   ],
+   "region": "Rest of world",
+   "family": "Markets (other)",
+   "role_level": "low",
+   "score": 22,
+   "score_breakdown": {
+    "role": 10,
+    "geo": 0,
+    "city": 0,
+    "timing": 12
+   },
+   "timing": "summer",
+   "start": "2027",
+   "deadline": "2026-11-30",
+   "deadline_source": "estimée",
+   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Investment-Management---Business-Architecture---2027-Summer-Internship_R-801338",
+   "posted_at": "2026-11-20",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "active": true
+  },
+  {
+   "id": "state-street-d8daea821dde",
+   "employer": "State Street",
+   "employer_type": "intl_bank",
+   "platform": "workday",
+   "title": "State Street Investment Management - Data Scientist - Summer Internship 2027",
+   "location": "Boston, Massachusetts",
+   "countries": [
+    "US"
+   ],
+   "country_names": [
+    "United States"
+   ],
+   "region": "Rest of world",
+   "family": "Markets (other)",
+   "role_level": "low",
+   "score": 22,
+   "score_breakdown": {
+    "role": 10,
+    "geo": 0,
+    "city": 0,
+    "timing": 12
+   },
+   "timing": "summer",
+   "start": "2027",
+   "deadline": "2026-11-30",
+   "deadline_source": "estimée",
+   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Investment-Management---Data-Scientist---Summer-Internship-2027_R-801213",
+   "posted_at": "2026-11-17",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "active": true
+  },
+  {
+   "id": "state-street-83d94be754c7",
+   "employer": "State Street",
+   "employer_type": "intl_bank",
+   "platform": "workday",
+   "title": "State Street Investment Management- Client Portfolio Management - 2027 Summer Internship",
+   "location": "Boston, Massachusetts",
+   "countries": [
+    "US"
+   ],
+   "country_names": [
+    "United States"
+   ],
+   "region": "Rest of world",
+   "family": "Markets (other)",
+   "role_level": "low",
+   "score": 22,
+   "score_breakdown": {
+    "role": 10,
+    "geo": 0,
+    "city": 0,
+    "timing": 12
+   },
+   "timing": "summer",
+   "start": "2027",
+   "deadline": "2026-11-30",
+   "deadline_source": "estimée",
+   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Investment-Management--Client-Portfolio-Management---2027-Summer-Internship_R-801215-1",
+   "posted_at": "2026-11-17",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "active": true
+  }
+ ]
 }
