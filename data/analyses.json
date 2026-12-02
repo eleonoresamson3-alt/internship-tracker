@@ -1,6 +1,159 @@
 {
  "days": [
   {
+   "date": "2026-12-02",
+   "generated_at": "2026-12-02T05:55:00+00:00",
+   "brief": [
+    "Inflation : le FT indique que l'inflation de la zone euro ralentit à 3,7 % en novembre, mais reste très au-dessus de la cible de 2 % de la BCE, qui se réunit les 16-17 décembre.",
+    "Taux américains : le rendement du 2 ans du Trésor a bondi de 0,11 point de pourcentage après une publication de données, au plus haut depuis deux semaines (FT) ; dans nos données, le 2 ans est à 4,74 % et le 10 ans à 4,93 % au 30 novembre (derniers chiffres disponibles).",
+    "Actions : S&P 500 à 7 344,73 (+0,65 %), Nasdaq à 24 479,21 (+1,45 %) et VIX à 21,96 (-7,77 %) au 30 novembre ; BlackRock redevient optimiste sur les actions américaines après la correction de la tech (FT). Le Nikkei est à 60 355,85 au 1er décembre.",
+    "Crédit : S&P relève Fnac Darty de BB+ à BBB- (perspective stable), après la prise de contrôle par EP Group (L'Agefi) ; les émissions de covered bonds en euros pourraient progresser d'environ 5 % en 2027.",
+    "Convertibles : Amazon prévoit de lever jusqu'à 15 milliards de dollars en obligations convertibles pour financer son effort dans l'IA (MarketWatch)."
+   ],
+   "articles": [
+    {
+     "title": "Zone euro : l'inflation ralentit à 3,7 % en novembre, encore loin de la cible de la BCE",
+     "theme": "macro_inflation",
+     "lead": "Le chiffre préliminaire d'Eurostat s'inscrit dans un paysage très dispersé selon les pays.",
+     "what": "Selon le FT, l'inflation de la zone euro a ralenti à 3,7 % en novembre, mais la hausse des prix à la consommation reste très supérieure à la cible de 2 % de la BCE. La veille, L'Agefi rapportait 5,5 % en Italie et 2,6 % en Allemagne, ce qui illustre la dispersion entre pays. Le résumé du FT ne donne ni le niveau d'octobre, ni la mesure sous-jacente. Dans nos données, le taux de dépôt est à 2,5 %, le Bund 2 ans à 3,10 % (+3 points de base), le Bund 10 ans à 3,36 % et l'OAT 10 ans à 4,669 % au 1er décembre, soit environ 131 points de base d'écart. La BCE se réunit les 16 et 17 décembre.",
+     "why": "Une inflation de 3,7 % avec un taux de dépôt à 2,5 % correspond à un taux directeur réel négatif si l'on retient l'inflation totale : cela peut inciter la BCE à la prudence avant toute baisse de taux, mais le ralentissement en cours pèse en sens inverse. La BCE regarde surtout l'inflation sous-jacente et les anticipations de moyen terme, que nos sources ne fournissent pas. Les divergences entre pays compliquent la décision unique de la banque centrale.",
+     "impact": "Un taux directeur réel négatif et une inflation élevée soutiennent les taux longs et limitent le potentiel de baisse des rendements ; le Bund 2 ans à 3,10 % est au-dessus du taux de dépôt, ce qui indique que le marché n'anticipe pas de baisse imminente, interprétation que nos données ne prouvent pas. Pour les produits structurés en euros, des taux élevés rendent la protection du capital moins chère : une part plus importante du nominal reste disponible pour acheter l'option. Les obligations indexées sur l'inflation européenne et les points morts sont directement concernés.",
+     "interview": {
+      "question": "L'inflation de la zone euro est à 3,7 % pour un taux de dépôt de 2,5 % : que dit cela de la politique monétaire, et comment le marché obligataire et les produits à capital protégé en sont-ils affectés ?",
+      "hints": [
+       "Taux réel : taux nominal moins inflation.",
+       "Inflation totale versus sous-jacente.",
+       "Pente de la courbe et anticipations de baisses.",
+       "Budget d'option d'un produit à capital protégé."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Taux réel",
+       "definition": "Taux d'intérêt nominal diminué de l'inflation, mesure du rendement en pouvoir d'achat."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Eurozone inflation eases to 3.7% in November",
+       "url": "https://www.ft.com/content/70330e23-e499-40bc-abcd-ab54a93b3128?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      },
+      {
+       "title": "L'inflation augmente en Italie mais rebaisse en Allemagne",
+       "url": "https://www.agefi.fr/news/economie-marches/linflation-chauffe-pour-le-deuxieme-mois-de-suite-en-italie",
+       "source": "L'Agefi"
+      }
+     ]
+    },
+    {
+     "title": "Treasuries : le 2 ans bondit de 11 points de base, le pétrole remonte aussi",
+     "theme": "central_banks",
+     "lead": "Des taux américains courts en hausse à une semaine de la réunion de la Fed, avec un message que MarketWatch juge possiblement favorable.",
+     "what": "Selon le FT, les coûts d'emprunt américains ont atteint leur plus haut niveau depuis deux semaines : après une publication de données, le prix du Treasury à deux ans a baissé et son rendement a bondi de 0,11 point de pourcentage ; le résumé ne précise pas la donnée en cause. MarketWatch observe que pétrole et rendements du Trésor montent de nouveau ensemble, ce qui, selon le journal, pourrait être une bonne nouvelle pour l'économie. Nos données, arrêtées au 30 novembre, donnent un 2 ans à 4,74 % (+5 points de base sur la séance, +18 sur un mois) et un 10 ans à 4,93 % ; le mouvement du 1er décembre n'y figure pas. La Fed se réunit les 8 et 9 décembre, et les chiffres de l'emploi sont attendus vendredi.",
+     "why": "Le 2 ans reflète surtout les anticipations de politique de la Fed : un bond de 11 points de base en une journée traduit une révision sensible de ces anticipations après la publication de données ; le FT ne dit pas si le chiffre était supérieur ou inférieur aux attentes. Quand pétrole et rendements montent ensemble, l'interprétation dépend de la cause : une demande plus forte soutient la croissance, alors qu'une offre contrainte nourrit l'inflation. MarketWatch retient la première lecture ; nos données ne permettent pas de trancher.",
+     "impact": "Un 2 ans plus élevé aplatit ou inverse la courbe et renchérit le financement de court terme ; il pèse sur les actions de croissance, dont la valeur dépend de flux lointains, et soutient le dollar (EUR/USD à 1,0907 le 1er décembre, +0,12 %). Les taux élevés rendent la protection du capital moins chère dans les notes structurées en dollars. Pour les produits autocall, la hausse des taux augmente légèrement le coupon à volatilité inchangée. Le VIX à 21,96 au 30 novembre est en baisse, ce qui va dans l'autre sens.",
+     "interview": {
+      "question": "Le rendement du Treasury 2 ans bondit de 11 points de base sur un chiffre macro : que dit-il des anticipations de la Fed, et comment la courbe, le dollar et les actions de croissance réagissent-ils ?",
+      "hints": [
+       "Lien entre 2 ans et trajectoire des taux directeurs.",
+       "Pente 2 ans-10 ans.",
+       "Effet sur les valorisations de croissance et le dollar.",
+       "Effet sur les produits structurés indexés sur taux ou actions."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Courbe plate ou inversée",
+       "definition": "Situation où les taux courts sont proches ou supérieurs aux taux longs, souvent associée à des anticipations de ralentissement."
+      }
+     ],
+     "sources": [
+      {
+       "title": "US borrowing costs rise to highest level in two weeks",
+       "url": "https://www.ft.com/content/f8b93c1d-c545-442e-83ee-8a20b19e60fc?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
+       "url": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories",
+       "source": "MarketWatch"
+      }
+     ]
+    },
+    {
+     "title": "Amazon veut lever jusqu'à 15 milliards de dollars en obligations convertibles",
+     "theme": "structured",
+     "lead": "Un instrument hybride, mélange d'obligation et d'option, pour financer l'IA ; BlackRock redevient optimiste sur les actions américaines.",
+     "what": "Selon MarketWatch, Amazon prévoit de lever jusqu'à 15 milliards de dollars par émission d'obligations convertibles, qualifiée de « financement de l'ère dot-com » pour soutenir son effort dans l'IA. Le résumé ne donne ni le coupon, ni la prime de conversion, ni la maturité. Le FT rapporte par ailleurs que BlackRock, qui avait dégradé sa vue en octobre, redevient optimiste sur les actions américaines après la correction de la tech, jugeant que l'adoption plus large de l'IA a renforcé leur attrait. Le S&P 500 est à 7 344,73 et le Nasdaq à 24 479,21 au 30 novembre ; le VIX est à 21,96.",
+     "why": "Une obligation convertible combine une obligation, qui verse un coupon, et une option d'achat sur l'action de l'émetteur, ce qui permet de payer un coupon plus bas qu'une obligation classique. L'investisseur reçoit une protection partielle en cas de baisse et participe à la hausse ; l'émetteur accepte une dilution éventuelle. Le prix d'une convertible dépend du taux sans risque, du spread de crédit, de la volatilité et du cours de l'action. Une volatilité élevée rend l'option plus chère et permet donc des coupons plus bas. Le point de vue de BlackRock est une opinion, non un conseil.",
+     "impact": "Une grande émission convertible fournit du matériel aux fonds d'arbitrage de convertibles : ils achètent l'obligation et vendent l'action à découvert pour couvrir le delta, ce qui peut peser sur le titre à l'émission. Les taux plus élevés abaissent la valeur de la composante obligataire, tandis qu'une volatilité plus basse réduit celle de l'option. La structure ressemble à un produit à capital protégé : obligation zéro coupon plus option, ce qui est utile pour comprendre la décomposition des notes structurées. Le crédit de l'émetteur influence le coupon : nos données n'incluent pas son spread.",
+     "interview": {
+      "question": "Comment décomposez-vous et valorisez-vous une obligation convertible, et quel est l'effet de la volatilité, des taux et du spread de crédit sur son prix ?",
+      "hints": [
+       "Plancher obligataire plus option d'achat.",
+       "Delta, gamma et couverture par les arbitragistes.",
+       "Dilution pour les actionnaires de l'émetteur.",
+       "Comparaison avec une note à capital protégé."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Obligation convertible",
+       "definition": "Obligation que l'investisseur peut convertir en actions de l'émetteur selon des conditions fixées à l'émission."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Amazon turns to a dot-com-era financing move to fund its AI push",
+       "url": "https://www.marketwatch.com/story/amazon-turns-to-a-dot-com-era-financing-move-to-fund-its-ai-push-7597dc02?mod=mw_rss_topstories",
+       "source": "MarketWatch"
+      },
+      {
+       "title": "BlackRock turns bullish on US stocks following tech sell-off",
+       "url": "https://www.ft.com/content/de7565ef-fda3-454b-9ca0-894ae2c43bda?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      }
+     ]
+    },
+    {
+     "title": "Fnac Darty passe en catégorie investissement ; les covered bonds attendus en hausse en 2027",
+     "theme": "credit_sovereign",
+     "lead": "Un relèvement de BB+ à BBB- et des perspectives d'émissions soutenues pour les banques européennes.",
+     "what": "Selon L'Agefi, S&P relève la note de Fnac Darty de BB+ à BBB-, avec une perspective stable, à la suite de la prise de contrôle par EP Group : le distributeur passe ainsi en catégorie « investment grade ». Dans un autre article, L'Agefi indique que les émissions brutes de covered bonds en euros des banques européennes devraient encore progresser d'environ 5 % en 2027, portées par une vague massive de remboursements et un calendrier dense, malgré des spreads relativement resserrés face à la demande de sécurité en 2026. Les motivations détaillées de S&P ne sont pas dans le résumé.",
+     "why": "Passer de BB+ à BBB- franchit la frontière entre haut rendement et investment grade : l'émetteur accède à une base d'investisseurs plus large, dont ceux qui ne peuvent détenir que du crédit noté investment grade, et son coût de financement baisse en général. Les covered bonds sont des obligations sécurisées par un panier de créances, avec un recours sur la banque ; leur sécurité explique des spreads serrés et une forte demande en période d'incertitude.",
+     "impact": "Un passage en investment grade resserre en général le spread de l'émetteur et soutient ses obligations existantes ; il facilite un refinancement. Pour les banques, plus d'émissions de covered bonds signifie un financement moins coûteux que la dette senior, tant que les spreads restent serrés. Des spreads serrés limitent le gain potentiel pour les investisseurs mais indiquent une demande élevée. Pour les produits structurés, le spread de crédit de l'émetteur de la note est un déterminant du coupon. Le Bund 10 ans est à 3,36 % au 1er décembre.",
+     "interview": {
+      "question": "Pourquoi le passage de BB+ à BBB- est-il important pour un émetteur, et en quoi un covered bond se distingue-t-il d'une obligation senior bancaire ?",
+      "hints": [
+       "Frontière investment grade et haut rendement.",
+       "Base d'investisseurs et coût de financement.",
+       "Panier de créances et double recours.",
+       "Spreads et demande de sécurité."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Covered bond",
+       "definition": "Obligation émise par une banque et garantie par un portefeuille d'actifs (souvent des prêts immobiliers), avec un recours sur l'émetteur."
+      }
+     ],
+     "sources": [
+      {
+       "title": "S&P ouvre à Fnac Darty les portes de sa catégorie investissement",
+       "url": "https://www.agefi.fr/cash-risk/actualites/s-p-ouvre-a-fnac-darty-les-portes-de-sa-categorie-investissement",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "Le marché des obligations sécurisées s'oriente vers une année 2027 plus active",
+       "url": "https://www.agefi.fr/news/economie-marches/le-marche-des-obligations-securisees-soriente-vers-une-annee-2027-plus-active",
+       "source": "L'Agefi"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-01",
    "generated_at": "2026-12-01T05:55:00+00:00",
    "brief": [
@@ -3680,5 +3833,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-01T05:55:00+00:00"
+ "updated_at": "2026-12-02T05:55:00+00:00"
 }
