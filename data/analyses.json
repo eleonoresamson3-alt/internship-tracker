@@ -1,6 +1,179 @@
 {
  "days": [
   {
+   "date": "2026-12-03",
+   "generated_at": "2026-12-03T05:55:00+00:00",
+   "brief": [
+    "Warren Buffett est décédé à 96 ans, selon L'Agefi ; il lègue sa fortune de 157 milliards de dollars à des œuvres caritatives via ses fondations, ce qui devrait disperser l'actionnariat de Berkshire Hathaway.",
+    "Nvidia : Jensen Huang a reconnu devant le Congrès que des puces avaient été détournées vers la Chine ; l'action chutait de près de 4 % mercredi (L'Agefi) et le FT parle d'un repli des valeurs technologiques américaines. Salesforce recule malgré des résultats supérieurs aux attentes en raison d'un ralentissement prévu au quatrième trimestre, Snowflake rebondit (MarketWatch).",
+    "Marchés : S&P 500 à 7 401,26 au 2 décembre (-0,04 %), Nasdaq à 24 800,05 au 1er décembre (+1,31 %), VIX à 19,26 (-12,3 %) ; Nikkei à 60 632,73.",
+    "Taux : le 2 ans américain gagne 10 points de base à 4,84 % et le 10 ans 13 points de base à 5,06 % au 1er décembre ; le Bund 10 ans est à 3,41 % (+5 points de base) et l'OAT 10 ans à 4,686 % au 2 décembre, soit environ 128 points de base d'écart.",
+    "Pétrole : le Brent est à 98,28 dollars au 1er décembre (+7,06 % sur une semaine, -18,2 % sur un mois) ; le FT indique que le projet de Donald Trump d'importer du diesel russe est « mort-né ». Agenda : emploi américain vendredi, Fed les 8-9 décembre, BCE les 16-17 décembre."
+   ],
+   "articles": [
+    {
+     "title": "Mort de Warren Buffett : ce que change la disparition pour Berkshire Hathaway",
+     "theme": "equities",
+     "lead": "Le groupe perd son dirigeant emblématique, et le sujet de l'actionnariat et de l'héritage de la gestion value s'ouvre.",
+     "what": "Selon L'Agefi, Warren Buffett est décédé mardi à l'âge de 96 ans. Le journal rapporte qu'il lègue sa fortune de 157 milliards de dollars à des œuvres caritatives via ses fondations, ce qui va disperser l'actionnariat de Berkshire Hathaway, et que de nombreux gérants se réclament de son héritage de gestion value. Le FT consacre de son côté une édition à l'héritage de Buffett en Asie. Nos sources ne donnent pas la réaction du cours de Berkshire, ni les modalités de la succession à la direction du groupe, ni le détail de la répartition du capital. Le S&P 500 est à 7 401,26 au 2 décembre.",
+     "why": "Berkshire Hathaway est un conglomérat, à la fois assureur et détenteur d'entreprises et d'actions cotées. Sa valeur repose sur la capacité de ses dirigeants à allouer le capital, qui est précisément ce que l'on attribue à Buffett : la perte d'un dirigeant clé fait peser un risque de « personne clé » sur la valorisation. Le transfert de ses actions vers des fondations signifie que ces titres seront cédés ou distribués progressivement, ce que L'Agefi résume par une dispersion de l'actionnariat. Le calendrier précis n'est pas indiqué dans nos sources.",
+     "impact": "Pour les investisseurs, un flux vendeur éventuel lié aux fondations, s'il se matérialise, pèserait sur le titre, mais nos sources n'en donnent ni l'ampleur ni l'échéance. L'assurance et les liquidités importantes de Berkshire en font aussi un acteur du marché obligataire américain, notamment des bons du Trésor : la gestion de cette trésorerie pourrait être revue, ce qui reste une hypothèse. Pour les produits structurés sur actions américaines, la volatilité d'un titre emblématique augmente le risque de gap. Le VIX à 19,26 au 1er décembre est modéré.",
+     "interview": {
+      "question": "Comment valoriser un conglomérat comme Berkshire Hathaway et que change le départ d'un dirigeant fondateur pour sa décote ou prime de conglomérat ?",
+      "hints": [
+       "Somme des parties et décote de holding.",
+       "Risque de personne clé.",
+       "Flottant, fondations et pression vendeuse potentielle.",
+       "Allocation de capital et trésorerie."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Gestion value",
+       "definition": "Style d'investissement qui cherche des actions dont le prix est inférieur à la valeur estimée de l'entreprise."
+      }
+     ],
+     "sources": [
+      {
+       "title": "La gestion d'actifs voit des Buffett et des Berkshire Hathaway partout",
+       "url": "https://www.agefi.fr/asset-management/actualites/la-gestion-dactifs-voit-des-buffett-et-des-berkshire-hathaway-partout",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "Le décès de Warren Buffett va disperser l'actionnariat de Berkshire Hathaway",
+       "url": "https://www.agefi.fr/news/banque-assurance/le-deces-de-warren-buffett-va-disperser-lactionnariat-de-berkshire-hathaway",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "FirstFT: Warren Buffett's legacy in Asia",
+       "url": "https://www.ft.com/content/ce38c7d0-13b6-4dbf-a939-93d15781d07b?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      }
+     ]
+    },
+    {
+     "title": "Nvidia, Salesforce, Snowflake : l'IA entre risque réglementaire et attentes de croissance",
+     "theme": "equities",
+     "lead": "Les valeurs technologiques réagissent à l'aveu de Jensen Huang et aux prévisions des éditeurs de logiciels.",
+     "what": "Selon L'Agefi et le FT, Jensen Huang a reconnu devant le Congrès que des puces de Nvidia avaient été détournées vers la Chine, ce qui a pesé sur le marché : l'action Nvidia chutait de près de 4 % mercredi et le FT parle d'un repli des valeurs technologiques américaines. Le Monde ajoute que l'affaire se poursuit au Congrès, avec l'audition prévue du ministre américain du Commerce. Côté logiciels, MarketWatch indique que Salesforce recule malgré des résultats et un chiffre d'affaires supérieurs aux attentes, en raison d'un ralentissement prévu au quatrième trimestre à mesure que les effets des acquisitions s'estompent ; Snowflake monte, car sa prévision de ventes l'emporte sur un bénéfice inférieur aux attentes. Nasdaq à 24 800,05 au 1er décembre, VIX à 19,26.",
+     "why": "Le cas Nvidia mêle réglementation (contrôles à l'exportation) et gouvernance : un risque de sanction ou de restriction pèse sur le chiffre d'affaires futur, et l'incertitude se paie en prime de risque. Pour les logiciels, le marché valorise la croissance attendue plus que le résultat passé : un dépassement du consensus ne suffit pas si les prévisions ralentissent, comme chez Salesforce. Snowflake illustre l'inverse. Ces réactions montrent que les marchés distinguent de plus en plus les gagnants et les perdants de l'IA.",
+     "impact": "Une forte concentration des indices américains sur quelques valeurs de l'IA fait de Nvidia un déterminant du S&P 500 et du Nasdaq ; un titre qui perd 4 % en une séance pèse sensiblement sur l'indice. Pour les autocalls et produits à capital protégé indexés sur le Nasdaq-100 ou sur Nvidia, la volatilité implicite du titre augmente en période de scandale, ce qui renchérit les options et peut relever les coupons proposés, au prix d'un risque de barrière accru. Les corrélations élevées au sein du secteur limitent l'effet de diversification dans un worst-of.",
+     "interview": {
+      "question": "Après une chute de 4 % d'un titre à forte pondération, comment l'indice, la volatilité implicite et un produit structuré indexé sur ce titre réagissent-ils ?",
+      "hints": [
+       "Pondération dans l'indice et contribution à la baisse.",
+       "Smile de volatilité et skew.",
+       "Barrière et probabilité de franchissement.",
+       "Distinction entre risque spécifique et risque systématique."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Skew de volatilité",
+       "definition": "Écart de volatilité implicite entre options de strikes différents, souvent plus élevée pour les puts hors de la monnaie."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Jensen Huang, soumis à la question au Congrès, ne rassure pas les investisseurs",
+       "url": "https://www.agefi.fr/news/entreprises/jensen-huang-soumis-a-la-question-au-congres-ne-rassure-pas-les-investisseurs",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "US tech stocks fall after Huang's testimony in Washington",
+       "url": "https://www.ft.com/content/07011a99-7278-44a2-b62c-3daa4a31d410?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Salesforce's stock sinks as earnings stoke Wall Street's fears about AI growth",
+       "url": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
+       "source": "MarketWatch"
+      },
+      {
+       "title": "Snowflake's stock pops as blowout sales forecast outweighs earnings miss",
+       "url": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
+       "source": "MarketWatch"
+      },
+      {
+       "title": "Affaire Nvidia : le ministre du commerce américain sera auditionné par le Congrès",
+       "url": "https://www.lemonde.fr/international/article/2026/12/03/affaire-nvidia-le-ministre-du-commerce-americain-sera-auditionne-par-le-congres_6817705_3210.html",
+       "source": "Le Monde"
+      }
+     ]
+    },
+    {
+     "title": "Taux : le 10 ans américain à 5,06 %, l'OAT redevient un thermomètre du risque géopolitique",
+     "theme": "credit_sovereign",
+     "lead": "Les rendements américains bondissent, les taux français passent sous les taux américains.",
+     "what": "Dans nos données, le 2 ans américain est à 4,84 % (+10 points de base sur la séance, +28 sur un mois) et le 10 ans à 5,06 % (+13 points de base) au 1er décembre ; le Bund 10 ans est à 3,41 % (+5) et l'OAT 10 ans à 4,686 % (+1,7) au 2 décembre, soit environ 128 points de base d'écart OAT-Bund. L'Agefi rapporte qu'en cinq semaines, le 10 ans français est passé de +14 points de base à près de 50 points de base au-dessous du 10 ans américain, alors que la situation de la France a peu changé ; L'Agefi en conclut que les moteurs tiennent à une nouvelle sensibilité du marché obligataire plus qu'aux fondamentaux. L'Agefi note aussi que le marché immobilier américain est au plus bas depuis seize ans, avec des taux hypothécaires de nouveau au-dessus de 7 %.",
+     "why": "Si l'écart entre l'OAT et le Treasury 10 ans se creuse sans changement des fondamentaux français, cela peut traduire un mouvement des taux américains plus qu'une amélioration de la France, ce que nos données ne permettent pas de trancher. Les différences de dates dans nos données (1er décembre pour les États-Unis, 2 décembre pour la France) rendent la comparaison approximative. Un 10 ans américain à 5,06 % pèse sur le crédit immobilier, d'où le niveau des taux hypothécaires cité par L'Agefi.",
+     "impact": "Des taux américains plus élevés renchérissent le coût du capital et pèsent sur les actions de croissance, tout en rendant la protection du capital moins chère dans les notes structurées en dollars. L'écart de rendement soutient en général le dollar (EUR/USD à 1,0856 au 2 décembre, -0,47 %). Pour les banques, une hausse des taux réduit la valeur des portefeuilles obligataires et pèse sur le marché immobilier, donc sur le crédit hypothécaire. Les spreads souverains européens restent sensibles aux chocs de taux mondiaux.",
+     "interview": {
+      "question": "Le 10 ans français passe sous le 10 ans américain : quelles forces déterminent l'écart de rendement entre les deux marchés, et que dit-il du risque souverain ?",
+      "hints": [
+       "Prime de terme et offre de dette.",
+       "Anticipations de politique monétaire de la Fed et de la BCE.",
+       "Rôle de valeur refuge et de flux transfrontaliers.",
+       "Lecture de l'écart OAT-Bund versus OAT-Treasury."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Prime de terme",
+       "definition": "Rendement supplémentaire exigé pour détenir une obligation longue plutôt que de réinvestir à court terme."
+      }
+     ],
+     "sources": [
+      {
+       "title": "La dette française est devenue un thermomètre du risque géopolitique",
+       "url": "https://www.agefi.fr/news/economie-marches/la-dette-francaise-est-devenue-un-thermometre-du-risque-geopolitique",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "Le marché immobilier américain au plus bas depuis seize ans",
+       "url": "https://www.agefi.fr/news/economie-marches/le-marche-immobilier-americain-au-plus-bas-depuis-seize-ans",
+       "source": "L'Agefi"
+      }
+     ]
+    },
+    {
+     "title": "Pétrole : Brent à 98 dollars, majors prudentes et diesel russe « mort-né »",
+     "theme": "fx_commodities",
+     "lead": "Le brut remonte sur une semaine, mais les grandes compagnies américaines privilégient la dette et les actionnaires.",
+     "what": "Dans nos données, le Brent est à 98,28 dollars au 1er décembre (-0,86 % sur la séance, +7,06 % sur une semaine, -18,2 % sur un mois). Le FT rapporte qu'Exxon et Chevron retiennent leurs dépenses d'investissement malgré la manne liée à la guerre en Iran, en privilégiant le désendettement et les retours aux actionnaires ; il indique aussi que le plan de Donald Trump d'importer du diesel russe pour atténuer la hausse de l'inflation s'est avéré « mort-né », le dernier pétrolier ayant changé de cap. Le FT a aussi rapporté samedi des navires frappés deux fois près du détroit d'Ormuz.",
+     "why": "Des majors qui n'augmentent pas leurs investissements limitent la hausse future de l'offre : cela soutient le prix à moyen terme. Leur priorité à la dette et aux dividendes reflète une discipline de capital après des années de volatilité. Un prix plus élevé nourrit l'inflation, la cible des banques centrales, et l'échec de l'approvisionnement russe signifie que cette source d'offre ne viendra pas atténuer la pression sur le diesel. Les liens entre ces éléments et les mouvements de prix ne sont pas établis par nos sources.",
+     "impact": "Un Brent proche de 100 dollars soutient les actions énergétiques et leurs flux de dividendes, et pèse sur les compagnies aériennes et les consommateurs. Sur l'inflation, il retarde le ralentissement : la zone euro est à 3,7 % en novembre selon le FT. Les banques centrales (Fed 8-9 décembre, BCE 16-17) y sont attentives. L'or, à 3 821 dollars en moyenne mensuelle de novembre (donnée mensuelle, non comparable à un cours du jour), est en baisse de 6,92 % sur un mois. La volatilité implicite des options sur Brent reste exposée aux nouvelles géopolitiques.",
+     "interview": {
+      "question": "Pourquoi les majors pétrolières privilégient-elles le désendettement et les rachats plutôt que l'investissement, et quelle conséquence sur le prix du pétrole et l'inflation ?",
+      "hints": [
+       "Discipline de capital et retour aux actionnaires.",
+       "Élasticité de l'offre au prix.",
+       "Pétrole, inflation et politique monétaire.",
+       "Impact sur le crédit et les dividendes du secteur."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Discipline de capital",
+       "definition": "Politique d'une entreprise qui limite ses investissements pour privilégier la rentabilité, le désendettement et les distributions."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Exxon and Chevron hold back on capital spending despite Iran war windfall",
+       "url": "https://www.ft.com/content/73bd2124-1ac6-4db8-9c84-5ae95a10d6de?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Trump's diesel deal with Putin 'dead in the water' as last tanker changes course",
+       "url": "https://www.ft.com/content/3ddff704-e2ab-4dd4-a8ee-712efb04c567?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-02",
    "generated_at": "2026-12-02T05:55:00+00:00",
    "brief": [
@@ -3833,5 +4006,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-02T05:55:00+00:00"
+ "updated_at": "2026-12-03T05:55:00+00:00"
 }
