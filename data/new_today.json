@@ -1,219 +1,17 @@
 {
- "generated_at": "2026-12-01T22:41:15+00:00",
- "date": "2026-12-01",
+ "generated_at": "2026-12-03T03:51:59+00:00",
+ "date": "2026-12-03",
  "jobs": [
   {
-   "id": "jefferies-31656b255f38",
-   "employer": "Jefferies",
-   "employer_type": "intl_bank",
+   "id": "amundi-ea5a4f8c58a4",
+   "employer": "Amundi",
+   "employer_type": "asset_manager",
    "platform": "generic",
-   "title": "2028 Equity Sales & Trading Quantitative Summer Analyst - New York",
+   "title": "Stagiaire Quantitative Specialist - ETF H/F",
    "location": "",
-   "countries": [
-    "US"
-   ],
-   "country_names": [
-    "United States"
-   ],
-   "region": "Rest of world",
-   "family": "Trading",
-   "role_level": "medium",
-   "score": 42,
-   "score_breakdown": {
-    "role": 30,
-    "geo": 0,
-    "city": 0,
-    "timing": 12
-   },
-   "timing": "summer",
-   "start": "2028",
-   "deadline": "2027-11-30",
-   "deadline_source": "estimée",
-   "url": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/2060-2028-Equity-Sales-Trading-Quantitative-Summer-Analyst-New-York/en-GB",
-   "posted_at": "",
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
-   "active": true
-  },
-  {
-   "id": "jefferies-0a0e1d1eacf6",
-   "employer": "Jefferies",
-   "employer_type": "intl_bank",
-   "platform": "generic",
-   "title": "2028 Equity Sales & Trading Summer Analyst - New York",
-   "location": "",
-   "countries": [
-    "US"
-   ],
-   "country_names": [
-    "United States"
-   ],
-   "region": "Rest of world",
-   "family": "Trading",
-   "role_level": "medium",
-   "score": 42,
-   "score_breakdown": {
-    "role": 30,
-    "geo": 0,
-    "city": 0,
-    "timing": 12
-   },
-   "timing": "summer",
-   "start": "2028",
-   "deadline": "2027-11-30",
-   "deadline_source": "estimée",
-   "url": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/2061-2028-Equity-Sales-Trading-Summer-Analyst-New-York/en-GB",
-   "posted_at": "",
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
-   "active": true
-  },
-  {
-   "id": "jefferies-f0c9113b473e",
-   "employer": "Jefferies",
-   "employer_type": "intl_bank",
-   "platform": "generic",
-   "title": "2028 Fixed Income Sales & Trading Summer Analyst - New York",
-   "location": "",
-   "countries": [
-    "US"
-   ],
-   "country_names": [
-    "United States"
-   ],
-   "region": "Rest of world",
-   "family": "Trading",
-   "role_level": "medium",
-   "score": 42,
-   "score_breakdown": {
-    "role": 30,
-    "geo": 0,
-    "city": 0,
-    "timing": 12
-   },
-   "timing": "summer",
-   "start": "2028",
-   "deadline": "2027-11-30",
-   "deadline_source": "estimée",
-   "url": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/2059-2028-Fixed-Income-Sales-Trading-Summer-Analyst-New-York/en-GB",
-   "posted_at": "",
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
-   "active": true
-  },
-  {
-   "id": "groupe-credit-agricole-129866109d77",
-   "employer": "Groupe Crédit Agricole",
-   "employer_type": "french_bank",
-   "platform": "generic",
-   "title": "Stage Data Science H/F",
-   "location": "",
-   "countries": [
-    "FR"
-   ],
-   "country_names": [
-    "France"
-   ],
-   "region": "France",
-   "family": "Markets (other)",
-   "role_level": "low",
-   "score": 40,
-   "score_breakdown": {
-    "role": 10,
-    "geo": 30,
-    "city": 0,
-    "timing": 0
-   },
-   "timing": "unknown",
-   "start": "",
-   "deadline": "2027-04-30",
-   "deadline_source": "estimée",
-   "url": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/579-170465-124-stage-data-science-hf-reference--2026-115486--/",
-   "posted_at": "",
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
-   "active": true
-  },
-  {
-   "id": "kpmg-e23d7c5f90d4",
-   "employer": "KPMG",
-   "employer_type": "consulting",
-   "platform": "radancy",
-   "title": "Stagiaire Avocat droit bancaire, financier et assurance F/H",
-   "location": "",
-   "countries": [
-    "FR"
-   ],
-   "country_names": [
-    "France"
-   ],
-   "region": "France",
-   "family": "Markets (other)",
-   "role_level": "low",
-   "score": 40,
-   "score_breakdown": {
-    "role": 10,
-    "geo": 30,
-    "city": 0,
-    "timing": 0
-   },
-   "timing": "unknown",
-   "start": "",
-   "deadline": "2027-03-31",
-   "deadline_source": "estimée",
-   "url": "https://emplois.kpmg.fr/emploi/courbevoie/stagiaire-avocat-droit-bancaire-financier-et-assurance-f-h/2913/17576766464",
-   "posted_at": "",
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
-   "active": true
-  },
-  {
-   "id": "dz-bank-063f54b0b099",
-   "employer": "DZ Bank",
-   "employer_type": "european_bank",
-   "platform": "successfactors",
-   "title": "Praktikum (m/w/d) im Bereich Corporate Finance / M&A am Standort Stuttgart in 2027",
-   "location": "Stuttgart, DE",
-   "countries": [
-    "DE"
-   ],
-   "country_names": [
-    "Germany"
-   ],
-   "region": "Europe (priority)",
-   "family": "Treasury",
-   "role_level": "low",
-   "score": 30,
-   "score_breakdown": {
-    "role": 10,
-    "geo": 20,
-    "city": 0,
-    "timing": 0
-   },
-   "timing": "unknown",
-   "start": "2027",
-   "deadline": "2027-04-30",
-   "deadline_source": "estimée",
-   "url": "https://jobs.dzbank.de/job/Stuttgart-Praktikum-%28mwd%29-im-Bereich-Corporate-Finance-M&A-am-Standort-Stuttgart-in-2027/1462117533/",
-   "posted_at": "",
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
-   "active": true
-  },
-  {
-   "id": "macquarie-bab6f86760f0",
-   "employer": "Macquarie",
-   "employer_type": "intl_bank",
-   "platform": "generic",
-   "title": "Intern, Quantitative Investment Strategies",
-   "location": "",
-   "countries": [
-    "US"
-   ],
-   "country_names": [
-    "United States"
-   ],
-   "region": "Rest of world",
+   "countries": [],
+   "country_names": [],
+   "region": "Unknown",
    "family": "Pricing / Quant",
    "role_level": "medium",
    "score": 30,
@@ -225,148 +23,53 @@
    },
    "timing": "unknown",
    "start": "",
-   "deadline": "",
-   "deadline_source": "",
-   "url": "https://recruitment.macquarie.com/en_US/careers/JobDetail?jobId=23694",
+   "deadline": "2027-04-30",
+   "deadline_source": "estimée",
+   "url": "https://jobs.amundi.com/job/job-stagiaire-quantitative-specialist-etf-h-f_117930.aspx",
    "posted_at": "",
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
    "active": true
   },
   {
-   "id": "unicredit-0c67b97f4642",
+   "id": "bank-of-america-0e2080c2e1b9",
+   "employer": "Bank of America",
+   "employer_type": "intl_bank",
+   "platform": "generic",
+   "title": "2027 Brazil Debt Capital Markets Internship Program",
+   "location": "",
+   "countries": [
+    "BR"
+   ],
+   "country_names": [
+    "Brazil"
+   ],
+   "region": "Rest of world",
+   "family": "Markets (other)",
+   "role_level": "low",
+   "score": 10,
+   "score_breakdown": {
+    "role": 10,
+    "geo": 0,
+    "city": 0,
+    "timing": 0
+   },
+   "timing": "unknown",
+   "start": "2027",
+   "deadline": "",
+   "deadline_source": "",
+   "url": "https://bankcampuscareers.tal.net/vx/lang-en-GB/mobile-0/brand-4/candidate/so/pm/1/pl/1/opp/15338-2027-Brazil-Debt-Capital-Markets-Internship-Program/en-GB",
+   "posted_at": "",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "active": true
+  },
+  {
+   "id": "unicredit-8f002b828492",
    "employer": "UniCredit",
    "employer_type": "european_bank",
    "platform": "generic",
-   "title": "Curricular Internship - Structured Equity & Credit Financing Trading",
-   "location": "",
-   "countries": [],
-   "country_names": [],
-   "region": "Unknown",
-   "family": "Trading",
-   "role_level": "medium",
-   "score": 30,
-   "score_breakdown": {
-    "role": 30,
-    "geo": 0,
-    "city": 0,
-    "timing": 0
-   },
-   "timing": "unknown",
-   "start": "",
-   "deadline": "2027-04-30",
-   "deadline_source": "estimée",
-   "url": "https://careers.unicredit.eu/en_GB/jobsuche/JobDetail/Curricular-Internship-Structured-Equity-Credit-Financing-Trading/123531",
-   "posted_at": "",
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
-   "active": true
-  },
-  {
-   "id": "zanders-eafde0ea0286",
-   "employer": "Zanders",
-   "employer_type": "consulting",
-   "platform": "teamtailor",
-   "title": "Thesis Intern | Zanders | Risk Advisory Group",
-   "location": "Utrecht, Netherlands",
-   "countries": [
-    "NL"
-   ],
-   "country_names": [
-    "Netherlands"
-   ],
-   "region": "Europe (priority)",
-   "family": "Risk",
-   "role_level": "low",
-   "score": 30,
-   "score_breakdown": {
-    "role": 10,
-    "geo": 20,
-    "city": 0,
-    "timing": 0
-   },
-   "timing": "unknown",
-   "start": "",
-   "deadline": "2027-03-31",
-   "deadline_source": "estimée",
-   "url": "https://careers.zandersgroup.com/jobs/8752725-thesis-intern-zanders-risk-advisory-group",
-   "posted_at": "2026-11-17",
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
-   "active": true
-  },
-  {
-   "id": "bmo-capital-markets-2a36cd8292f9",
-   "employer": "BMO Capital Markets",
-   "employer_type": "intl_bank",
-   "platform": "phenom",
-   "title": "Global Markets Technical Summer Analyst 2028 Internship - New York",
-   "location": "New York, NY 10036, United States of America",
-   "countries": [
-    "US"
-   ],
-   "country_names": [
-    "United States"
-   ],
-   "region": "Rest of world",
-   "family": "Markets (other)",
-   "role_level": "low",
-   "score": 22,
-   "score_breakdown": {
-    "role": 10,
-    "geo": 0,
-    "city": 0,
-    "timing": 12
-   },
-   "timing": "summer",
-   "start": "2028",
-   "deadline": "2027-11-30",
-   "deadline_source": "estimée",
-   "url": "https://jobs.bmo.com/us/en/job/R260032926",
-   "posted_at": "2026-11-30",
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
-   "active": true
-  },
-  {
-   "id": "jefferies-c6323e776e09",
-   "employer": "Jefferies",
-   "employer_type": "intl_bank",
-   "platform": "generic",
-   "title": "2028 Equity Research Summer Associate - New York",
-   "location": "",
-   "countries": [
-    "US"
-   ],
-   "country_names": [
-    "United States"
-   ],
-   "region": "Rest of world",
-   "family": "Markets (other)",
-   "role_level": "low",
-   "score": 22,
-   "score_breakdown": {
-    "role": 10,
-    "geo": 0,
-    "city": 0,
-    "timing": 12
-   },
-   "timing": "summer",
-   "start": "2028",
-   "deadline": "2027-11-30",
-   "deadline_source": "estimée",
-   "url": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/2062-2028-Equity-Research-Summer-Associate-New-York/en-GB",
-   "posted_at": "",
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
-   "active": true
-  },
-  {
-   "id": "amundi-15b5002dca97",
-   "employer": "Amundi",
-   "employer_type": "asset_manager",
-   "platform": "generic",
-   "title": "Stage Data Science H/F",
+   "title": "Curricular Internship - Structured Equity & Credit Financing",
    "location": "",
    "countries": [],
    "country_names": [],
@@ -384,39 +87,10 @@
    "start": "",
    "deadline": "2027-04-30",
    "deadline_source": "estimée",
-   "url": "https://jobs.amundi.com/job/job-stage-data-science-h-f_115486.aspx",
+   "url": "https://careers.unicredit.eu/en_GB/jobsuche/JobDetail/Curricular-Internship-Structured-Equity-Credit-Financing/123531",
    "posted_at": "",
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
-   "active": true
-  },
-  {
-   "id": "stifel-ce78ff9c8437",
-   "employer": "Stifel",
-   "employer_type": "broker",
-   "platform": "generic",
-   "title": "Title 1919 Internship – Investment Team",
-   "location": "",
-   "countries": [],
-   "country_names": [],
-   "region": "Unknown",
-   "family": "Markets (other)",
-   "role_level": "low",
-   "score": 10,
-   "score_breakdown": {
-    "role": 10,
-    "geo": 0,
-    "city": 0,
-    "timing": 0
-   },
-   "timing": "unknown",
-   "start": "",
-   "deadline": "2027-04-30",
-   "deadline_source": "estimée",
-   "url": "https://careers-stifel.icims.com/jobs/12170/1919-internship-%e2%80%93-investment-team/job?in_iframe=1",
-   "posted_at": "",
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
    "active": true
   }
  ]
