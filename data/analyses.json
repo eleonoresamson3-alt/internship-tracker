@@ -1,6 +1,169 @@
 {
  "days": [
   {
+   "date": "2026-12-04",
+   "generated_at": "2026-12-04T05:55:00+00:00",
+   "brief": [
+    "Crypto : le bitcoin a chuté de plus de 14 % en début d'après-midi jeudi, après un appel de la NSA aux entreprises technologiques à accélérer leur migration vers une cryptographie avancée ; Circle, Coinbase et Strategy ont aussi plongé (Le Monde, L'Agefi, FT).",
+    "France : les obligations d'État françaises rebondissent après la poussée de Lisnard dans les sondages, les investisseurs espérant éviter un second tour Le Pen-Mélenchon (FT) ; le 10 ans français est à 4,573 % au 3 décembre (-11,3 points de base) contre 3,35 % pour le Bund, soit environ 122 points de base d'écart.",
+    "Actions : Wall Street devait ouvrir en baisse après de nouvelles craintes sur l'IA ; MarketWatch estime qu'environ 4 dollars sur 10 du S&P 500 reposent directement sur le déploiement de l'IA. Données : S&P 500 à 7 401,26 au 2 décembre, Nasdaq à 24 773,02 (+0,34 %) au 3 décembre, VIX à 18,38 au 2 décembre, Nikkei à 61 609,9 (+1,61 %).",
+    "Taux et change : le 2 ans américain est à 4,86 % et le 10 ans à 5,07 % au 2 décembre (derniers chiffres disponibles) ; l'EUR/USD est à 1,0827 au 3 décembre (-0,27 %). La RBI relève son taux directeur de 50 points de base à 6 % (Investing.com).",
+    "Énergie : L'Agefi rapporte que les réserves de gaz de l'UE ont baissé en octobre-novembre à leur rythme le plus rapide en dix ans ; le Brent est à 98,28 dollars au 1er décembre (donnée de trois jours). Agenda : emploi américain aujourd'hui, Fed les 8-9 décembre, BCE les 16-17 décembre."
+   ],
+   "articles": [
+    {
+     "title": "Le bitcoin plonge de plus de 14 % sur la menace de l'IA contre la cryptographie",
+     "theme": "equities",
+     "lead": "Un appel de la NSA à migrer vers une cryptographie plus robuste ébranle les cryptoactifs et les valeurs qui leur sont liées.",
+     "what": "Selon L'Agefi, le bitcoin et l'ensemble des cryptomonnaies ont chuté jeudi après que la NSA a appelé les entreprises technologiques à accélérer leur migration vers des systèmes de cryptographie avancée ; la menace est lointaine, mais suffisante pour que les investisseurs fuient. Le Monde indique que le bitcoin a perdu plus de 14 % en début d'après-midi, en raison de doutes sur la capacité de sa technologie à résister aux progrès de l'IA. Le FT précise que Circle, Coinbase et Strategy ont plongé, et que des dirigeants du secteur voient un risque « existentiel » pour le bitcoin, jugé particulièrement vulnérable parce qu'aucune personne ou groupe ne détient le pouvoir de décision. Les cours exacts ne figurent pas dans nos données.",
+     "why": "Les cryptoactifs reposent sur la cryptographie pour sécuriser les transactions et prouver la propriété des avoirs. Si une technologie future permettait de casser ces algorithmes, la sécurité serait remise en cause, d'où la demande de migration vers de nouveaux standards. Dans un réseau décentralisé, une telle migration nécessite un accord large, ce qui explique l'argument du FT sur l'absence de pouvoir de décision. Les sources parlent d'une menace lointaine : la réaction du marché reflète donc une prime de risque, pas un événement avéré.",
+     "impact": "Les valeurs liées aux cryptoactifs (plateformes, émetteurs de stablecoins, sociétés détentrices de bitcoin au bilan) ont une volatilité très élevée et une corrélation forte avec le prix du bitcoin ; pour les produits structurés sur ces titres, la volatilité implicite et le risque de franchissement de barrière sont importants. Pour les banques, la question concerne la conservation de cryptoactifs et la conformité, sujets que L'Agefi traite par ailleurs (Deutsche Bank, Fireblocks). Les liens avec les taux ou le crédit traditionnels ne sont pas établis par nos sources.",
+     "interview": {
+      "question": "Pourquoi une avancée de l'informatique peut-elle menacer la sécurité du bitcoin, et comment cela se traduit-il sur les valeurs cotées exposées aux cryptoactifs ?",
+      "hints": [
+       "Rôle des signatures et fonctions de hachage.",
+       "Gouvernance décentralisée et difficulté de migration.",
+       "Prime de risque versus événement réalisé.",
+       "Volatilité implicite et barrières des produits structurés."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Cryptographie post-quantique",
+       "definition": "Algorithmes conçus pour résister aux attaques d'ordinateurs d'une puissance de calcul future."
+      }
+     ],
+     "sources": [
+      {
+       "title": "La menace de l'IA sur la cryptographie plombe le bitcoin",
+       "url": "https://www.agefi.fr/news/economie-marches/la-menace-de-lia-sur-la-cryptographie-plombe-le-bitcoin",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "Le bitcoin plonge, affaibli par les craintes autour de piratages alimentés par l'IA",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/03/le-bitcoin-plonge-affaibli-par-les-craintes-autour-de-piratages-alimentes-par-l-ia_6817932_3234.html",
+       "source": "Le Monde"
+      },
+      {
+       "title": "Bitcoin tumbles as NSA warning sparks crypto security fears",
+       "url": "https://www.ft.com/content/7a7b7097-f413-4f35-9a29-b0aaf9d6e015?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Crypto executives see 'existential' risk for bitcoin amid encryption threat",
+       "url": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      }
+     ]
+    },
+    {
+     "title": "OAT : le 10 ans français recule de 11 points de base sur la poussée de Lisnard dans les sondages",
+     "theme": "credit_sovereign",
+     "lead": "Le risque politique de 2027 se lit directement dans le rendement de la dette française.",
+     "what": "Selon le FT, les obligations d'État françaises ont rebondi après la poussée dans les sondages du candidat de droite Lisnard, que les investisseurs voient comme une chance d'éviter un second tour opposant Le Pen à Mélenchon. Dans nos données, le 10 ans français est à 4,573 % au 3 décembre (-11,3 points de base sur la séance, -35,5 sur un mois), le 2 ans à 3,504 %, le Bund 10 ans à 3,35 % : l'écart OAT-Bund est d'environ 122 points de base, contre environ 138 le 27 novembre. L'Agefi notait mercredi que la dette française était devenue un thermomètre du risque géopolitique ; S&P a placé la note de la France sous perspective négative le 27 novembre.",
+     "why": "Le marché obligataire intègre les scénarios politiques via la prime de risque exigée sur la dette d'un État : plus la probabilité d'un résultat jugé défavorable à la discipline budgétaire est élevée, plus le rendement exigé monte. Le FT lie le mouvement à un sondage ; nos sources ne permettent pas de mesurer la part de la baisse due à cette cause plutôt qu'à d'autres facteurs. Un sondage n'est pas un résultat électoral, et l'élection est éloignée : la réaction peut s'inverser.",
+     "impact": "Un resserrement du spread OAT-Bund réduit le coût de financement de l'État et celui des banques françaises, qui détiennent de la dette souveraine ; leurs spreads de crédit et leurs actions y sont sensibles. Pour les produits structurés émis par des banques françaises, un spread émetteur plus faible rend la jambe obligataire plus chère et réduit la marge disponible pour le coupon. Pour les investisseurs en obligations, la baisse des rendements augmente le prix des titres déjà détenus.",
+     "interview": {
+      "question": "Comment le risque politique se reflète-t-il dans l'écart OAT-Bund, et quels instruments permettent de s'en couvrir ?",
+      "hints": [
+       "Prime de risque souverain et probabilité de scénarios.",
+       "CDS souverain versus écart de rendement.",
+       "Effet sur les banques détentrices de dette d'État.",
+       "Durée du risque : événement ponctuel versus tendance."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Spread OAT-Bund",
+       "definition": "Écart entre le rendement du 10 ans français et celui du 10 ans allemand, mesure de la prime de risque sur la France."
+      }
+     ],
+     "sources": [
+      {
+       "title": "French government bonds rally on Lisnard polling surge",
+       "url": "https://www.ft.com/content/049e215d-8e78-48dd-80e4-b99c46525a50?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      },
+      {
+       "title": "La dette française est devenue un thermomètre du risque géopolitique",
+       "url": "https://www.agefi.fr/news/economie-marches/la-dette-francaise-est-devenue-un-thermometre-du-risque-geopolitique",
+       "source": "L'Agefi"
+      }
+     ]
+    },
+    {
+     "title": "IA : 4 dollars sur 10 du S&P 500 en dépendent, et les investisseurs hésitent à acheter la baisse",
+     "theme": "vol_derivatives",
+     "lead": "La concentration du marché sur l'IA nourrit la volatilité, même si les valorisations ont reculé.",
+     "what": "Selon MarketWatch, environ 4 dollars sur 10 du S&P 500 reposent directement sur le déploiement de l'IA, d'après une estimation citée, alors que Jensen Huang est sous le feu des critiques et que la volatilité autour de l'IA augmente. Le FT indique que Wall Street devait ouvrir en baisse après de nouvelles craintes sur l'IA, avec SoftBank, investisseur d'OpenAI, parmi les plus fortes baisses en Asie. L'Agefi écrit que les investisseurs en actions hésitent à acheter la baisse : un premier rebond a ramené Wall Street à ses niveaux de mi-novembre, mais l'environnement reste incertain, malgré un net recul des valorisations. Données : S&P 500 à 7 401,26 au 2 décembre, Nasdaq à 24 773,02 au 3 décembre, VIX à 18,38 au 2 décembre (-35 % sur une semaine, -13,1 % sur un mois).",
+     "why": "Quand une part importante d'un indice dépend d'un même thème, la diversification de l'indice est moindre : un choc sur ce thème affecte l'indice entier. La volatilité implicite mesure le prix de la protection ; elle baisse quand le rebond rassure, mais remonte si de nouveaux chocs surviennent. L'hésitation à « acheter la baisse » indique un manque de conviction : le marché attend de savoir si les récentes craintes sont passagères ou structurelles.",
+     "impact": "Un VIX à 18,38 reste inférieur à celui de fin novembre, ce qui réduit les coupons des autocalls indexés sur le S&P 500 par rapport à la semaine dernière à taux comparables. Pour des produits sur le Nasdaq-100 ou sur des titres de l'IA, la volatilité de titre et le skew restent plus élevés que celle de l'indice large. Dans un panier worst-of, la forte corrélation entre valeurs de l'IA diminue l'avantage de diversification. Les options de vente protègent contre une baisse, à un coût qui monte avec la volatilité.",
+     "interview": {
+      "question": "Quand 40 % d'un indice dépend d'un seul thème, que deviennent sa volatilité, sa corrélation interne et le prix des produits structurés qui l'ont pour sous-jacent ?",
+      "hints": [
+       "Concentration et risque systématique.",
+       "VIX, volatilité réalisée et volatilité implicite.",
+       "Corrélation implicite et worst-of.",
+       "Effet sur le coupon et la barrière d'un autocall."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Corrélation implicite",
+       "definition": "Corrélation moyenne entre les composantes d'un indice, déduite des prix des options sur l'indice et sur ses composantes."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Nvidia's Jensen Huang is under fire and AI volatility is rising. Here's how exposed the S&P 500 really is.",
+       "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
+       "source": "MarketWatch"
+      },
+      {
+       "title": "Wall Street set to open lower after new AI fears spook investors",
+       "url": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Les investisseurs en actions hésitent à acheter la baisse",
+       "url": "https://www.agefi.fr/news/economie-marches/les-investisseurs-en-actions-hesitent-a-acheter-la-baisse",
+       "source": "L'Agefi"
+      }
+     ]
+    },
+    {
+     "title": "Gaz européen : les stocks baissent au rythme le plus rapide en dix ans",
+     "theme": "fx_commodities",
+     "lead": "Une vague de froid précoce et des tensions géopolitiques fragilisent l'approvisionnement avant 2027.",
+     "what": "Selon L'Agefi, avec la vague de froid précoce, les tensions géopolitiques au Qatar et le risque de demande concurrente en provenance d'Asie, les réserves de gaz de l'Union européenne ont diminué en octobre-novembre à leur rythme le plus rapide depuis dix ans ; le niveau des stocks fait redouter un risque de pénurie ou, à tout le moins, de nouvelles difficultés de réapprovisionnement en 2027. Les niveaux de stocks et les prix du gaz ne figurent pas dans nos données. Le Brent est à 98,28 dollars au 1er décembre (-18,2 % sur un mois) ; la zone euro affiche une inflation de 3,7 % en novembre selon le FT.",
+     "why": "Le gaz sert au chauffage, à l'industrie et à la production d'électricité : une baisse rapide des stocks augmente le risque de prix élevés et de rationnement en cas d'hiver rigoureux. Les stocks se reconstituent en été : un niveau bas en sortie d'hiver impose d'acheter plus et plus cher, ce qui explique l'inquiétude pour 2027. Les facteurs cités (froid, Qatar, Asie) sont des éléments de l'offre et de la demande ; leur poids respectif n'est pas précisé.",
+     "impact": "Un gaz plus cher alimente l'inflation, pèse sur les marges des industriels énergo-intensifs et soutient les valeurs énergétiques ; il réduit la marge de manœuvre de la BCE (réunion les 16-17 décembre). Sur les marchés, les spreads des émetteurs industriels et la volatilité des options sur gaz peuvent augmenter ; ce lien reste une hypothèse. Pour les produits structurés indexés sur les matières premières énergétiques, la volatilité élevée finance des coupons plus généreux, au prix d'un risque de barrière accru.",
+     "interview": {
+      "question": "Pourquoi le niveau des stocks de gaz en sortie d'hiver influence-t-il les prix et l'inflation européenne, et par quels canaux touche-t-il le crédit des entreprises industrielles ?",
+      "hints": [
+       "Cycle de stockage et saisonnalité.",
+       "Concurrence Asie-Europe sur le GNL.",
+       "Inflation importée et politique de la BCE.",
+       "Marges des industriels et spreads de crédit."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "GNL",
+       "definition": "Gaz naturel liquéfié, transporté par navire, qui relie les marchés régionaux du gaz."
+      }
+     ],
+     "sources": [
+      {
+       "title": "L'Europe joue un jeu dangereux avec son stock de gaz naturel",
+       "url": "https://www.agefi.fr/news/economie-marches/leurope-joue-un-jeu-dangereux-avec-son-stock-de-gaz-naturel",
+       "source": "L'Agefi"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-03",
    "generated_at": "2026-12-03T05:55:00+00:00",
    "brief": [
@@ -3837,174 +4000,7 @@
      ]
     }
    ]
-  },
-  {
-   "date": "2026-11-03",
-   "generated_at": "2026-11-03T05:55:00+00:00",
-   "brief": [
-    "Bilan d'octobre : énergie chère, hausse des taux longs mondiaux, spread français et correction des valeurs IA ont fait du mois, selon L'Agefi, un « mois de tous les dangers » ; le FT parle du pire mois du Nasdaq depuis plus d'un an, avant un début de semaine plus calme.",
-    "Pétrole : Goldman Sachs voit le Brent à 130 $ en moyenne l'an prochain, et jusqu'à 140 $ si les tensions au Moyen-Orient s'aggravent ; le Brent était à 123,1 $ le 27 octobre dans nos données.",
-    "Taux : le 10 ans français (TEC 10) est à 4,909 % le 2 novembre contre 3,37 % pour le Bund, soit environ 154 points de base d'écart ; le taux de dépôt de la BCE reste affiché à 2,5 % dans nos données.",
-    "Crédit : Alstom chute de 28 % après un avertissement sur ses résultats et un plan de réduction de 2 milliards d'euros de dette (FT).",
-    "Régulation : l'AMF demande aux fonds monétaires de renforcer leurs tampons de liquidité ; l'activité manufacturière de la zone euro reste en expansion (PMI à 52,7 en octobre)."
-   ],
-   "articles": [
-    {
-     "title": "Octobre 2026 : un mois de tous les dangers pour les marchés, et un début de novembre plus calme",
-     "theme": "equities",
-     "lead": "Énergie, taux longs, spread français et valeurs IA ont pesé en même temps sur les marchés en octobre ; le début de novembre apporte un répit.",
-     "what": "Selon L'Agefi, octobre cumule la flambée des prix de l'énergie, la hausse des taux longs mondiaux, l'envolée du spread de la France et la correction sur les valeurs de l'IA. Le FT note que le sell-off mondial de l'IA se calme après le pire mois du Nasdaq depuis plus d'un an, aidé par la baisse du pétrole. MarketWatch rapporte que les marchés actions et obligataires jettent un doute sur la durabilité du thème IA. Nos données donnent le Nasdaq à 26 184,72 le 29 octobre (-2,29 % sur un mois), le Dow Jones à 51 770,31 le 30 octobre (-1,09 %) et le Nikkei à 63 290,11 (-2,12 %). Le VIX est à 17,2 le 29 octobre.",
-     "why": "Quand plusieurs risques se cumulent, les marchés ne réagissent pas à chacun séparément : la hausse des taux longs réduit la valeur actuelle des profits futurs, ce qui pèse surtout sur les valeurs de croissance comme l'IA, tandis que l'énergie chère alimente l'inflation. Le FT évoque aussi la question de la corrélation entre actions et obligations : lorsque les deux baissent ensemble, la diversification classique protège moins. Un rebond de début de semaine ne prouve rien sur la tendance : le FT précise qu'il est aidé par la baisse du pétrole, ce qui reste un facteur fragile. Nos séries de marché ont plusieurs jours de retard et ne reflètent pas la séance du jour.",
-     "impact": "Une volatilité qui reste modérée (VIX autour de 17) alors que les marchés ont connu un mois difficile limite le coupon qu'un émetteur peut offrir sur un autocall, tout en laissant des barrières plus proches des cours qu'il y a un mois. Si la corrélation actions-obligations devient positive, les portefeuilles mixtes et les produits à capital protégé, qui combinent un zéro-coupon et une option, sont plus difficiles à couvrir. Pour les banques d'investissement, la volatilité sur plusieurs classes d'actifs soutient en principe la demande de couverture et l'activité de trading, mais complique la gestion des risques.",
-     "interview": {
-      "question": "En octobre, actions et obligations ont souffert en même temps : pourquoi la corrélation actions-obligations compte-t-elle pour un gérant et pour un structureur ?",
-      "hints": [
-       "Diversification qui fonctionne quand la corrélation est négative.",
-       "Rôle de l'inflation et des taux longs dans la corrélation.",
-       "Effet sur la couverture d'un produit à capital protégé.",
-       "Distinguer volatilité implicite et volatilité réalisée."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "Corrélation actions-obligations",
-       "definition": "Mesure de la tendance des actions et des obligations à évoluer ensemble ; négative, elle permet la diversification."
-      }
-     ],
-     "sources": [
-      {
-       "title": "En octobre, les vents contraires se sont abattus sur les marchés financiers",
-       "url": "https://www.agefi.fr/news/economie-marches/en-octobre-les-vents-contraires-se-sont-abattus-sur-les-marches-financiers",
-       "source": "L'Agefi"
-      },
-      {
-       "title": "Global AI sell-off eases after Nasdaq's worst month in over a year",
-       "url": "https://www.ft.com/content/d7fe99f8-d292-4cb5-a8fd-45be0f8cc2b3?syn-25a6b1a6=1",
-       "source": "Financial Times"
-      },
-      {
-       "title": "Tech stocks enter November after a brutal October: Is it time to buy the dip?",
-       "url": "https://www.marketwatch.com/story/tech-stocks-enter-november-after-a-brutal-october-is-it-time-to-buy-the-dip-09d8aff8?mod=mw_rss_topstories",
-       "source": "MarketWatch"
-      }
-     ]
-    },
-    {
-     "title": "Pétrole : Goldman Sachs imagine un Brent à 130 $ en moyenne l'an prochain",
-     "theme": "fx_commodities",
-     "lead": "La banque américaine relève ses scénarios de prix du Brent, jusqu'à 140 $ si les tensions au Moyen-Orient s'aggravent.",
-     "what": "Selon MarketWatch, les analystes de Goldman Sachs estiment que le Brent pourrait atteindre en moyenne 130 $ le baril l'an prochain, et 140 $ si les tensions au Moyen-Orient s'aggravent. Le FT ajoute que la baisse récente du pétrole a aidé les valeurs technologiques américaines à démarrer la semaine en hausse. Nos données donnent le Brent à 123,10 $ le 27 octobre (-3,92 % sur la journée, +6,84 % sur une semaine, +6,11 % sur un mois) ; cette série date de plusieurs jours et ne reflète pas le niveau du jour. L'EUR/USD est à 1,1172 le 30 octobre.",
-     "why": "Une prévision de banque est un scénario conditionnel : elle repose sur des hypothèses d'offre, de demande et de risque géopolitique, et peut être révisée. La différence entre 130 $ en moyenne et 140 $ dans le scénario tendu illustre la prime de risque liée aux perturbations d'approvisionnement. Un pétrole durablement cher agit comme une taxe sur les pays importateurs et alimente l'inflation énergétique, ce qui limite la marge de manœuvre des banques centrales. Les opérateurs réagissent aussi à chaque nouvelle sur le conflit : d'où la volatilité du prix, qui baisse parfois fortement en quelques jours avant de remonter.",
-     "impact": "Pour les produits structurés indexés sur le Brent ou sur des actions pétrolières, un baril volatil rend les options plus chères, donc des coupons potentiellement plus élevés, avec un risque de barrière accru en cas de retournement. Une inflation énergétique plus durable soutient les anticipations d'inflation et pèse sur les obligations longues, ce qui relève les taux d'actualisation. Pour la zone euro, importatrice nette, un pétrole cher pèse sur l'euro et sur la croissance. Les compagnies pétrolières voient leurs profits s'envoler, ce qui améliore leur crédit, mais ces profits sont cycliques.",
-     "interview": {
-      "question": "Goldman Sachs publie deux scénarios de Brent, 130 $ et 140 $ : comment un structureur utilise-t-il ce type de prévision, et pourquoi ne suffit-il pas pour fixer le prix d'une option ?",
-      "hints": [
-       "Les prévisions de prix ne sont pas des prix de marché : l'option se price avec la volatilité implicite et la courbe à terme.",
-       "Backwardation et contango sur les futures de pétrole.",
-       "Prime de risque géopolitique.",
-       "Lien avec l'inflation et les décisions des banques centrales."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "Backwardation",
-       "definition": "Situation où le prix à terme d'une matière première est inférieur au prix comptant, signe de tension sur l'offre immédiate."
-      }
-     ],
-     "sources": [
-      {
-       "title": "How oil prices could average $130 per barrel next year, according to Goldman Sachs",
-       "url": "https://www.marketwatch.com/story/how-oil-prices-could-average-130-per-barrel-next-year-according-to-goldman-sachs-235ce32b?mod=mw_rss_topstories",
-       "source": "MarketWatch"
-      },
-      {
-       "title": "Global AI sell-off eases after Nasdaq's worst month in over a year",
-       "url": "https://www.ft.com/content/d7fe99f8-d292-4cb5-a8fd-45be0f8cc2b3?syn-25a6b1a6=1",
-       "source": "Financial Times"
-      }
-     ]
-    },
-    {
-     "title": "Alstom chute de 28 % : avertissement sur résultats et plan de réduction de la dette",
-     "theme": "credit_sovereign",
-     "lead": "Le constructeur ferroviaire coupe ses objectifs pour la seconde fois sous la direction de Martin Sion et prévoit de réduire sa dette de 2 milliards d'euros.",
-     "what": "Selon le FT, les actions d'Alstom ont reculé de 28 % après une seconde alerte sur résultats sous la direction de Martin Sion, accompagnée d'un plan de réduction de la dette de 2 milliards d'euros. L'Agefi précise que le groupe a fortement réduit ses ambitions pour son exercice décalé 2026-2027 à cause de difficultés sur un programme de trains régionaux, et que son titre plongeait de plus de 20 %. La lettre FirstFT du FT mentionne par ailleurs une chute des prix des obligations à haut rendement, sans en détailler l'ampleur dans le résumé disponible.",
-     "why": "Une alerte sur résultats signifie que l'entreprise prévoit des profits inférieurs à ses objectifs précédents. Lorsque les difficultés viennent d'un contrat précis, comme ici un programme de trains régionaux, les investisseurs se demandent si le problème est isolé ou symptomatique de la gestion des projets. Le plan de réduction de la dette est un signal destiné aux créanciers : il vise à préserver la notation de crédit et à rassurer les marchés obligataires. Une deuxième alerte en peu de temps réduit la crédibilité du management, d'où la forte réaction du cours. Nos sources ne donnent pas la notation actuelle du groupe : on ne peut donc pas dire si elle est menacée.",
-     "impact": "Pour les créanciers, une dégradation du profil de crédit élargit en général le spread des obligations de l'émetteur et augmente le coût de sa dette ; le plan de désendettement vise à limiter ce mouvement. Pour les produits structurés dont le sous-jacent est Alstom, une chute de près de 28 % peut avoir franchi des barrières de protection, ce qui expose les clients à une perte en capital selon les termes. Une volatilité implicite plus élevée enchérit les options sur le titre. Plus largement, un stress sur le haut rendement durcit les conditions de financement des émetteurs les plus fragiles.",
-     "interview": {
-      "question": "Une entreprise annonce un plan de réduction de dette de 2 milliards d'euros après un avertissement sur résultats : que regardez-vous pour juger son risque de crédit ?",
-      "hints": [
-       "Levier (dette nette/EBITDA) et couverture des intérêts.",
-       "Génération de trésorerie et échéancier de la dette.",
-       "Notation et spread de crédit.",
-       "Conséquences pour les actionnaires et pour les produits structurés sur le titre."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "Profit warning",
-       "definition": "Annonce par laquelle une entreprise prévient que ses résultats seront inférieurs à ses prévisions précédentes."
-      }
-     ],
-     "sources": [
-      {
-       "title": "Alstom shares tumble 28% after train maker cuts profit forecast",
-       "url": "https://www.ft.com/content/95723b31-c35b-4d68-9abe-9e082e95e362?syn-25a6b1a6=1",
-       "source": "Financial Times"
-      },
-      {
-       "title": "Alstom coupe à la hache dans ses objectifs annuels et s'effondre en Bourse",
-       "url": "https://www.agefi.fr/news/entreprises/alstom-coupe-a-la-hache-dans-ses-objectifs-annuels",
-       "source": "L'Agefi"
-      },
-      {
-       "title": "FirstFT: Donald Trump makes his final pitch to voters",
-       "url": "https://www.ft.com/content/703dd322-e880-4bbf-80f8-8b0efda1831c?syn-25a6b1a6=1",
-       "source": "Financial Times"
-      }
-     ]
-    },
-    {
-     "title": "L'AMF demande aux fonds monétaires de relever leurs tampons de liquidité",
-     "theme": "regulation",
-     "lead": "Le régulateur français veut que les fonds monétaires détectent plus tôt les tensions de liquidité et réagissent plus vite.",
-     "what": "Selon L'Agefi, l'AMF demande aux fonds monétaires de relever leurs tampons de liquidité et insiste sur la détection précoce des tensions et sur la rapidité des mesures correctrices. L'enjeu concerne un marché français dont les encours approchent 480 milliards d'euros en août 2026. Par ailleurs, l'Agefi indique que l'activité manufacturière de la zone euro a continué d'augmenter en octobre, avec un indice PMI de 52,7. Nos données donnent l'€STR à 2,44 % le 30 octobre et le taux de dépôt de la BCE à 2,5 %.",
-     "why": "Un fonds monétaire investit dans des titres de dette très courts pour offrir une valeur liquidative stable et un accès rapide au cash. Si beaucoup d'investisseurs retirent leur argent en même temps, le fonds doit vendre des titres, parfois à perte, ce qui peut amplifier une crise de liquidité : c'est ce que les autorités cherchent à prévenir. Un tampon de liquidité, c'est-à-dire une part d'actifs convertibles immédiatement en cash, permet de faire face aux rachats sans vendre dans de mauvaises conditions. Le contexte de taux élevés et de tensions de marché explique l'attention des régulateurs, même si l'article ne signale pas de problème précis.",
-     "impact": "Des tampons plus élevés réduisent légèrement le rendement des fonds monétaires, car une part plus importante est placée en actifs très liquides moins rémunérateurs. Ces fonds sont de gros acheteurs de papier commercial, de certificats de dépôt et de titres d'État courts : une exigence de liquidité accrue peut modifier leur demande pour des échéances plus longues, donc le coût de financement à court terme des banques et des entreprises. Pour les produits structurés et les notes à capital protégé, ce marché sert de référence de taux court. Le secteur de la gestion d'actifs devra ajuster ses procédures de suivi de la liquidité.",
-     "interview": {
-      "question": "Pourquoi un fonds monétaire peut-il connaître une crise de liquidité, et à quoi sert un tampon de liquidité ?",
-      "hints": [
-       "Transformation de liquidité : actifs courts mais pas toujours vendables sans décote.",
-       "Risque de rachats massifs et effet de panique.",
-       "Mesures de régulation : frais de sortie, gates, ratios de liquidité.",
-       "Lien avec les marchés de financement à court terme."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "Tampon de liquidité",
-       "definition": "Part des actifs d'un fonds détenue sous forme facilement convertible en cash pour faire face aux demandes de rachat."
-      },
-      {
-       "term": "PMI",
-       "definition": "Indice d'enquête auprès des directeurs d'achats ; au-dessus de 50, il signale une expansion de l'activité."
-      }
-     ],
-     "sources": [
-      {
-       "title": "L'AMF demande aux fonds monétaires de relever leurs tampons de liquidité",
-       "url": "https://www.agefi.fr/asset-management/actualites/lamf-demande-aux-fonds-monetaires-de-relever-leurs-tampons-de-liquidite",
-       "source": "L'Agefi"
-      },
-      {
-       "title": "L'activité manufacturière dans la zone euro a continué d'augmenter en octobre",
-       "url": "https://www.agefi.fr/news/economie-marches/lactivite-manufacturiere-dans-la-zone-euro-a-continue-daugmenter-en-octobre",
-       "source": "L'Agefi"
-      }
-     ]
-    }
-   ]
   }
  ],
- "updated_at": "2026-12-03T05:55:00+00:00"
+ "updated_at": "2026-12-04T05:55:00+00:00"
 }
