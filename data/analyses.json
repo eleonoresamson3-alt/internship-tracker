@@ -1,6 +1,179 @@
 {
  "days": [
   {
+   "date": "2026-12-06",
+   "generated_at": "2026-12-06T05:55:00+00:00",
+   "brief": [
+    "Emploi américain : l'économie a perdu 6 000 postes nets en novembre, alors que les économistes attendaient 86 000 créations ; les estimations de septembre et d'octobre sont aussi revues à la baisse, et le chômage baisse à 4 % (L'Agefi, Le Monde, FT). Le FT estime néanmoins que ces données ne devraient pas empêcher la Fed et la BCE de relever leurs taux en décembre, comme annoncé.",
+    "Actions : le Nasdaq a perdu 2,37 % vendredi à 24 186,78 et le Dow Jones 0,77 % ; le Nikkei recule de 2,7 % à 59 944,73. L'Agefi lie la baisse à des informations selon lesquelles les revenus d'OpenAI n'auraient pas progressé ces deux derniers mois. Nvidia reconnaît des « faiblesses importantes » dans ses contrôles internes, et Jensen Huang sera à nouveau entendu le 10 décembre.",
+    "Produits structurés : la volatilité du secteur technologique fait monter les coupons des autocalls, selon l'observatoire Aydo (L'Agefi).",
+    "Taux : le 10 ans français est à 4,568 % et le Bund à 3,31 % au 4 décembre, soit environ 126 points de base d'écart ; le 10 ans américain est à 5,08 % au 3 décembre (donnée de trois jours). Brent à 98,28 dollars au 1er décembre.",
+    "Flux : les fonds monétaires ont collecté plus de 96 milliards de dollars en une semaine (Bank of America) ; la collecte des ETF domiciliés en Europe atteint 53 milliards d'euros en novembre. Agenda : Fed les 8-9 décembre, BCE les 16-17 décembre."
+   ],
+   "articles": [
+    {
+     "title": "Emploi américain : -6 000 postes en novembre, mais la Fed et la BCE resteraient sur leur trajectoire",
+     "theme": "central_banks",
+     "lead": "Un chiffre bien plus faible qu'attendu à quelques jours de la réunion de la Fed, mais le FT juge que le cap des banques centrales ne devrait pas changer.",
+     "what": "Selon L'Agefi et le FT, l'économie américaine a perdu 6 000 postes nets en novembre alors que les économistes anticipaient 86 000 créations ; les estimations de septembre et octobre ont aussi été revues à la baisse. Le Monde précise que le taux de chômage a baissé à 4 %, ce que le journal relie au solde migratoire négatif, et L'Agefi indique que les taux reculent après la publication. Dans une chronique, le FT écrit que les données de la semaine ne devraient pas dissuader la Fed et la BCE de procéder à des hausses de taux « bien annoncées » lors de leurs réunions de décembre. Nos séries de taux américains s'arrêtent au 3 décembre (2 ans à 4,86 %, 10 ans à 5,08 %) et ne montrent pas la réaction de vendredi. Le taux de dépôt de la BCE est à 2,5 %.",
+     "why": "Un chiffre d'emploi inférieur à l'attente de 92 000 postes est un fort écart : il alimente le débat sur un ralentissement. Mais un chômage en baisse à 4 % malgré des destructions d'emplois peut s'expliquer par une offre de travail qui diminue : si les entrées de population active reculent, moins de créations d'emplois suffisent à stabiliser le chômage. Une Fed attentive à l'inflation peut donc juger la donnée moins alarmante qu'elle n'en a l'air. Le FT juge que les hausses sont déjà bien signalées : nos sources n'en donnent ni l'ampleur ni la probabilité exactes.",
+     "impact": "La surprise a fait reculer les rendements d'après L'Agefi, ce qui soutient les actions de croissance et le prix des obligations. Une Fed qui monte ses taux alors que l'emploi se contracte pourrait alimenter le risque de récession et aplatir la courbe, ce que nos données ne permettent pas de vérifier. Pour les produits structurés en dollars, des taux plus bas réduisent le budget d'option d'une note à capital protégé. L'EUR/USD est à 1,0801 au 4 décembre (-0,24 %). Les réunions de décembre (Fed 8-9, BCE 16-17) sont déterminantes.",
+     "interview": {
+      "question": "Un chiffre d'emploi américain très inférieur au consensus, avec un chômage qui baisse : comment l'interprétez-vous, et que fait la Fed ?",
+      "hints": [
+       "Distinction entre créations d'emplois et taux de chômage.",
+       "Rôle de l'offre de travail et de l'immigration.",
+       "Réaction des taux courts et de la courbe.",
+       "Arbitrage inflation-emploi dans la décision de décembre."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Offre de travail",
+       "definition": "Nombre de personnes disponibles pour travailler ; sa baisse peut faire reculer le chômage sans créations d'emplois."
+      }
+     ],
+     "sources": [
+      {
+       "title": "L'économie américaine détruit des emplois de manière inattendue, les taux reculent",
+       "url": "https://www.agefi.fr/news/economie-marches/leconomie-americaine-detruit-des-emplois-de-maniere-inattendue-les-taux-reculent",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "US economy unexpectedly loses 6,000 jobs in November",
+       "url": "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Treading water",
+       "url": "https://www.ft.com/content/973410de-30c4-4499-9e22-0534727bd70a",
+       "source": "Financial Times"
+      }
+     ]
+    },
+    {
+     "title": "Nasdaq -2,4 % : les doutes sur la croissance d'OpenAI et les contrôles internes de Nvidia",
+     "theme": "equities",
+     "lead": "Les craintes autour de l'IA reviennent, entre revenus plus faibles qu'attendu et gouvernance d'un géant des puces.",
+     "what": "Selon L'Agefi, qui s'exprime au conditionnel, OpenAI n'aurait pas enregistré de hausse de ses revenus au cours des deux derniers mois et serait en retard sur ses prévisions ; le contrat à terme sur le Nasdaq a réagi à la baisse. Le Monde rapporte que Nvidia reconnaît des « faiblesses importantes » dans ses contrôles internes, que Donald Trump continue de soutenir Jensen Huang, et que ce dernier doit être entendu à huis clos le 10 décembre par la commission du renseignement de la Chambre. Le Nasdaq a perdu 2,37 % vendredi à 24 186,78 (-6,02 % sur un mois), le Dow Jones 0,77 % et le Nikkei 2,7 %. Le VIX était à 18,46 le 3 décembre. Dans une tribune au Monde, Patrick Artus redoute une double crise financière : l'emballement des investissements dans l'IA pourrait déclencher une crise sur les actions et sur les dettes publiques, qui se nourriraient mutuellement.",
+     "why": "La valorisation des acteurs de l'IA repose sur des croissances de revenus très élevées : une information selon laquelle les revenus d'un acteur de référence du secteur stagnent pourrait remettre en cause ces trajectoires, et donc les dépenses d'investissement en puces et en centres de données. Pour Nvidia, des contrôles internes jugés faibles ajoutent un risque de gouvernance. L'analyse d'Artus est une opinion, et un scénario, non un fait. Les informations sur OpenAI sont rapportées au conditionnel et ne sont pas confirmées dans nos sources.",
+     "impact": "Le Nasdaq-100, dominé par quelques valeurs de l'IA, est le plus exposé ; une baisse de 2,4 % en une séance est sensible. La volatilité implicite remonte généralement après un tel choc : un VIX à 18,46 au 3 décembre ne tient pas compte de la séance de vendredi. Pour les autocalls sur le Nasdaq-100 ou des titres de l'IA, la barrière est plus proche en cas de baisse prolongée. Pour le crédit, des dettes d'entreprises finançant des centres de données seraient affectées si les revenus déçoivent, ce que nos sources ne documentent pas.",
+     "interview": {
+      "question": "Comment une publication de croissance de revenus d'un acteur de l'IA se transmet-elle aux valorisations de ses fournisseurs, aux indices et aux produits structurés ?",
+      "hints": [
+       "Chaîne de valeur : revenus des clients, investissements, chiffre d'affaires des fournisseurs.",
+       "Concentration des indices.",
+       "Hausse de la volatilité implicite après un choc.",
+       "Risque de barrière sur autocall."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Contrat à terme sur indice",
+       "definition": "Instrument dérivé qui permet de s'exposer à un indice à une date future ; ses variations hors séance servent d'indicateur d'ouverture."
+      }
+     ],
+     "sources": [
+      {
+       "title": "La croissance d'OpenAI inquiète et fait tanguer Wall Street",
+       "url": "https://www.agefi.fr/news/economie-marches/la-croissance-dopenai-inquiete-et-fait-tanguer-wall-street",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "Affaire Nvidia : le groupe reconnaît des « faiblesses importantes » dans ses contrôles internes ; Donald Trump continue de soutenir Jensen Huang",
+       "url": "https://www.lemonde.fr/international/article/2026/12/05/affaire-nvidia-le-groupe-reconnait-des-faiblesses-importantes-dans-ses-controles-internes-donald-trump-continue-de-soutenir-jensen-huang_6818332_3210.html",
+       "source": "Le Monde"
+      },
+      {
+       "title": "Patrick Artus : « C'est une double crise financière qu'il faut aujourd'hui redouter dans les pays de l'OCDE »",
+       "url": "https://www.lemonde.fr/idees/article/2026/12/05/patrick-artus-c-est-une-double-crise-financiere-qu-il-faut-aujourd-hui-redouter-dans-les-pays-de-l-ocde_6818537_3232.html",
+       "source": "Le Monde"
+      }
+     ]
+    },
+    {
+     "title": "Autocalls : la volatilité de la tech fait monter les coupons",
+     "theme": "structured",
+     "lead": "Pourquoi des marchés agités rendent les produits à barrière plus rémunérateurs, et à quel risque.",
+     "what": "Selon L'Agefi, qui cite l'observatoire de la fintech Aydo, les récents soubresauts du secteur technologique propulsent les rendements des coupons des autocalls. Le résumé ne donne ni les niveaux de coupon ni les sous-jacents concernés. Dans le même temps, L'Agefi rapporte que les fonds monétaires ont collecté plus de 96 milliards de dollars en une semaine en début décembre, selon le Flow Show de Bank of America, et que la collecte des ETF domiciliés en Europe a atteint 53 milliards d'euros le mois dernier, soit 30 % de plus que sur l'ensemble de 2025. L'Agefi indique aussi que la puissance de calcul fait son entrée sur le marché des dérivés en Europe, avec la possibilité de se couvrir ou de spéculer sur les GPU depuis Chypre.",
+     "why": "Un autocall verse un coupon et rembourse par anticipation si le sous-jacent est au-dessus d'un seuil à une date d'observation ; en cas de forte baisse, l'investisseur peut perdre du capital si une barrière est franchie. L'investisseur est de fait vendeur d'un put : plus la volatilité est élevée, plus ce put vaut cher, et plus le coupon proposé peut être élevé. Un coupon plus élevé n'est donc pas un cadeau, mais la contrepartie d'un risque plus grand. Les chiffres de collecte montrent à la fois une demande de liquidité sans risque et un appétit pour les actions via les ETF.",
+     "impact": "Pour un émetteur, plus la volatilité est élevée, plus le coût de couverture de l'option vendue au client est important, ce qui justifie le coupon. Sur des paniers worst-of de valeurs technologiques, la forte corrélation limite l'effet de diversification. Une hausse de la volatilité réalisée peut aussi rapprocher les barrières. Les taux élevés (10 ans américain à 5,08 % au 3 décembre) soutiennent la composante obligataire. Les dérivés sur puissance de calcul sont un marché naissant : leur liquidité et leur référence de prix ne sont pas décrites dans nos sources.",
+     "interview": {
+      "question": "Pourquoi le coupon d'un autocall augmente-t-il quand la volatilité monte, et quels risques l'investisseur prend-il en contrepartie ?",
+      "hints": [
+       "Vente implicite d'un put (barrière) par l'investisseur.",
+       "Volatilité implicite, coupon et probabilité de rappel.",
+       "Risque de perte en capital et de gap.",
+       "Rôle de la corrélation dans un panier worst-of."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Autocall",
+       "definition": "Produit structuré à remboursement anticipé automatique si le sous-jacent atteint un seuil à une date d'observation, avec barrière de protection."
+      }
+     ],
+     "sources": [
+      {
+       "title": "La volatilité du secteur technologique profite aux produits structurés",
+       "url": "https://www.agefi.fr/patrimoine/epargne/la-volatilite-du-secteur-technologique-profite-aux-produits-structures",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "Les investisseurs mondiaux se sont rués sur les fonds monétaires début décembre 2026",
+       "url": "https://www.agefi.fr/asset-management/actualites/les-investisseurs-mondiaux-se-sont-rues-sur-les-fonds-monetaires-debut-decembre-2026",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "Wall Street aimante les épargnants européens, ruée record sur les ETF",
+       "url": "https://www.agefi.fr/etf/wall-street-aimante-les-epargnants-europeens-ruee-record-sur-les-etf",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "La puissance de calcul fait son entrée sur le marché des dérivés en Europe",
+       "url": "https://www.agefi.fr/asset-management/actualites/la-puissance-de-calcul-fait-son-entree-sur-le-marche-des-derives-en-europe",
+       "source": "L'Agefi"
+      }
+     ]
+    },
+    {
+     "title": "Crédit : les gérants passent à l'offensive, la France se dirige vers un 49-3",
+     "theme": "credit_sovereign",
+     "lead": "Des spreads plus larges attirent les investisseurs, tandis que le budget français reste un point de vigilance.",
+     "what": "Selon L'Agefi, les sociétés de gestion sont désormais plus optimistes sur le marché du crédit, à un niveau inédit depuis février, à la veille de la guerre en Iran ; les niveaux de rendement et l'écartement des spreads offrent des opportunités. En France, L'Agefi rapporte que le gouvernement s'oriente vers un 49-3 pour faire passer un budget amélioré, Bercy jugeant que la loi spéciale serait une catastrophe. Dans nos données, le 10 ans français est à 4,568 % au 4 décembre (-31,2 points de base sur un mois), le 2 ans à 3,49 %, et le Bund 10 ans à 3,31 % : l'écart OAT-Bund est d'environ 126 points de base, contre environ 138 le 27 novembre.",
+     "why": "Quand les spreads de crédit s'élargissent, le rendement exigé pour porter le risque d'émetteur augmente : c'est une opportunité pour un investisseur qui juge le risque de défaut surestimé. L'optimisme des gérants est un indicateur de sentiment, qui n'est pas une prévision. Pour la dette souveraine, l'absence de budget pèserait sur la confiance et donc sur la prime de risque ; le recours au 49-3 est une option politique qui évite cette situation mais comporte son propre risque de contestation.",
+     "impact": "Un crédit mieux rémunéré améliore le rendement des fonds obligataires et des produits structurés dont la jambe obligataire est investie en crédit. Un spread OAT-Bund en baisse réduit le coût de financement de l'État et des banques françaises. Les marges d'incertitude sur le budget gardent toutefois une prime : un rejet du texte ou une motion de censure ferait probablement remonter l'écart, ce qui est une hypothèse et non un constat. Nos données ne contiennent pas de série de spreads de crédit d'entreprises.",
+     "interview": {
+      "question": "Quand les spreads de crédit s'élargissent, comment décidez-vous si c'est une opportunité ou un signal de risque, et que dit l'écart OAT-Bund sur le risque France ?",
+      "hints": [
+       "Spread, probabilité de défaut et taux de recouvrement.",
+       "Rendement total versus spread.",
+       "Sentiment des gérants comme indicateur contrarien.",
+       "Lien entre budget, notation et prime souveraine."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Loi spéciale",
+       "definition": "Texte permettant à l'État de percevoir les impôts et d'engager les dépenses essentielles en l'absence de budget voté."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Les investisseurs sur le crédit passent à l'offensive",
+       "url": "https://www.agefi.fr/news/economie-marches/les-investisseurs-sur-le-credit-passent-a-loffensive",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "Le gouvernement s'oriente vers un 49-3 pour faire passer un budget amélioré",
+       "url": "https://www.agefi.fr/news/economie-marches/le-gouvernement-soriente-vers-un-49-3-pour-faire-passer-un-budget-ameliore",
+       "source": "L'Agefi"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-04",
    "generated_at": "2026-12-04T05:55:00+00:00",
    "brief": [
@@ -3656,351 +3829,7 @@
      ]
     }
    ]
-  },
-  {
-   "date": "2026-11-05",
-   "generated_at": "2026-11-05T05:55:00+00:00",
-   "brief": [
-    "Élections américaines : après la victoire des démocrates aux élections de mi-mandat, les marchés ont rebondi après quelques heures de panique en Asie, selon L'Agefi et le FT, qui y voit un risque politique réduit par un gouvernement divisé.",
-    "Inflation : la zone euro affiche 4 % en octobre selon le FT, le rythme le plus rapide en trois ans ; le taux de dépôt de la BCE est à 2,5 % dans nos données.",
-    "Banques françaises : Fitch dégrade ses perspectives sur Crédit Agricole et BNP Paribas ; Crédit Mutuel Arkéa subit une cyberattaque, détournement évalué à 118 millions d'euros par Le Monde.",
-    "Marchés : le Nasdaq est à 25 372,01 le 3 novembre (+0,83 %, -6,69 % sur un mois), le VIX à 21,15 le 2 novembre (+8,9 % sur la journée) ; le 10 ans français est à 4,928 % le 3 novembre contre 3,38 % pour le Bund.",
-    "IA : AMD rassure avec des ventes de centres de données supérieures aux attentes et une prévision optimiste, selon MarketWatch et L'Agefi."
-   ],
-   "articles": [
-    {
-     "title": "Élections de mi-mandat : les marchés rebondissent après la victoire des démocrates",
-     "theme": "vol_derivatives",
-     "lead": "Après un accès de panique en Asie, les marchés repartent à la hausse : un gouvernement divisé réduirait selon des analystes les risques de politique économique.",
-     "what": "Selon L'Agefi, après quelques heures de panique, les marchés asiatiques ont repris leurs esprits, les contrats à terme sur les indices américains sont passés dans le vert et les marchés européens ont ouvert en hausse après la victoire éclatante des démocrates aux élections de mi-mandat. Le FT note que les contrats à terme américains ont effacé leurs pertes initiales, des analystes estimant qu'un gouvernement divisé réduit les risques de politique économique. Nos données donnent le S&P 500 à 7 541,4 le 2 novembre (-0,51 %), le Nasdaq à 25 372,01 le 3 novembre (+0,83 %) et le VIX à 21,15 le 2 novembre (+8,91 % sur la journée, +38,15 % sur un mois). Ces séries précèdent le résultat des élections.",
-     "why": "Les marchés n'aiment pas l'incertitude : avant un scrutin, la volatilité implicite monte parce que le résultat peut modifier les impôts, les dépenses ou les droits de douane. Un Congrès divisé rend plus difficile l'adoption de lois majeures, ce qui limite les surprises de politique économique, d'où la lecture rassurante du FT, qui reste l'opinion d'analystes. La réaction initiale en Asie, suivie d'un redressement, montre que la première réaction est souvent un excès, vite corrigé quand les opérateurs évaluent les conséquences concrètes. Une étude HFR citée par L'Agefi suggère par ailleurs que les hedge funds font de meilleures performances quand la majorité ne change pas ; ici, d'après les articles, la majorité a basculé.",
-     "impact": "Le VIX, indice de volatilité implicite, a tendance à se comprimer après un événement politique levé : cela renchérit moins les options et réduit les coupons que peuvent offrir les émetteurs d'autocalls. Les secteurs sensibles à la politique, comme les banques, peuvent être revalorisés selon les attentes de réglementation (L'Agefi note que le secteur bancaire profite du résultat). Les contrats à terme sur indices servent de première indication hors séances, mais ils ne garantissent pas la clôture.",
-     "interview": {
-      "question": "Pourquoi la volatilité implicite monte-t-elle avant une élection et se tasse-t-elle après, même si le résultat est surprenant ?",
-      "hints": [
-       "La volatilité implicite price l'incertitude sur un événement daté.",
-       "Une fois l'événement passé, la prime d'incertitude disparaît (vol crush).",
-       "Distinguer volatilité implicite et réalisée.",
-       "Effet sur le prix d'un autocall et sur sa couverture en vega."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "Vol crush",
-       "definition": "Chute rapide de la volatilité implicite après un événement attendu, comme une élection ou des résultats d'entreprise."
-      }
-     ],
-     "sources": [
-      {
-       "title": "Stocks rebound after Democrats' sweep",
-       "url": "https://www.ft.com/content/a0b18705-3bd8-4886-992c-b6062fdec6ea?syn-25a6b1a6=1",
-       "source": "Financial Times"
-      },
-      {
-       "title": "Les marchés grimpent après la déroute électorale de Donald Trump",
-       "url": "https://www.agefi.fr/news/economie-marches/les-marches-restent-calmes-apres-la-deroute-electorale-de-donald-trump",
-       "source": "L'Agefi"
-      },
-      {
-       "title": "Les hedge funds sont plus performants quand la majorité ne change pas au Congrès américain",
-       "url": "https://www.agefi.fr/asset-management/actualites/les-hedge-funds-sont-plus-performants-quand-la-majorite-ne-change-pas-au-congres-americain",
-       "source": "L'Agefi"
-      }
-     ]
-    },
-    {
-     "title": "Zone euro : l'inflation grimpe à 4 % en octobre, son plus haut rythme en trois ans",
-     "theme": "macro_inflation",
-     "lead": "Les prix à la consommation accélèrent dans la zone euro, ce qui complique la tâche de la BCE à un moment de transition à sa tête.",
-     "what": "Selon le FT, l'inflation de la zone euro est montée à 4 % en octobre, le rythme le plus rapide en trois ans. Le FT précise aussi que Bruxelles a fixé aux dirigeants de la zone euro une date limite serrée, vendredi, pour proposer des candidats à la succession de Christine Lagarde. Dans nos données, le taux de dépôt de la BCE est à 2,5 % et l'€STR à 2,445 % le 3 novembre ; le Bund 2 ans est à 3,05 % et le 10 ans à 3,38 % le 4 novembre. L'inflation française, de 3,4 % en octobre selon L'Agefi, est inférieure à ce niveau de la zone.",
-     "why": "Quand l'inflation dépasse nettement l'objectif de la banque centrale, qui est de 2 % dans la zone euro, la pression monte pour relever les taux et freiner la demande. Les articles de ces derniers jours attribuent une grande part de l'inflation à l'énergie, mais le résumé du FT ne détaille pas la composition. Le taux de dépôt à 2,5 % est faible par rapport à une inflation de 4 % : le taux réel, c'est-à-dire corrigé de l'inflation, est négatif, ce qui est une situation accommodante. La BCE se trouve par ailleurs dans une période de transition, ce qui accroît l'attention des marchés sur ses prochaines décisions. Ces éléments sont des constats de chiffres, non une prévision.",
-     "impact": "Une inflation élevée pousse les anticipations de hausses de taux et peut faire monter les rendements courts, en particulier le Bund 2 ans. Pour les produits à capital protégé en euros, des taux plus élevés réduisent le prix du zéro-coupon et libèrent du budget pour la participation. Les produits dont le coupon est indexé sur l'inflation européenne gagnent en valeur. À l'inverse, les obligations à taux fixe perdent de la valeur, ce qui pèse sur les portefeuilles obligataires des banques et des assureurs. La hausse des prix pèse aussi sur la consommation et sur les marges des entreprises.",
-     "interview": {
-      "question": "L'inflation de la zone euro atteint 4 % alors que le taux de dépôt de la BCE est à 2,5 % : que vous dit le taux réel, et que pouvez-vous en conclure sur la politique monétaire ?",
-      "hints": [
-       "Taux réel = taux nominal moins inflation : ici négatif.",
-       "Anticipations d'inflation et crédibilité de la banque centrale.",
-       "Effet sur la courbe des taux et sur le Bund 2 ans.",
-       "Conséquences pour les produits indexés sur l'inflation."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "Taux réel",
-       "definition": "Taux d'intérêt nominal diminué de l'inflation, qui mesure le rendement réel d'un placement."
-      }
-     ],
-     "sources": [
-      {
-       "title": "Eurozone inflation rises to 4% in October",
-       "url": "https://www.ft.com/content/23cedd6f-e550-4869-aee1-e0ec10ae7e51?syn-25a6b1a6=1",
-       "source": "Financial Times"
-      },
-      {
-       "title": "Brussels sets tight deadline for ECB president nominations",
-       "url": "https://www.ft.com/content/c5c430f5-e9b7-434b-851a-565cc43ccb94?syn-25a6b1a6=1",
-       "source": "Financial Times"
-      },
-      {
-       "title": "Le PIB français recule et l'inflation accélère",
-       "url": "https://www.agefi.fr/news/economie-marches/le-pib-francais-recule-et-linflation-accelere",
-       "source": "L'Agefi"
-      }
-     ]
-    },
-    {
-     "title": "Banques françaises : Fitch dégrade ses perspectives, Crédit Mutuel Arkéa victime d'une cyberattaque",
-     "theme": "banks",
-     "lead": "Le secteur bancaire français subit une décision d'agence et un incident de cybersécurité inédit, dans un contexte de marché porteur après les élections américaines.",
-     "what": "Selon L'Agefi, l'agence de notation Fitch a dégradé ses perspectives sur le Crédit Agricole et BNP Paribas, mais la décision est éclipsée par la victoire des démocrates aux élections de mi-mandat, dont profite l'ensemble du secteur bancaire. Par ailleurs, Crédit Mutuel Arkéa a reconnu être victime d'une cyberattaque inédite pour une banque française : le Monde évalue le détournement à 118 millions d'euros, tandis que L'Agefi cite une estimation la plus haute de 133 millions de dollars, la banque disant l'incident désormais « maîtrisé ». Le 10 ans français est à 4,928 % le 3 novembre dans nos données.",
-     "why": "Une perspective d'agence de notation indique la direction probable de la note à moyen terme : une perspective négative signale un risque de dégradation, sans la décider. Pour des banques dont la note est liée à celle de l'État, elle reflète aussi les tensions sur la dette française. Le risque cyber est un risque opérationnel : il ne dépend pas du cycle de crédit mais peut coûter cher en pertes directes, en frais de remédiation et en atteinte à la confiance. Les chiffres du détournement divergent selon les sources, ce qui montre que l'évaluation reste préliminaire. Nos sources ne donnent ni le détail de la décision de Fitch, ni la nature exacte de la perspective.",
-     "impact": "Une dégradation de perspective peut élargir le spread de crédit des banques concernées, donc le coût de leur financement, et se répercuter sur le prix des produits structurés qu'elles émettent : un spread émetteur plus élevé réduit la valeur de la jambe obligataire. Un incident cyber de grande ampleur pousse à investir dans la sécurité et peut alourdir les provisions pour risque opérationnel, avec un effet sur les fonds propres. Pour les clients de produits structurés émis par ces banques, le risque de crédit émetteur reste un élément à examiner, indépendamment de la protection de capital affichée.",
-     "interview": {
-      "question": "Fitch passe en perspective négative deux grandes banques françaises : quelles sont les conséquences pour leur coût de financement et pour les produits structurés qu'elles émettent ?",
-      "hints": [
-       "Différence entre note et perspective.",
-       "Lien entre note de la banque et note de l'État.",
-       "Spread de crédit émetteur et prix de la jambe obligataire.",
-       "Risque opérationnel et risque cyber."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "Perspective (outlook)",
-       "definition": "Indication de la direction probable de la note de crédit à moyen terme : positive, stable ou négative."
-      },
-      {
-       "term": "Risque opérationnel",
-       "definition": "Risque de pertes liées à des défaillances de processus, de systèmes, de personnes ou à des événements externes comme une cyberattaque."
-      }
-     ],
-     "sources": [
-      {
-       "title": "Pour les banques françaises, la défaite de Donald Trump éclipse une décision de Fitch",
-       "url": "https://www.agefi.fr/news/banque-assurance/pour-les-banques-francaises-la-defaite-de-donald-trump-eclipse-une-decision-de-fitch",
-       "source": "L'Agefi"
-      },
-      {
-       "title": "Cyberattaque au Crédit mutuel Arkéa : le détournement est évalué à 118 millions d'euros",
-       "url": "https://www.lemonde.fr/pixels/article/2026/11/04/le-credit-mutuel-arkea-confirme-avoir-ete-victime-d-une-cyberattaque-le-detournement-est-evalue-a-118-millions-d-euros_6806141_4408996.html",
-       "source": "Le Monde"
-      },
-      {
-       "title": "Crédit Mutuel Arkéa avoue être victime d'une cyberattaque historique",
-       "url": "https://www.agefi.fr/news/banque-assurance/credit-mutuel-arkea-avoue-etre-victime-dune-cyberattaque-historique",
-       "source": "L'Agefi"
-      }
-     ]
-    },
-    {
-     "title": "AMD : des revenus d'IA « réels » qui rassurent sur la durabilité du thème",
-     "theme": "equities",
-     "lead": "Le fabricant de puces dépasse les attentes grâce à ses centres de données, un message plus rassurant après un mois d'octobre difficile pour l'IA.",
-     "what": "Selon L'Agefi, AMD a enregistré au troisième trimestre une croissance supérieure aux attentes, grâce à l'envolée de ses ventes liées aux centres de données, et l'action reprend des couleurs. MarketWatch écrit que le groupe montre des revenus « réels » issus de l'IA, balaie les inquiétudes sur la durabilité et publie une prévision optimiste. Nos données montrent un Nasdaq à 25 372,01 le 3 novembre, -6,69 % sur un mois, et un VIX à 21,15 le 2 novembre. Le FT publie aussi un éditorial sur les règles d'introduction en Bourse à l'occasion de celle d'Anthropic, et L'Agefi relaie les inquiétudes d'un contrôleur de fonds de pension new-yorkais sur la gouvernance de cette société.",
-     "why": "Ce qui rassure ici, c'est la différence entre des dépenses d'investissement annoncées et des revenus encaissés : AMD vend des puces, donc son chiffre d'affaires est une preuve de demande concrète, alors que d'autres acteurs consomment de la trésorerie pour investir. Après plusieurs semaines de doutes sur la rentabilité de l'IA, un résultat qui dépasse les attentes suffit à faire remonter le titre, ce qui montre que le marché reste sensible aux nouvelles individuelles. Un résultat trimestriel ne règle pas la question de la durabilité à long terme, qui reste ouverte.",
-     "impact": "Pour les produits structurés sur des paniers de semi-conducteurs, une action qui rebondit éloigne le cours des barrières et augmente la probabilité de rappel anticipé d'un autocall. La volatilité implicite sur ces titres reste élevée, ce qui rend les options chères et permet des coupons attractifs, au prix d'un risque de gap en cas de nouvelle déception. Dans un panier worst-of, la valeur la plus faible détermine le résultat : un rebond isolé d'AMD n'aide donc pas si une autre composante recule. Pour les banques qui couvrent ces produits, la forte dispersion entre valeurs rend la couverture plus coûteuse.",
-     "interview": {
-      "question": "AMD annonce des ventes de centres de données supérieures aux attentes : pourquoi une action de semi-conducteurs peut-elle monter alors que l'indice Nasdaq reste en correction, et que cela change-t-il pour un autocall worst-of ?",
-      "hints": [
-       "Résultats individuels contre sentiment sectoriel.",
-       "Dispersion et corrélation dans un indice.",
-       "Logique du worst-of : le moins bon sous-jacent compte.",
-       "Volatilité implicite et coupon."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "Gap",
-       "definition": "Saut de cours entre deux séances, qui peut franchir une barrière sans qu'il y ait de transaction intermédiaire."
-      }
-     ],
-     "sources": [
-      {
-       "title": "AMD confirme sa percée dans les data centers et rassure les investisseurs",
-       "url": "https://www.agefi.fr/news/entreprises/amd-confirme-sa-percee-dans-les-data-centers-et-rassure-les-investisseurs",
-       "source": "L'Agefi"
-      },
-      {
-       "title": "Here's why AMD's stock is rising — and sending a confident message about the AI trade",
-       "url": "https://www.marketwatch.com/story/heres-why-amds-stock-is-rising-and-sending-a-confident-message-about-the-ai-trade-11cb4d8a?mod=mw_rss_topstories",
-       "source": "MarketWatch"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-11-04",
-   "generated_at": "2026-11-04T05:55:00+00:00",
-   "brief": [
-    "Banques centrales : l'Australie relève ses taux à leur plus haut niveau depuis la crise de 2008 (cinquième hausse de l'année, FT) ; à Bruxelles, les candidatures pour succéder à Christine Lagarde à la BCE doivent être déposées d'ici vendredi.",
-    "Actions : le Nasdaq 100 entre dans sa troisième correction de l'année selon MarketWatch ; le Nasdaq Composite était à 25 164,36 le 2 novembre (-1,07 % sur la journée, -7,45 % sur un mois) et le VIX à 19,42 le 30 octobre.",
-    "Crédit : Oracle a dû offrir plus de 8 % sur ses obligations à 20 ans et une décote de 11 % sur ses actions pour lever 10 milliards de dollars de dette et autant en capital (L'Agefi).",
-    "Pétrole : le FT indique un prix stabilisé autour de 106 $ après de fortes baisses ; notre série Brent s'arrête au 27 octobre (123,1 $).",
-    "Taux : le 10 ans français (TEC 10) est à 4,909 % le 2 novembre contre 3,38 % pour le Bund le 3 novembre, soit environ 153 points de base d'écart ; les élections américaines de mi-mandat ont lieu aujourd'hui."
-   ],
-   "articles": [
-    {
-     "title": "Australie : la banque centrale relève ses taux à leur plus haut niveau depuis 2008",
-     "theme": "central_banks",
-     "lead": "Pour la cinquième fois cette année, la banque centrale australienne resserre sa politique face à une inflation qui reste au-dessus de sa cible.",
-     "what": "Selon le FT, la banque centrale d'Australie a relevé ses taux à leur plus haut niveau depuis la crise financière de 2008, pour la cinquième fois cette année, alors que l'inflation demeure supérieure à l'objectif. Le niveau précis du taux directeur ne figure pas dans le résumé disponible. À titre de comparaison, le taux de dépôt de la BCE est à 2,5 % dans nos données, et l'€STR à 2,441 % le 2 novembre. Le 10 ans américain était à 4,94 % le 30 octobre.",
-     "why": "Une banque centrale relève ses taux pour freiner la demande et ramener l'inflation vers sa cible : le crédit coûte plus cher, la consommation et l'investissement ralentissent. Cinq hausses en une année indiquent que l'inflation s'est montrée plus persistante que prévu. Nos sources ne comparent pas la situation australienne à celle des autres banques centrales. Les marchés regardent désormais si l'Australie annonce un pic ou d'autres hausses.",
-     "impact": "Des taux directeurs plus élevés renforcent généralement la monnaie, ici le dollar australien, ce qui modifie le coût de couverture de change pour les investisseurs étrangers : emprunter en dollars australiens devient plus cher. Pour les produits structurés libellés en AUD, un taux élevé réduit le prix du zéro-coupon, laisse moins de budget à l'option sur un produit à capital protégé, mais permet des coupons fixes plus élevés. Les banques australiennes bénéficient en principe d'une marge d'intérêt plus large, mais subissent un risque de crédit accru sur les prêts immobiliers à taux variable. Ce mouvement peut aussi alimenter les anticipations de resserrement ailleurs.",
-     "interview": {
-      "question": "Une banque centrale relève ses taux pour la cinquième fois en un an : comment cela affecte-t-il la devise, la courbe et le prix d'un produit structuré libellé dans cette monnaie ?",
-      "hints": [
-       "Différentiel de taux et effet sur le taux de change.",
-       "Courbe des taux : effet sur les échéances courtes et longues.",
-       "Zéro-coupon moins cher à taux élevés : budget d'option réduit.",
-       "Risque de crédit pour les ménages endettés à taux variable."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "Cible d'inflation",
-       "definition": "Niveau d'inflation que la banque centrale cherche à atteindre, généralement 2 % ou une fourchette autour de ce niveau."
-      }
-     ],
-     "sources": [
-      {
-       "title": "Australia raises rates to highest level since 2008 financial crisis",
-       "url": "https://www.ft.com/content/60283bdf-e45d-4723-a68e-5a857a5b949e?syn-25a6b1a6=1",
-       "source": "Financial Times"
-      },
-      {
-       "title": "Brussels sets tight deadline for ECB president nominations",
-       "url": "https://www.ft.com/content/c5c430f5-e9b7-434b-851a-565cc43ccb94?syn-25a6b1a6=1",
-       "source": "Financial Times"
-      }
-     ]
-    },
-    {
-     "title": "Nasdaq 100 en correction, hedge funds touchés, Elliott alerte sur un marché baissier",
-     "theme": "equities",
-     "lead": "Le « tech wreck » d'octobre se prolonge : l'indice entre en correction pour la troisième fois de l'année et des gérants alternatifs encaissent des pertes.",
-     "what": "MarketWatch indique que le Nasdaq 100 plonge dans sa troisième correction de l'année, avec des inquiétudes croissantes sur l'IA, et se demande si un marché baissier suit. Apple recule de 4,5 % avant l'ouverture, déçevant sur sa marge brute et sur la croissance de ses services, selon MarketWatch. Le FT rapporte que le hedge fund Marshall Wace est touché par la correction technologique et les turbulences obligataires. Elliott compare la situation aux Années folles précédant la Grande Dépression et écrit que presque tous les signaux d'alarme d'un marché baissier sont au rouge (L'Agefi). Nos données donnent le Nasdaq à 25 164,36 le 2 novembre (-1,07 %, -7,45 % sur un mois) et le S&P 500 à 7 580,07 le 30 octobre (-1,82 %).",
-     "why": "Une correction désigne une baisse d'au moins 10 % par rapport à un plus haut récent ; un marché baissier va au-delà, généralement -20 %. L'alerte d'Elliott est un avis de gérant, qui insiste sur la prise de risque alimentée par l'endettement et sur l'enthousiasme pour les nouvelles technologies. Les hedge funds sont souvent exposés à l'effet de levier : quand les actions et les obligations baissent en même temps, leurs pertes peuvent se cumuler, ce qui peut les contraindre à vendre. Il s'agit de signaux à surveiller, non de prévisions certaines : un marché peut rebondir.",
-     "impact": "Une baisse continue fait grimper la demande de protection : le VIX à 19,42 le 30 octobre, en hausse de 12,9 % sur la journée, a déjà réagi. Pour les autocalls sur le Nasdaq ou sur des paniers technologiques, la probabilité de rappel anticipé diminue et les cours se rapprochent des barrières. Les produits à capital protégé restent protégés à l'échéance, sous réserve du risque de crédit de l'émetteur. Pour les teneurs de marché, une volatilité plus élevée augmente la valeur des options vendues au client, mais les coûts de couverture en vega et en gamma grimpent. Les liquidations forcées de fonds pourraient amplifier les mouvements.",
-     "interview": {
-      "question": "Le Nasdaq 100 entre en correction : comment cela change-t-il le profil de risque d'un autocall de 5 ans sur cet indice ?",
-      "hints": [
-       "Distance à la barrière de protection et à la barrière de rappel.",
-       "Volatilité implicite : option plus chère, coupon éventuellement plus élevé à l'émission.",
-       "Corrélation et dispersion des composantes de l'indice.",
-       "Distinguer correction (-10 %) et marché baissier (-20 %)."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "Correction",
-       "definition": "Baisse d'au moins 10 % d'un indice ou d'un actif par rapport à son plus haut récent."
-      },
-      {
-       "term": "Effet de levier",
-       "definition": "Utilisation de l'emprunt pour accroître l'exposition d'un portefeuille, ce qui amplifie gains et pertes."
-      }
-     ],
-     "sources": [
-      {
-       "title": "Nasdaq-100 tumbles into its third correction this year as AI worries mount",
-       "url": "https://www.marketwatch.com/story/nasdaq-100-tumbles-into-its-third-correction-this-year-as-ai-worries-mount-abee4c0d?mod=mw_rss_topstories",
-       "source": "MarketWatch"
-      },
-      {
-       "title": "Marshall Wace hit as hedge funds suffer in October's AI rout",
-       "url": "https://www.ft.com/content/fae029f1-f03e-4509-852e-396fa4863271?syn-25a6b1a6=1",
-       "source": "Financial Times"
-      },
-      {
-       "title": "Elliott IM met en garde contre un marché baissier d'ampleur",
-       "url": "https://www.agefi.fr/asset-management/actualites/elliott-im-met-en-garde-contre-un-marche-baissier-dampleur",
-       "source": "L'Agefi"
-      },
-      {
-       "title": "What analysts are saying as Apple's stock falls after earnings report",
-       "url": "https://www.marketwatch.com/story/what-analysts-are-saying-as-apples-stock-falls-after-earnings-report-f0afa357?mod=mw_rss_topstories",
-       "source": "MarketWatch"
-      }
-     ]
-    },
-    {
-     "title": "Oracle paie le prix fort pour financer l'IA : plus de 8 % sur ses obligations à 20 ans",
-     "theme": "credit_sovereign",
-     "lead": "Pour lever 10 milliards de dollars de dette et autant en capital, le groupe a dû concéder un coupon élevé et une décote sur ses actions.",
-     "what": "Selon L'Agefi, Oracle, spécialiste des infrastructures d'IA, a emprunté 10 milliards de dollars et émis pour un montant équivalent en capital. Il a dû proposer un taux supérieur à 8 % pour ses obligations à 20 ans et concéder une décote de 11 % sur ses actions. MarketWatch signale par ailleurs qu'un signal du marché obligataire d'entreprises a historiquement précédé de fortes baisses du S&P 500, sans que le résumé en détaille la nature. Nos données donnent le 10 ans américain à 4,94 % le 30 octobre : l'obligation d'Oracle à 20 ans offre donc une prime visible par rapport aux taux d'État de référence, mais l'échéance diffère et la comparaison est indicative.",
-     "why": "Un émetteur qui lève de la dette et du capital en même temps cherche à financer de gros investissements sans trop dégrader son bilan. Le coupon élevé reflète la prime exigée par les investisseurs pour le risque de crédit et pour la longue maturité ; la décote de 11 % sur les actions est le prix à payer pour attirer de nouveaux actionnaires dans un marché qui doute de l'IA. Cela montre que l'accès au financement dépend du sentiment de marché : en octobre, les valeurs de l'IA ont corrigé, ce qui coûte plus cher aux émetteurs. Les détails de la notation d'Oracle ne figurent pas dans nos sources.",
-     "impact": "Pour les investisseurs en crédit, un coupon supérieur à 8 % signale un risque perçu élevé, même pour un émetteur de grande taille. Cela devrait tirer vers le haut les spreads des autres émetteurs de l'IA qui doivent se refinancer, et peut donc renchérir leur CDS. Pour les produits structurés dont l'émetteur est une banque, la hausse des spreads sur le secteur technologique peut se refléter dans le prix des dérivés de crédit utilisés pour structurer des notes liées à ce segment. Les banques qui arrangent ces émissions touchent des commissions mais portent un risque de placement quand la demande faiblit.",
-     "interview": {
-      "question": "Une entreprise lève de la dette à plus de 8 % sur 20 ans et accepte une décote de 11 % sur ses actions : que vous disent ces conditions sur son risque de crédit et sur l'appétit du marché ?",
-      "hints": [
-       "Décomposer le coupon : taux sans risque, spread de crédit, prime de maturité.",
-       "Décote d'émission en capital et dilution.",
-       "Lien entre sentiment du marché actions et conditions de financement.",
-       "Comparer avec les spreads d'émetteurs notés investment grade."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "Décote d'émission",
-       "definition": "Écart entre le prix d'émission de nouvelles actions et le cours de marché, accordé pour attirer les investisseurs."
-      }
-     ],
-     "sources": [
-      {
-       "title": "Oracle paie le prix fort pour se financer",
-       "url": "https://www.agefi.fr/news/entreprises/oracle-paie-le-prix-fort-pour-se-financer",
-       "source": "L'Agefi"
-      },
-      {
-       "title": "This signal from the corporate bond market has historically preceded big drawdowns for the S&P 500",
-       "url": "https://www.marketwatch.com/story/this-signal-from-the-corporate-bond-market-has-historically-preceded-big-drawdowns-for-the-s-p-500-8c1a3d25?mod=mw_rss_topstories",
-       "source": "MarketWatch"
-      }
-     ]
-    },
-    {
-     "title": "Pétrole : stabilisation autour de 106 $ après de fortes baisses",
-     "theme": "fx_commodities",
-     "lead": "Après un net recul, le brut se stabilise, tandis qu'un analyste réputé haussier voit un point de retournement à la veille des élections américaines.",
-     "what": "Selon le FT, les prix du pétrole se stabilisent autour de 106 $ le mardi, après de fortes baisses, les opérateurs attendant des développements au Moyen-Orient. MarketWatch rapporte que Jeff Currie, stratège très suivi sur les matières premières, juge qu'il est temps d'encaisser les gains réalisés par le brut cette année, tout en estimant que le « supercycle » structurel reste intact. Shell vend sa participation dans un actif gazier australien à XRG, d'Abou Dhabi, pour 1,45 milliard de dollars. Notre série Brent s'arrête au 27 octobre (123,10 $) : elle est trop ancienne pour mesurer la baisse récente, et le FT ne précise pas le contrat cité.",
-     "why": "Le pétrole a connu de fortes variations en quelques jours : les prix dépendent des nouvelles géopolitiques et des anticipations d'offre. Un « point de retournement » signifie qu'après une forte hausse, un investisseur estime plus prudent de réduire ses positions, même s'il croit à la tendance de long terme. Le supercycle est la thèse d'une hausse prolongée des prix, portée par un sous-investissement dans l'offre. Ces avis sont des opinions d'analyste, non des faits. La vente d'actifs gaziers matures par Shell relève d'une stratégie visant à alléger son portefeuille.",
-     "impact": "Une baisse du pétrole détend les anticipations d'inflation et aide les valeurs technologiques à rebondir, comme l'a noté le FT en début de semaine. Cela peut peser sur les rendements obligataires et soulager les banques centrales. Pour les produits structurés sur le Brent, la forte volatilité rend les options chères ; une baisse rapide rapproche les cours des barrières basses. Les compagnies pétrolières et leurs créanciers sont sensibles à ces variations : leurs profits élevés d'octobre dépendent de prix qui peuvent se retourner. L'euro, importateur net d'énergie, bénéficie en principe d'un pétrole moins cher.",
-     "interview": {
-      "question": "Le pétrole a fortement baissé après un pic : que faut-il regarder pour juger si la baisse est durable, et comment cela influence-t-il les anticipations d'inflation ?",
-      "hints": [
-       "Offre, demande, stocks et risque géopolitique.",
-       "Courbe à terme (backwardation ou contango).",
-       "Lien avec les points morts d'inflation et les banques centrales.",
-       "Impact sur les produits structurés liés aux matières premières."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "Supercycle",
-       "definition": "Période prolongée de hausse des prix des matières premières, souvent liée à un sous-investissement dans l'offre."
-      }
-     ],
-     "sources": [
-      {
-       "title": "Oil prices steady at $106 after sharp declines",
-       "url": "https://www.ft.com/content/d0ab9542-8542-4357-a534-ddbdd1a9678d?syn-25a6b1a6=1",
-       "source": "Financial Times"
-      },
-      {
-       "title": "Oil has had a massive run, but a prominent bull sees a turning point on midterm eve",
-       "url": "https://www.marketwatch.com/story/oil-has-had-a-massive-run-but-a-prominent-bull-sees-a-turning-point-on-midterm-eve-be2c5fa7?mod=mw_rss_topstories",
-       "source": "MarketWatch"
-      },
-      {
-       "title": "Shell to sell Australian gas stake to Abu Dhabi's XRG for $1.45bn",
-       "url": "https://www.ft.com/content/28649f64-1c4e-4163-ba2b-8d28c6e37616?syn-25a6b1a6=1",
-       "source": "Financial Times"
-      }
-     ]
-    }
-   ]
   }
  ],
- "updated_at": "2026-12-04T05:55:00+00:00"
+ "updated_at": "2026-12-06T05:55:00+00:00"
 }
