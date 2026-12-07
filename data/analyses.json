@@ -1,6 +1,174 @@
 {
  "days": [
   {
+   "date": "2026-12-07",
+   "generated_at": "2026-12-07T05:55:00+00:00",
+   "brief": [
+    "Change : le dollar est à son plus haut niveau depuis mars 2025 selon MarketWatch, qui se demande si le rallye peut durer à l'approche de la Fed et d'un rapport clé sur l'inflation ; le FT l'attribue au boom de l'IA et à un renversement des anticipations de taux américains. L'EUR/USD est à 1,0801 au 4 décembre (-4,14 % sur un mois).",
+    "Banques centrales : le FT s'interroge sur d'éventuels indices de la Fed sur la trajectoire des taux en 2027 ; la Fed se réunit les 8-9 décembre et la BCE les 16-17. Les panels de L'Agefi ajoutent une possible hausse de la Banque d'Angleterre, qui limiterait celle des taux longs, et jugent que l'euro ressortirait perdant des resserrements monétaires.",
+    "Actions : les analystes attendent des bénéfices record pour le S&P 500 l'an prochain, mais l'histoire montre qu'ils surestiment la croissance (MarketWatch) ; Adobe et Broadcom publient cette semaine. Le Nasdaq est à 24 186,78 au 4 décembre (-2,37 %), le S&P 500 à 7 405,98 au 3 décembre, le VIX à 18,46.",
+    "Taux : le 10 ans français est à 4,568 % et le Bund à 3,31 % au 4 décembre (environ 126 points de base d'écart) ; le 2 ans américain est à 4,86 % et le 10 ans à 5,08 % au 3 décembre (derniers chiffres disponibles).",
+    "Réglementation : Bruxelles voudrait confier la supervision des plus grands acteurs crypto à l'Esma (L'Agefi) ; Apollo règle pour 58 millions de dollars une action d'actionnaires sur un avantage fiscal présumé à ses fondateurs (FT)."
+   ],
+   "articles": [
+    {
+     "title": "Le dollar à son plus haut depuis mars 2025 : IA et révision des anticipations de taux",
+     "theme": "fx_commodities",
+     "lead": "Le rallye du billet vert est mis à l'épreuve par la Fed et un rapport clé sur l'inflation, alors que l'euro recule.",
+     "what": "Selon MarketWatch, le dollar est à son plus haut niveau depuis mars 2025, et le rallye pourrait ne pas être terminé ; il doit passer un test majeur avec la réunion de la Fed et un rapport clé sur l'inflation. Le FT parle d'un « retour du dollar tout-puissant », porté par le boom de l'IA et un renversement des anticipations de taux d'intérêt américains. Dans nos données, l'EUR/USD est à 1,0801 au 4 décembre (-0,24 % sur la séance, -4,14 % sur un mois). L'Agefi indique que ses panels s'inquiètent à nouveau pour l'euro, qui ressortirait perdant des resserrements monétaires. Le résumé du FT et de MarketWatch ne donne pas les niveaux d'indice dollar ni la date exacte du rapport sur l'inflation.",
+     "why": "Le dollar se renforce quand les taux américains attendus montent par rapport à ceux des autres zones, car les actifs en dollars deviennent plus rémunérateurs, et quand les capitaux affluent vers les actifs américains, ici attribués à l'IA par le FT. Dans nos données, le 2 ans américain a gagné 25 points de base sur une semaine (4,86 % au 3 décembre) : cette hausse est cohérente avec ce renversement, mais nos séries ne prouvent pas la causalité. Le « test » tient à la sensibilité du billet vert aux surprises de la Fed et de l'inflation.",
+     "impact": "Un dollar fort pèse sur l'EUR/USD et renchérit les importations de la zone euro libellées en dollars, dont le pétrole (Brent à 98,28 dollars au 1er décembre), ce qui entretient l'inflation importée. Il réduit la valeur en dollars des bénéfices réalisés à l'étranger par les multinationales américaines et soutient les exportateurs européens. Pour un investisseur européen exposé aux actions américaines sans couverture, la hausse du dollar augmente le rendement en euros ; la couverture a un coût lié à l'écart de taux. Les pays émergents endettés en dollars sont fragilisés. Pour les produits structurés multi-devises, la volatilité du change entre dans le prix.",
+     "interview": {
+      "question": "Quels facteurs expliquent un dollar à son plus haut depuis plus d'un an, et quelles conséquences pour un investisseur européen, un exportateur et un pays émergent ?",
+      "hints": [
+       "Différentiel de taux et anticipations de politique monétaire.",
+       "Flux de capitaux vers les actifs américains.",
+       "Coût de la couverture de change.",
+       "Dette en dollars des pays émergents."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Couverture de change",
+       "definition": "Opération financière qui fixe le taux de change d'un flux futur pour éliminer le risque de variation de la devise."
+      }
+     ],
+     "sources": [
+      {
+       "title": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
+       "url": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories",
+       "source": "MarketWatch"
+      },
+      {
+       "title": "The mighty dollar is back",
+       "url": "https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Les panels de L'Agefi s'inquiètent à nouveau pour l'euro",
+       "url": "https://www.agefi.fr/news/economie-marches/les-panels-de-lagefi-sinquietent-a-nouveau-pour-leuro",
+       "source": "L'Agefi"
+      }
+     ]
+    },
+    {
+     "title": "Semaine de la Fed : quels indices sur les taux de 2027 ?",
+     "theme": "central_banks",
+     "lead": "Le FT appelle la banque centrale à tenir bon sur l'inflation tout en évitant d'aggraver les secousses de marché.",
+     "what": "Le FT, dans son guide de la semaine, se demande si la Fed donnera des indices sur la trajectoire des taux en 2027 lors de sa réunion des 8 et 9 décembre, qui comprend des projections économiques. Dans un éditorial, le journal estime que la Fed devrait tenir bon sur l'inflation, mais que les responsables doivent de plus en plus craindre d'aggraver les tensions sur les marchés. L'Agefi rapporte que ses panels n'ont pas beaucoup modifié leurs prévisions de taux directeurs des grandes banques centrales, ajoutant seulement une possible hausse de la Banque d'Angleterre, ce qui limiterait la hausse des taux longs. Dans nos données, le taux de dépôt de la BCE est à 2,5 %, le 2 ans américain à 4,86 % et le 10 ans à 5,08 % au 3 décembre. La BCE se réunit les 16 et 17 décembre.",
+     "why": "Les projections (SEP) et le graphique en points de la Fed indiquent la trajectoire de taux anticipée par ses membres : c'est ce qui oriente les anticipations de marché sur l'année suivante. Un message plus ferme que prévu fait monter les rendements courts et le dollar ; un message plus souple a l'effet inverse. L'éditorial du FT exprime un arbitrage classique : maintenir la crédibilité anti-inflation sans déstabiliser des marchés déjà volatils. Les avis du FT et des panels de L'Agefi sont des opinions et des prévisions, non des décisions.",
+     "impact": "Pour la courbe, une Fed qui confirme une politique restrictive aplatit ou inverse la partie courte ; un 10 ans à 5,08 % pèse sur les actions de croissance et sur le crédit immobilier. Sur les produits structurés, des taux élevés rendent la protection du capital moins chère, tandis que la volatilité implicite (VIX à 18,46 au 3 décembre) détermine le coût des options. La volatilité des taux avant les réunions renchérit les options sur taux (caps, floors). L'euro serait pénalisé par des resserrements monétaires selon les panels.",
+     "interview": {
+      "question": "Qu'est-ce que le graphique en points de la Fed, et comment le marché utilise-t-il les projections pour fixer les taux de l'année suivante ?",
+      "hints": [
+       "Dot plot et SEP.",
+       "Taux neutre et trajectoire attendue.",
+       "Réaction de la courbe aux surprises de communication.",
+       "Effet sur les actions de croissance et le dollar."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "SEP",
+       "definition": "Résumé des projections économiques de la Fed, publié quatre fois par an, avec le graphique en points des taux anticipés par chaque membre."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Will the Fed drop any hints about the path of interest rates in 2027?",
+       "url": "https://www.ft.com/content/f5c76d49-0f4e-43fa-95c0-b2f60ec00ebd?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      },
+      {
+       "title": "The US Fed should hold its nerve on inflation",
+       "url": "https://www.ft.com/content/cb30452c-ea09-4462-aa6d-b025c1bbe3e8?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Les panels de L'Agefi s'inquiètent à nouveau pour l'euro",
+       "url": "https://www.agefi.fr/news/economie-marches/les-panels-de-lagefi-sinquietent-a-nouveau-pour-leuro",
+       "source": "L'Agefi"
+      }
+     ]
+    },
+    {
+     "title": "Bénéfices record attendus pour 2027 : pourquoi les analystes surestiment souvent la croissance",
+     "theme": "equities",
+     "lead": "Les prévisions des gérants sont optimistes sur Wall Street et Tokyo, plus modérées pour l'Europe.",
+     "what": "Selon MarketWatch, les analystes anticipent des bénéfices records pour le S&P 500 l'an prochain, mais l'histoire montre qu'ils ont tendance à surestimer la croissance ; Adobe et Broadcom publient leurs résultats cette semaine. L'Agefi rapporte que, selon son Panel Actions, Wall Street et Tokyo pourraient rebondir de 7 % en six mois et de 11 % en un an, alors que le CAC 40 et l'Euro Stoxx 50 ne progresseraient que de 5 % et 8 % sur un an. Le FT indique que le NYSE et le Nasdaq étendent leurs heures d'ouverture pour répondre aux investisseurs mondiaux. Le Nasdaq est à 24 186,78 au 4 décembre (-6,02 % sur un mois), le S&P 500 à 7 405,98 au 3 décembre.",
+     "why": "Les valorisations se calculent sur les bénéfices attendus : si les prévisions sont trop élevées, le multiple réel est plus élevé que celui affiché, et la déception se paie en baisse de cours. Les prévisions de gérants sont des opinions, d'autant plus incertaines que les marchés viennent de traverser un mois volatil. L'extension des horaires d'ouverture illustre la demande de négociation quasi continue, mais augmente aussi les risques de liquidité aux heures creuses, ce que nos sources ne détaillent pas.",
+     "impact": "Des révisions à la baisse des bénéfices pèseraient sur les indices et feraient monter la volatilité ; le VIX, à 18,46 au 3 décembre, pourrait remonter en cas de déception. Pour les autocalls sur le S&P 500 ou le Nasdaq-100, la saison de résultats est un événement qui peut franchir une barrière en cas de choc. Un indice européen attendu en moindre hausse que Wall Street alimente le débat sur l'allocation. Les publications d'Adobe et de Broadcom seront un test pour les valeurs logicielles et les semi-conducteurs.",
+     "interview": {
+      "question": "Les analystes anticipent des bénéfices record, mais surestiment souvent la croissance : comment en tenez-vous compte dans une valorisation et dans un produit structuré indexé sur l'indice ?",
+      "hints": [
+       "Biais des prévisions des analystes.",
+       "P/E prospectif versus réalisé.",
+       "Révisions de bénéfices comme signal.",
+       "Barrière et dates d'observation autour des résultats."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "P/E prospectif",
+       "definition": "Rapport entre le cours d'une action et le bénéfice par action attendu sur les douze prochains mois."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth.",
+       "url": "https://www.marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263?mod=mw_rss_topstories",
+       "source": "MarketWatch"
+      },
+      {
+       "title": "Les gestions affichent leur confiance dans les actions américaines et japonaises",
+       "url": "https://www.agefi.fr/news/economie-marches/les-gestions-affichent-leur-confiance-dans-les-actions-americaines-et-japonaises",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "Wall Street prepares to pull an all-nighter on stock trading",
+       "url": "https://www.ft.com/content/bc842478-fa8b-45c4-b277-7ae26898cf2f?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      }
+     ]
+    },
+    {
+     "title": "Bruxelles veut confier à l'Esma la supervision des géants de la crypto",
+     "theme": "regulation",
+     "lead": "Un déplacement de la supervision de Malte et Chypre vers Paris, si le texte européen est voté.",
+     "what": "Selon L'Agefi, si le texte européen sur l'intégration et la supervision des marchés est voté, les plus grands acteurs de la crypto seront supervisés par l'Esma, l'autorité européenne des marchés financiers, dont le siège est à Paris ; la plupart de ces géants ont aujourd'hui reçu leurs agréments à Malte et Chypre. Le Monde rapportait le 28 novembre que Binance prépare sa sortie de l'Europe faute d'agrément. Par ailleurs, le FT indique qu'Apollo règle pour 58 millions de dollars une action d'actionnaires qui jugeait irrégulier un gain de 570 millions de dollars accordé aux fondateurs. Le résumé de L'Agefi ne donne pas le calendrier du vote.",
+     "why": "Aujourd'hui, un acteur agréé dans un État membre peut opérer dans toute l'Union : le superviseur national porte la responsabilité du contrôle. Concentrer la supervision des plus grands acteurs à l'Esma vise une application plus homogène et évite que la rigueur varie d'un pays à l'autre. Le projet n'est pas adopté : il dépend du vote du texte.",
+     "impact": "Pour les acteurs crypto, une supervision par l'Esma peut signifier des exigences plus uniformes, mais aussi plus strictes ; pour les banques et gestionnaires, un cadre plus clair facilite l'offre de produits sur cryptoactifs et la gestion des risques de contrepartie. Le cas Apollo montre le coût juridique des questions de gouvernance dans l'industrie du capital-investissement. Nos données ne montrent pas d'effet direct sur les cours ou les taux.",
+     "interview": {
+      "question": "Pourquoi centraliser la supervision de certains acteurs financiers au niveau européen, et quels risques de concurrence entre juridictions cela corrige-t-il ?",
+      "hints": [
+       "Passeport européen et supervision nationale.",
+       "Arbitrage réglementaire entre pays.",
+       "Rôle de l'Esma.",
+       "Effet sur la conformité des banques et gestionnaires."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Esma",
+       "definition": "Autorité européenne des marchés financiers, qui contribue à la supervision et à l'harmonisation des règles dans l'Union."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Bruxelles veut confier la supervision des géants de la crypto à l'Esma",
+       "url": "https://www.agefi.fr/news/tech-finance/bruxelles-veut-confier-la-supervision-des-geants-de-la-crypto-a-lesma",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "Apollo settles lawsuit over alleged sweetheart tax deal for founders",
+       "url": "https://www.ft.com/content/39e3b81f-9a41-4e77-b1cf-cc75ca863a0a?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-06",
    "generated_at": "2026-12-06T05:55:00+00:00",
    "brief": [
@@ -3671,165 +3839,7 @@
      ]
     }
    ]
-  },
-  {
-   "date": "2026-11-06",
-   "generated_at": "2026-11-06T05:55:00+00:00",
-   "brief": [
-    "Banques centrales : la Banque d'Angleterre relève son taux à 4 %, sa première hausse depuis 2023 (FT) ; selon BNP Paribas, citée par L'Agefi, les pauses de la Fed et de la BCE en octobre ne marquent pas la fin de leur cycle de hausses.",
-    "Pétrole : le FT indique que le brut passe sous 100 $ après les élections américaines, sur des espoirs de paix ; dans nos données le Brent est à 107,03 $ le 3 novembre (-13,05 % sur une semaine, -21,02 % sur un mois).",
-    "Taux : le 10 ans français (TEC 10) recule à 4,752 % le 5 novembre (-12,8 points de base) contre 3,33 % pour le Bund, soit environ 142 points de base d'écart, contre environ 155 la veille.",
-    "Actions : les actions européennes approchent leur plus haut historique selon le FT ; le Dow Jones gagne 3,03 % le 4 novembre (53 356 points), le Nasdaq 1,44 % (25 736,5).",
-    "IA : une société de recherche déclare « la fin du trade IA tel qu'on le connaît » (MarketWatch) ; le VIX est à 20,83 le 3 novembre."
-   ],
-   "articles": [
-    {
-     "title": "Banque d'Angleterre : taux relevé à 4 %, alors que Fed et BCE marquent une pause",
-     "theme": "central_banks",
-     "lead": "La Banque d'Angleterre relève ses taux pour la première fois depuis 2023, tandis que la hausse des taux longs prend le relais des banques centrales américaine et européenne.",
-     "what": "Selon le FT, la Banque d'Angleterre a relevé son taux directeur à 4 % pour tenter de maîtriser l'inflation, sa première hausse depuis 2023. L'Agefi rapporte l'analyse de Hélène Baudchon, de BNP Paribas : les pauses de la Fed et de la BCE en octobre ne marquent pas la fin du cycle de hausses de taux directeurs, et la hausse des taux longs « entre dans la danse ». Dans nos données, le taux de dépôt de la BCE est à 2,5 %, l'€STR à 2,442 % (4 novembre), le Bund 10 ans à 3,33 % et le 2 ans à 3,01 % (5 novembre). Le 10 ans américain est à 4,95 % le 3 novembre.",
-     "why": "Une banque centrale relève ses taux pour freiner l'inflation en rendant le crédit plus cher. Le fait que la Banque d'Angleterre reprenne les hausses après plusieurs années montre que l'inflation britannique est jugée trop persistante. L'idée de BNP Paribas est que, lorsque les taux longs montent d'eux-mêmes, ils resserrent les conditions financières à la place de la banque centrale, ce qui lui permet de faire une pause sans arrêter son cycle. C'est une analyse d'économiste, non une décision ; nos sources ne disent pas ce que la BCE décidera ensuite.",
-     "impact": "Une hausse de la Banque d'Angleterre soutient en principe la livre sterling et relève les rendements des gilts, ce qui renchérit le crédit en livres. Pour les produits structurés libellés en GBP, des taux plus élevés réduisent le prix du zéro-coupon, mais permettent des coupons fixes plus généreux sur les notes à capital protégé. Si Fed et BCE devaient reprendre les hausses, les courbes de taux seraient plus hautes à long terme, ce qui pèserait sur la valeur des obligations existantes. Les options sur taux (caps, swaptions) deviennent plus chères quand l'incertitude sur la trajectoire de taux augmente.",
-     "interview": {
-      "question": "Les taux longs montent alors que la Fed et la BCE font une pause : en quoi les taux longs peuvent-ils se substituer à la banque centrale, et que cela change-t-il pour le prix d'un produit à capital protégé ?",
-      "hints": [
-       "Conditions financières : taux longs, crédit, devise, actions.",
-       "Le taux long influence les prêts immobiliers et les financements d'entreprise.",
-       "Zéro-coupon moins cher à taux élevés : budget d'option plus grand.",
-       "Distinguer taux directeur et taux de marché."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "Conditions financières",
-       "definition": "Ensemble des taux, des spreads, du change et des valorisations qui déterminent le coût et la disponibilité du financement dans une économie."
-      }
-     ],
-     "sources": [
-      {
-       "title": "Bank of England raises interest rates to 4% in bid to tame inflation",
-       "url": "https://www.ft.com/content/290cf85b-6d95-4c79-af9b-e2a3d79072f6?syn-25a6b1a6=1",
-       "source": "Financial Times"
-      },
-      {
-       "title": "Fed-BCE : la hausse des taux longs entre dans la danse",
-       "url": "https://www.agefi.fr/news/economie-marches/fed-bce-la-hausse-des-taux-longs-entre-dans-la-danse",
-       "source": "L'Agefi"
-      }
-     ]
-    },
-    {
-     "title": "Pétrole : sous 100 $ après les élections américaines, sur des espoirs de paix",
-     "theme": "fx_commodities",
-     "lead": "Le brut décroche après le scrutin américain, les marchés pariant sur une désescalade au Moyen-Orient.",
-     "what": "Selon le FT, le pétrole passe sous 100 $ après les élections, sur des espoirs de paix, le vice-président JD Vance attribuant la défaite républicaine à la colère liée à la guerre en Iran. Air France-KLM profite de résultats supérieurs aux attentes et de la baisse du pétrole, d'après L'Agefi. Nos données donnent le Brent à 107,03 $ le 3 novembre (-0,34 % sur la journée, -13,05 % sur une semaine, -21,02 % sur un mois) : la série précède la baisse sous 100 $ citée par le FT. L'EUR/USD est à 1,1267 le 4 novembre (+0,79 %).",
-     "why": "Le prix du pétrole intègre une prime de risque géopolitique : quand les opérateurs anticipent la fin ou l'apaisement d'un conflit, cette prime disparaît et les prix baissent vite. Ici le lien établi par le FT est politique : le résultat électoral est lu comme un signal d'infléchissement de la politique américaine, mais cela reste une anticipation de marché et non un événement acquis. Un baril moins cher réduit les coûts des compagnies aériennes et de l'industrie et allège la pression sur l'inflation, mais il pèse sur les profits des producteurs.",
-     "impact": "Une baisse du pétrole détend les anticipations d'inflation, ce qui peut faire baisser les rendements et soutenir les actions des secteurs consommateurs d'énergie. Pour les produits structurés sur le Brent, la volatilité reste forte et le recul rapproche les cours des barrières basses. L'euro, importateur net d'énergie, profite généralement d'un baril moins cher : l'EUR/USD à 1,1267 va dans ce sens, sans que la causalité soit démontrée. Pour les créanciers des compagnies pétrolières, des profits plus faibles réduisent la capacité de désendettement, alors que ces groupes ont engrangé des profits élevés en octobre.",
-     "interview": {
-      "question": "Le pétrole perd plus de 20 % en un mois sur des espoirs de paix : comment un structureur ajuste-t-il le prix d'une note liée au Brent, et quel effet sur les anticipations d'inflation ?",
-      "hints": [
-       "Prime de risque géopolitique et volatilité implicite.",
-       "Courbe à terme du pétrole et couverture des options.",
-       "Lien pétrole, points morts d'inflation et taux.",
-       "Effet différencié pour producteurs et consommateurs d'énergie."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "Point mort d'inflation",
-       "definition": "Inflation anticipée par le marché, déduite de l'écart entre le rendement d'une obligation nominale et celui d'une obligation indexée."
-      }
-     ],
-     "sources": [
-      {
-       "title": "Oil tumbles below $100 on post-election peace hopes",
-       "url": "https://www.ft.com/content/b526f876-810a-4e74-8b8d-4ffca04b29c7?syn-25a6b1a6=1",
-       "source": "Financial Times"
-      },
-      {
-       "title": "Air France-KLM reprend de l'altitude en Bourse après ses trimestriels",
-       "url": "https://www.agefi.fr/news/entreprises/air-france-klm-reprend-de-laltitude-en-bourse-apres-ses-trimestriels",
-       "source": "L'Agefi"
-      }
-     ]
-    },
-    {
-     "title": "Détente sur la dette française et actions européennes proches de leur record",
-     "theme": "credit_sovereign",
-     "lead": "Le rendement du 10 ans français recule nettement et l'écart avec le Bund se resserre, dans un marché européen revigoré.",
-     "what": "Nos données donnent le TEC 10 français à 4,752 % le 5 novembre (-12,8 points de base sur la journée, -14,2 sur une semaine), le TEC 2 ans à 3,525 % (-11,1) et le Bund 10 ans à 3,33 % : l'écart OAT-Bund est d'environ 142 points de base, contre environ 166 le 23 octobre. Le FT rapporte que les actions européennes approchent leur plus haut historique, les investisseurs pariant que l'ampleur de la défaite républicaine aux élections américaines freinera une politique de la Maison-Blanche qui pesait sur les marchés. L'indice Euro Stoxx 50 n'est pas disponible dans nos données.",
-     "why": "Le spread OAT-Bund mesure la prime de risque exigée sur la France. Il se resserre quand les investisseurs sont plus à l'aise avec le risque : la baisse des rendements allemands (3,33 %, -5 points de base) y contribue, mais celle des rendements français est plus forte, d'où la compression de l'écart. Les sources fournies ne donnent pas de cause précise à ce mouvement pour la France ; l'explication la plus plausible est un mouvement général de détente après les élections américaines, ce qui reste une hypothèse. Le niveau reste élevé : les 142 points de base représentent encore une prime nettement positive.",
-     "impact": "Un spread plus faible réduit le coût de financement de l'État, des banques et des entreprises françaises, et améliore le prix de la jambe obligataire des notes émises par des banques françaises. Pour les produits structurés en euros, la baisse des taux de swap diminue la valeur du zéro-coupon et réduit le budget disponible pour l'option. Des actions proches de leurs sommets donnent des autocalls plus souvent rappelés, ce qui met fin à des coupons que les clients espéraient conserver. Une réversion du mouvement aurait l'effet inverse.",
-     "interview": {
-      "question": "Le spread OAT-Bund se resserre de 166 à environ 142 points de base en deux semaines : comment mesurez-vous ce mouvement et que signifie-t-il pour une banque française qui émet des produits structurés ?",
-      "hints": [
-       "Spread = rendement OAT moins rendement Bund à même échéance.",
-       "Variation du spread et décomposition entre baisse du Bund et baisse de l'OAT.",
-       "Lien entre spread souverain et spread émetteur.",
-       "Effet de la baisse des taux sur le zéro-coupon."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "Point de base",
-       "definition": "Un centième de point de pourcentage (0,01 %), unité usuelle pour mesurer les variations de taux et de spreads."
-      }
-     ],
-     "sources": [
-      {
-       "title": "European stocks approach all-time high on Democratic sweep",
-       "url": "https://www.ft.com/content/1ca182d6-8d16-4ddb-98fb-cf933b4c3073?syn-25a6b1a6=1",
-       "source": "Financial Times"
-      },
-      {
-       "title": "Wall Street bets Democratic sweep will empower moderates in Washington",
-       "url": "https://www.ft.com/content/18739027-d5cc-4e18-825e-d43ac7d1ef9f?syn-25a6b1a6=1",
-       "source": "Financial Times"
-      }
-     ]
-    },
-    {
-     "title": "IA : « la fin du trade IA tel qu'on le connaît » et la question de 2028",
-     "theme": "equities",
-     "lead": "Les analystes appellent à chercher de la valeur relative dans l'IA et à regarder plus loin que les résultats trimestriels.",
-     "what": "Selon MarketWatch, une société de recherche déclare « la fin du trade IA tel que nous le connaissons » : la valeur absolue est plus difficile à trouver, et les paris doivent être faits sur un horizon plus long et plus spéculatif, d'où la recherche de valeur relative au sein du secteur. Michael Cembalest, de JPMorgan, estime que le vrai test de la construction de capacités d'IA aura lieu en 2028. MarketWatch note aussi, après les résultats historiques des élections, un regard plus dur de Wall Street sur les coûts de l'IA. Nos données donnent le Dow Jones à 53 356,12 le 4 novembre (+3,03 %), le Nasdaq à 25 736,51 (+1,44 %, -6,34 % sur un mois) et le VIX à 20,83 le 3 novembre.",
-     "why": "Une rotation sectorielle apparaît lorsque les investisseurs vendent un thème très acheté pour en acheter d'autres : la progression du Dow Jones plus rapide que celle du Nasdaq va dans ce sens, sans prouver une rotation durable. La notion de valeur relative signifie choisir les meilleurs titres d'un secteur plutôt que d'acheter tout le secteur. Les prévisions à horizon 2028 sont des avis d'analyste sur le moment où les investissements en centres de données devront prouver leur rentabilité ; rien dans nos sources ne dit qu'un retournement est imminent.",
-     "impact": "Pour les produits structurés sur des paniers technologiques, une plus forte dispersion entre valeurs augmente le risque des worst-of, car le moins bon titre commande le résultat. Une volatilité implicite encore autour de 21 maintient des coupons relativement élevés pour les autocalls. Les stratégies de valeur relative (long/short sectoriel) expliquent en partie l'intérêt des hedge funds. Pour les banques d'investissement, le calendrier des introductions en Bourse liées à l'IA dépendra du moral du marché.",
-     "interview": {
-      "question": "Un analyste parle de la fin du trade IA et recommande la valeur relative : que veut-il dire, et comment cela se traduit-il dans un portefeuille ou un produit structuré ?",
-      "hints": [
-       "Valeur absolue contre valeur relative.",
-       "Dispersion intra-sectorielle et corrélation.",
-       "Risque d'un panier worst-of dans un secteur dispersé.",
-       "Horizon d'investissement et visibilité des revenus."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "Valeur relative",
-       "definition": "Approche qui compare des titres entre eux pour acheter les mieux valorisés et vendre les plus chers, indépendamment de la direction du marché."
-      }
-     ],
-     "sources": [
-      {
-       "title": "Research firm declares 'end of the AI trade as we know it' — and Asian tech stocks reflect the shift",
-       "url": "https://www.marketwatch.com/story/research-firm-declares-end-of-the-ai-trade-as-we-know-it-and-asian-tech-stocks-reflect-the-shift-25ac8e8f?mod=mw_rss_topstories",
-       "source": "MarketWatch"
-      },
-      {
-       "title": "The real test for the artificial intelligence build-out is what happens in 2028, analysts say",
-       "url": "https://www.marketwatch.com/story/the-real-test-for-the-artificial-intelligence-build-out-is-what-happens-in-2028-analysts-say-c5978e48?mod=mw_rss_topstories",
-       "source": "MarketWatch"
-      },
-      {
-       "title": "An Anthropic IPO when the AI trade is this turbulent? Godspeed!",
-       "url": "https://www.marketwatch.com/story/an-anthropic-ipo-when-the-ai-trade-is-this-turbulent-godspeed-08ca0496?mod=mw_rss_topstories",
-       "source": "MarketWatch"
-      }
-     ]
-    }
-   ]
   }
  ],
- "updated_at": "2026-12-06T05:55:00+00:00"
+ "updated_at": "2026-12-07T05:55:00+00:00"
 }
