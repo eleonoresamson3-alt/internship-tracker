@@ -1,129 +1,40 @@
 {
- "generated_at": "2026-12-05T13:23:17+00:00",
- "date": "2026-12-05",
+ "generated_at": "2026-12-06T13:33:21+00:00",
+ "date": "2026-12-06",
  "jobs": [
   {
-   "id": "virtu-financial-bee1bc97c4fa",
-   "employer": "Virtu Financial",
+   "id": "keyrock-f4a82e3b72bf",
+   "employer": "Keyrock",
    "employer_type": "hedge_fund",
-   "platform": "greenhouse",
-   "title": "Internship - Trading Operations Analyst",
-   "location": "New York; Austin, TX",
+   "platform": "ashby",
+   "title": "DeFi Quant Research Intern (Digital Assets Market Making) - Brussels",
+   "location": "London; London; London OR Brussels",
    "countries": [
-    "US"
+    "GB",
+    "BE"
    ],
    "country_names": [
-    "United States"
+    "United Kingdom",
+    "Belgium"
    ],
-   "region": "Rest of world",
-   "family": "Trading",
-   "role_level": "medium",
-   "score": 45,
+   "region": "Europe (priority)",
+   "family": "Pricing / Quant",
+   "role_level": "high",
+   "score": 75,
    "score_breakdown": {
-    "role": 30,
-    "geo": 0,
-    "city": 0,
-    "timing": 15
+    "role": 50,
+    "geo": 20,
+    "city": 5,
+    "timing": 0
    },
-   "timing": "summer",
+   "timing": "unknown",
    "start": "",
    "deadline": "",
    "deadline_source": "",
-   "url": "https://job-boards.greenhouse.io/virtu/jobs/5827302002",
-   "posted_at": "2022-01-13",
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05",
-   "active": true
-  },
-  {
-   "id": "franklin-templeton-fa08ff068bb2",
-   "employer": "Franklin Templeton",
-   "employer_type": "asset_manager",
-   "platform": "phenom",
-   "title": "Intern (Investment Solutions/ AI Automation)",
-   "location": "Singapore, Singapore",
-   "countries": [
-    "SG"
-   ],
-   "country_names": [
-    "Singapore"
-   ],
-   "region": "Rest of world",
-   "family": "Markets (other)",
-   "role_level": "low",
-   "score": 10,
-   "score_breakdown": {
-    "role": 10,
-    "geo": 0,
-    "city": 0,
-    "timing": 0
-   },
-   "timing": "unknown",
-   "start": "",
-   "deadline": "2027-04-30",
-   "deadline_source": "estimée",
-   "url": "https://careers.franklintempleton.com/us/en/job/869655",
-   "posted_at": "2026-11-03",
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05",
-   "active": true
-  },
-  {
-   "id": "unicredit-f24d4312ac21",
-   "employer": "UniCredit",
-   "employer_type": "european_bank",
-   "platform": "generic",
-   "title": "Intern Corporate Investment Products (m/f/d)",
-   "location": "",
-   "countries": [],
-   "country_names": [],
-   "region": "Unknown",
-   "family": "Markets (other)",
-   "role_level": "low",
-   "score": 10,
-   "score_breakdown": {
-    "role": 10,
-    "geo": 0,
-    "city": 0,
-    "timing": 0
-   },
-   "timing": "unknown",
-   "start": "",
-   "deadline": "2027-04-30",
-   "deadline_source": "estimée",
-   "url": "https://careers.unicredit.eu/en_GB/jobsuche/JobDetail/Intern-Corporate-Investment-Products-m-f-d/123713",
-   "posted_at": "",
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05",
-   "active": true
-  },
-  {
-   "id": "unicredit-ed62ced91f4b",
-   "employer": "UniCredit",
-   "employer_type": "european_bank",
-   "platform": "generic",
-   "title": "Intern Correspondent Banking - Trade Finance and Risk and Portfolio Optimization (m/f/d)",
-   "location": "",
-   "countries": [],
-   "country_names": [],
-   "region": "Unknown",
-   "family": "Risk",
-   "role_level": "low",
-   "score": 10,
-   "score_breakdown": {
-    "role": 10,
-    "geo": 0,
-    "city": 0,
-    "timing": 0
-   },
-   "timing": "unknown",
-   "start": "",
-   "deadline": "2027-04-30",
-   "deadline_source": "estimée",
-   "url": "https://careers.unicredit.eu/en_GB/jobsuche/JobDetail/Intern-in-Correspondent-Banking-f-m-d/106852",
-   "posted_at": "",
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05",
+   "url": "https://jobs.ashbyhq.com/Keyrock/c29f8615-0846-4a81-83eb-56dc46522dd1",
+   "posted_at": "2026-12-06",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06",
    "active": true
   }
  ]
