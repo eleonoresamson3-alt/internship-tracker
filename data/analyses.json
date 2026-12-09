@@ -1,6 +1,179 @@
 {
  "days": [
   {
+   "date": "2026-12-09",
+   "generated_at": "2026-12-09T05:55:00+00:00",
+   "brief": [
+    "BCE : dans un entretien au Monde, Philip Lane juge qu'une hausse des taux est presque certaine le 17 décembre et que la BCE ne viendra pas au secours de la France sans redressement budgétaire ; le futur président Pablo Hernández de Cos promet d'« agir de façon décisive » en cas de turbulences obligataires, sans que la lutte contre l'inflation soit compromise (FT).",
+    "Fed : sa décision tombe aujourd'hui, mercredi 9 décembre ; MarketWatch compare l'ambiance boursière à décembre 2018.",
+    "Actions : Nvidia a chuté de 8,5 % lundi après environ -8 % vendredi, après le report de ses résultats trimestriels auprès de la SEC (L'Agefi). Au 7 décembre, S&P 500 à 7 222,54 (-1,02 %), Nasdaq à 23 826,04 (-1,49 %), Dow Jones à 50 420,61 (-0,67 %) ; VIX à 23,26 (+7,34 %). Nikkei à 60 012,33 (+0,65 %) au 8 décembre.",
+    "Taux : le 10 ans français est à 4,489 % au 7 décembre et le Bund à 3,28 % au 8 décembre, soit environ 121 points de base d'écart ; le 2 ans américain est à 4,79 % et le 10 ans à 5,01 % au 4 décembre (donnée de cinq jours).",
+    "Crédit : L'Agefi juge que l'ajustement des spreads a été ordonné malgré la volatilité ; le FT s'interroge sur les montages complexes en investment grade qui financent l'IA et sur les obligations d'Oracle. Le Comité de Bâle publie une révision ciblée de ses principes de gestion du risque de liquidité."
+   ],
+   "articles": [
+    {
+     "title": "BCE : hausse « presque certaine » le 17 décembre, et pas de soutien à la France sans plan budgétaire",
+     "theme": "central_banks",
+     "lead": "Le numéro deux de la BCE précise la fonction de réaction de l'institution face à l'inflation et à la dette française.",
+     "what": "Dans un entretien au Monde, Philip Lane, chef économiste de la BCE, confirme qu'une hausse des taux d'intérêt est presque certaine le 17 décembre et affirme que l'institution ne viendra pas au secours de la France en l'absence de redressement budgétaire : une intervention ne se justifie pas si le problème est l'absence d'un plan budgétaire solide. Le FT rapporte que Pablo Hernández de Cos, futur président, promet d'« agir de façon décisive » en cas de turbulences sur le marché obligataire, tout en soulignant que la lutte contre l'inflation ne doit pas être compromise par les besoins de financement de gouvernements très endettés. Dans nos données, le taux de dépôt est à 2,5 %, le Bund 2 ans à 3,04 % et le 10 ans à 3,28 % au 8 décembre, l'OAT 10 ans à 4,489 % au 7 décembre : l'écart est d'environ 121 points de base (dates différentes d'un jour).",
+     "why": "Une banque centrale peut acheter des obligations souveraines pour apaiser une tension de marché, mais cela peut contredire sa politique de hausse de taux. Les deux messages tracent une ligne : le soutien existerait pour des dysfonctionnements de marché, pas pour compenser une politique budgétaire jugée insuffisante. Cela fixe des attentes aux émetteurs et aux investisseurs : la discipline budgétaire est une condition. Les propos de Lane sont ceux d'un dirigeant, non une décision du conseil ; seule la réunion des 16-17 décembre tranchera.",
+     "impact": "Une hausse de taux de la BCE confirmée renchérirait le financement des banques et des États, soutiendrait l'euro et réduirait la valeur des obligations existantes ; l'écart OAT-Bund dépendra de la crédibilité du budget français. Pour les produits structurés en euros, des taux plus élevés rendent la protection du capital moins chère, ce qui peut relever la participation ou le coupon. La courbe peut s'aplatir si les marchés anticipent un cycle court. Le calendrier : Fed aujourd'hui, BCE le 17 décembre.",
+     "interview": {
+      "question": "Quelle est la différence entre une intervention de la BCE pour traiter un dysfonctionnement de marché et un soutien à un État, et comment la hausse des taux interagit-elle avec les spreads souverains ?",
+      "hints": [
+       "Objectifs : stabilité des prix et transmission de la politique monétaire.",
+       "Conditionnalité d'un éventuel soutien.",
+       "Spread OAT-Bund et prime de risque.",
+       "Effet sur les banques et les produits de taux."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Transmission monétaire",
+       "definition": "Mécanisme par lequel les décisions de taux de la banque centrale se répercutent sur les taux du marché et l'économie."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Philip Lane, chef économiste de la BCE : « Une intervention de la Banque centrale européenne ne se justifie pas si le problème est une absence de plan budgétaire solide en France »",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/08/une-intervention-de-la-banque-centrale-europeenne-ne-se-justifie-pas-en-cas-d-absence-de-plan-budgetaire-solide-en-france-estime-philip-lane-chef-economiste-de-la-bce_6819427_3234.html",
+       "source": "Le Monde"
+      },
+      {
+       "title": "Next ECB president vows to 'act decisively' in event of bond market turmoil",
+       "url": "https://www.ft.com/content/589c8baf-7859-42d5-bc22-a96b5ee6a461?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      }
+     ]
+    },
+    {
+     "title": "Nvidia -8,5 % lundi : l'incertitude domine la Bourse à la veille de la Fed",
+     "theme": "vol_derivatives",
+     "lead": "Après deux séances de baisse du titre, les indices américains reculent et la volatilité remonte.",
+     "what": "Selon L'Agefi, l'action Nvidia a chuté de 8,5 % lundi 7 décembre, après avoir perdu environ 8 % vendredi : la firme a annoncé vendredi le report de ses résultats trimestriels auprès de la SEC. Dans nos données au 7 décembre, le S&P 500 perd 1,02 % à 7 222,54, le Nasdaq 1,49 % à 23 826,04 et le Dow Jones 0,67 % ; le VIX gagne 7,34 % à 23,26 (-9,28 % sur un mois). MarketWatch estime qu'il y a des airs de décembre 2018 avant la décision de la Fed : si le S&P 500 ne parvient qu'à conserver son gain annuel d'environ 5 %, ce serait une déception, selon un stratège cité. Nikkei à 60 012,33 le 8 décembre (+0,65 %).",
+     "why": "Un report de résultats auprès du régulateur ajoute une incertitude sur la fiabilité des comptes, que le marché sanctionne ; la baisse d'un titre fortement pondéré entraîne l'indice. La référence à 2018 est une analogie de MarketWatch : à l'époque, la Fed avait relevé ses taux en décembre dans un marché fragile. Une analogie historique n'est pas une prévision. La décision de la Fed, attendue aujourd'hui, ajoute un facteur de volatilité.",
+     "impact": "Le VIX à 23,26 renchérit les options : les nouveaux autocalls sur indices américains affichent des coupons plus élevés qu'à 18 il y a quelques jours (VIX à 18,38 le 2 décembre), mais avec des barrières plus exposées. Pour les produits sur Nvidia, un titre qui perd environ 16 % en deux séances se rapproche d'une barrière selon son niveau d'émission, ce qu'il faut vérifier sur la fiche du produit. Les paniers worst-of technologiques sont exposés à la corrélation. Les cours de mardi ne figurent pas dans nos données.",
+     "interview": {
+      "question": "Un titre à forte pondération perd 16 % en deux séances : comment l'indice, le VIX et les produits structurés indexés sur le titre ou l'indice sont-ils affectés ?",
+      "hints": [
+       "Contribution d'un titre à la variation de l'indice.",
+       "Volatilité implicite et skew.",
+       "Barrière, niveau de départ et risque de perte en capital.",
+       "Rôle de la corrélation dans un panier."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Contribution à la performance",
+       "definition": "Part de la variation d'un indice attribuable à un titre, égale à sa pondération multipliée par sa performance."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Le feuilleton Nvidia se poursuit, l'incertitude prédomine en Bourse",
+       "url": "https://www.agefi.fr/news/entreprises/le-feuilleton-nvidia-se-poursuit-lincertitude-predomine-en-bourse",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "It feels like December 2018 in the stock market ahead of the Fed decision — and investors should be worried",
+       "url": "https://www.marketwatch.com/story/it-feels-like-december-2018-in-the-stock-market-ahead-of-the-fed-decision-and-investors-should-be-worried-26d2d682?mod=mw_rss_topstories",
+       "source": "MarketWatch"
+      }
+     ]
+    },
+    {
+     "title": "Crédit : ajustement ordonné des spreads, mais l'IA se finance de plus en plus en « investment grade »",
+     "theme": "credit_sovereign",
+     "lead": "Le marché a absorbé la correction sans dysfonctionnement de liquidité ; le FT s'interroge sur les montages qui financent l'IA.",
+     "what": "Selon L'Agefi, les spreads de crédit se sont ajustés pendant la récente phase de correction, liée à la hausse des taux et aux inquiétudes sur l'IA, avec une nette hausse de la volatilité ; contrairement aux épisodes passés de stress, l'ajustement a été ordonné, signe d'une meilleure liquidité. Goldman Sachs AM, dans ses perspectives 2027, se demande si le rendement supplémentaire proposé compense réellement les risques d'une expansion de l'IA à crédit. Le FT titre « Investment-grade inflation » : les meilleures notes ouvrent la voie à des montages complexes pour financer le boom de l'IA, avec un risque pour l'épargne retraite ; un autre article l'intitule « Oracle bonds are too big to flail », les investisseurs valorisant cet « ange » comme déchu. Le FT rapporte aussi que les États-Unis ouvrent par des règles finales les fonds de retraite au capital-investissement. Les notes et les spreads précis ne figurent pas dans nos résumés.",
+     "why": "Un marché de crédit liquide absorbe les ventes sans écarts de prix excessifs : c'est un indicateur de résilience. L'expansion de l'IA financée par de la dette pose la question de la rémunération du risque : un émetteur noté investment grade bénéficie d'un coût de financement bas ; s'il est valorisé par le marché comme un « ange déchu » (une entreprise dont la note pourrait passer en haut rendement), son spread s'élargit. Ces analyses sont des opinions de gérants et de chroniqueurs.",
+     "impact": "Un élargissement de spreads pénalise les fonds obligataires et renchérit le refinancement des émetteurs ; il rend aussi les produits structurés crédit plus rémunérateurs mais plus risqués. L'ouverture des fonds de retraite au capital-investissement accroît la demande de private equity, mais expose les épargnants à des actifs moins liquides. Nos données ne contiennent pas de séries de spreads d'entreprises : ces effets restent des hypothèses.",
+     "interview": {
+      "question": "Qu'est-ce qu'un ange déchu, et pourquoi le financement de l'IA par de la dette notée investment grade peut-il poser un risque de liquidité et de valorisation ?",
+      "hints": [
+       "Frontière BBB-/BB+ et base d'investisseurs contrainte.",
+       "Spread de crédit, liquidité et ventes forcées.",
+       "Montages complexes et transparence.",
+       "Exposition de l'épargne retraite."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Ange déchu",
+       "definition": "Émetteur dont la note passe de la catégorie investment grade à la catégorie haut rendement."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Le marché du crédit s'ajuste sans sacrifier sa liquidité",
+       "url": "https://www.agefi.fr/news/economie-marches/le-marche-du-credit-sajuste-sans-sacrifier-sa-liquidite",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "Goldman Sachs AM souligne les limites d'une expansion de l'IA à crédit",
+       "url": "https://www.agefi.fr/asset-management/actualites/goldman-sachs-am-souligne-les-limites-dune-expansion-de-lia-a-credit",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "Investment-grade inflation",
+       "url": "https://www.ft.com/content/d01b989c-c6d6-4597-bb6e-4486629576e7?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Oracle bonds are too big to flail",
+       "url": "https://www.ft.com/content/4f5ecd17-c590-4bcc-9d8f-7762ee707d30",
+       "source": "Financial Times"
+      },
+      {
+       "title": "US unveils final rules opening up retirement funds to private equity",
+       "url": "https://www.ft.com/content/d685539d-a0af-450b-81c4-1d7772bfd4d0?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      }
+     ]
+    },
+    {
+     "title": "Séoul et Tokyo resserrent leur politique monétaire, la dette publique mondiale se renchérit",
+     "theme": "macro_inflation",
+     "lead": "Des banques centrales d'Asie relèvent leurs taux malgré l'IA ou les salaires, quand les taux alourdissent la dette des États.",
+     "what": "Selon le FT, le gouverneur de la Banque de Corée défend la hausse des taux face au boom de l'IA : les coûts d'emprunt ont été relevés trois fois depuis juillet, le pays cherchant à diffuser dans l'économie la manne des semi-conducteurs. Le FT indique aussi que la croissance des salaires soutient le calendrier de resserrement trimestriel de la Banque du Japon, les salaires réels progressant chaque mois de cette année. L'Agefi cite Isabelle Job-Bazille, du Crédit Agricole, selon laquelle la remontée des taux alourdit le coût d'une dette publique mondiale qui ne cesse de progresser et nourrit la question de la limite d'endettement des États. Le Nikkei est à 60 012,33 au 8 décembre.",
+     "why": "Une banque centrale resserre quand l'inflation, les salaires ou le crédit montrent une surchauffe : la Corée l'explique par le boom des puces, le Japon par des salaires réels positifs. Pour les États, un taux plus élevé augmente la charge d'intérêts dès que la dette est refinancée : le niveau de dette « supportable » baisse. Les sources donnent les arguments des banquiers centraux et d'une économiste, non des chiffres de décision.",
+     "impact": "Des resserrements simultanés (Fed, BCE, Banque du Japon, Banque de Corée) réduisent les écarts de taux et peuvent modifier les flux de change : un yen soutenu par des hausses de la BoJ pourrait affecter les stratégies de portage. Pour les obligations d'États, la hausse des taux pèse sur les prix et sur les ratios de dette. Pour les produits structurés, des taux plus élevés soutiennent la composante obligataire. Nos données ne contiennent pas de série USD/JPY ni de taux japonais.",
+     "interview": {
+      "question": "Pourquoi le resserrement monétaire simultané de plusieurs banques centrales alourdit-il la charge de la dette publique, et par quels canaux touche-t-il les changes ?",
+      "hints": [
+       "Refinancement de la dette et taux moyen.",
+       "Écart de taux et portage.",
+       "Salaires réels et inflation.",
+       "Soutenabilité de la dette."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Portage (carry trade)",
+       "definition": "Stratégie consistant à emprunter dans une devise à bas taux pour investir dans une devise mieux rémunérée."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Bank of Korea head defends raising rates in face of AI boom",
+       "url": "https://www.ft.com/content/2e8575f9-e0d9-42cc-bc8f-2992eb0c1d9f?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Pay growth supports Bank of Japan's quarterly tightening schedule",
+       "url": "https://www.ft.com/content/909a9889-d61d-4c30-9fb2-4166d5eea83a",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Dette publique : jusqu'où peut-on repousser les limites ?",
+       "url": "https://www.agefi.fr/news/economie-marches/dette-publique-jusquou-peut-on-repousser-les-limites",
+       "source": "L'Agefi"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-08",
    "generated_at": "2026-12-08T05:55:00+00:00",
    "brief": [
@@ -3842,5 +4015,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-08T05:55:00+00:00"
+ "updated_at": "2026-12-09T05:55:00+00:00"
 }
