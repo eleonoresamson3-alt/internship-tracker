@@ -1,18 +1,12 @@
 {
- "generated_at": "2026-12-09T18:05:55+00:00",
- "errors": [
-  {
-   "source": "AMF",
-   "url": "https://www.amf-france.org/fr/flux-rss/display/23",
-   "error": "FeedError: no entries (not a feed, or the feed is empty): <unknown>:18:2: mismatched tag"
-  }
- ],
+ "generated_at": "2026-12-10T19:52:17+00:00",
+ "errors": [],
  "stats": [
   {
    "source": "BCE",
    "items": 15,
-   "newest": "2026-12-09T17:30+00:00",
-   "oldest": "2026-11-27T09:00+00:00"
+   "newest": "2026-12-10T07:00+00:00",
+   "oldest": "2026-11-27T14:00+00:00"
   },
   {
    "source": "BCE – Blog",
@@ -23,8 +17,8 @@
   {
    "source": "Fed",
    "items": 20,
-   "newest": "2026-12-04T21:30+00:00",
-   "oldest": "2026-10-09T14:00+00:00"
+   "newest": "2026-12-10T16:45+00:00",
+   "oldest": "2026-10-28T18:00+00:00"
   },
   {
    "source": "Bank of England",
@@ -39,40 +33,46 @@
    "oldest": "2026-11-10T00:00+00:00"
   },
   {
+   "source": "AMF",
+   "items": 0,
+   "newest": "",
+   "oldest": ""
+  },
+  {
    "source": "L'Agefi",
    "items": 250,
-   "newest": "2026-12-09T18:03+00:00",
-   "oldest": "2026-12-01T16:59+00:00"
+   "newest": "2026-12-10T19:30+00:00",
+   "oldest": "2026-12-02T17:44+00:00"
   },
   {
    "source": "Financial Times – Markets",
    "items": 25,
-   "newest": "2026-12-09T17:22+00:00",
-   "oldest": "2026-12-08T05:00+00:00"
+   "newest": "2026-12-10T19:32+00:00",
+   "oldest": "2026-12-09T12:45+00:00"
   },
   {
    "source": "Financial Times – Global economy",
    "items": 25,
-   "newest": "2026-12-09T14:29+00:00",
-   "oldest": "2026-12-07T06:30+00:00"
+   "newest": "2026-12-10T18:06+00:00",
+   "oldest": "2026-12-09T05:00+00:00"
   },
   {
    "source": "MarketWatch",
    "items": 10,
-   "newest": "2026-12-09T17:59+00:00",
-   "oldest": "2026-12-09T15:15+00:00"
+   "newest": "2026-12-10T19:40+00:00",
+   "oldest": "2026-12-10T17:46+00:00"
   },
   {
    "source": "Investing.com France",
    "items": 10,
-   "newest": "2026-12-09T17:49+00:00",
-   "oldest": "2026-12-09T17:21+00:00"
+   "newest": "2026-12-10T19:30+00:00",
+   "oldest": "2026-12-10T19:17+00:00"
   },
   {
    "source": "Le Monde – Économie",
    "items": 20,
-   "newest": "2026-12-09T18:00+00:00",
-   "oldest": "2026-12-08T21:55+00:00"
+   "newest": "2026-12-10T19:37+00:00",
+   "oldest": "2026-12-10T07:26+00:00"
   }
  ]
 }
