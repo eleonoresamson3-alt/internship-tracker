@@ -1,149 +1,13 @@
 {
- "generated_at": "2026-12-08T15:31:54+00:00",
- "date": "2026-12-08",
+ "generated_at": "2026-12-09T17:57:18+00:00",
+ "date": "2026-12-09",
  "jobs": [
   {
-   "id": "scotiabank-ed59b385df34",
-   "employer": "Scotiabank",
-   "employer_type": "intl_bank",
-   "platform": "successfactors",
-   "title": "Global Banking and Markets - Global Analytic Financial Engineering (GAFE) Intern/Co-op - Summer 2027",
-   "location": "Toronto, ON, CA",
-   "countries": [
-    "CA"
-   ],
-   "country_names": [
-    "Canada"
-   ],
-   "region": "Rest of world",
-   "family": "Structuring",
-   "role_level": "high",
-   "score": 62,
-   "score_breakdown": {
-    "role": 50,
-    "geo": 0,
-    "city": 0,
-    "timing": 12
-   },
-   "timing": "summer",
-   "start": "2027",
-   "deadline": "",
-   "deadline_source": "",
-   "url": "https://jobs.scotiabank.com/job/Toronto-Global-Banking-and-Markets-Global-Analytic-Financial-Engineering-%28GAFE%29-InternCo-op-Summer-2027-ON/608771917/",
-   "posted_at": "",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
-   "active": true
-  },
-  {
-   "id": "state-street-51acb3f20f33",
-   "employer": "State Street",
-   "employer_type": "intl_bank",
-   "platform": "workday",
-   "title": "State Street Enterprise Risk Management - Market Risk Internship - Summer 2027",
-   "location": "Boston, Massachusetts",
-   "countries": [
-    "US"
-   ],
-   "country_names": [
-    "United States"
-   ],
-   "region": "Rest of world",
-   "family": "Risk",
-   "role_level": "high",
-   "score": 62,
-   "score_breakdown": {
-    "role": 50,
-    "geo": 0,
-    "city": 0,
-    "timing": 12
-   },
-   "timing": "summer",
-   "start": "2027",
-   "deadline": "",
-   "deadline_source": "",
-   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Enterprise-Risk-Management---Market-Risk-Internship---Summer-2027_R-801739",
-   "posted_at": "",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
-   "active": true
-  },
-  {
-   "id": "keyrock-008a8882e716",
-   "employer": "Keyrock",
-   "employer_type": "hedge_fund",
-   "platform": "ashby",
-   "title": "DeFi Quant Trader Intern (Digital Assets Market Making) - Brussels",
-   "location": "London; Brussels; London; London OR Brussels",
-   "countries": [
-    "GB",
-    "BE"
-   ],
-   "country_names": [
-    "United Kingdom",
-    "Belgium"
-   ],
-   "region": "Europe (priority)",
-   "family": "Trading",
-   "role_level": "medium",
-   "score": 55,
-   "score_breakdown": {
-    "role": 30,
-    "geo": 20,
-    "city": 5,
-    "timing": 0
-   },
-   "timing": "unknown",
-   "start": "",
-   "deadline": "",
-   "deadline_source": "",
-   "url": "https://jobs.ashbyhq.com/Keyrock/5dc81385-337e-471a-9269-baa9fc08005d",
-   "posted_at": "2026-12-08",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
-   "active": true
-  },
-  {
-   "id": "qube-research-technologies-b3542181c60b",
-   "employer": "Qube Research & Technologies",
-   "employer_type": "hedge_fund",
-   "platform": "greenhouse",
-   "title": "2027 – Internship, Quantitative Research (NLP/Deep Learning)",
-   "location": "Hong Kong, Singapore; Hong Kong, Hong Kong; Singapore",
-   "countries": [
-    "HK",
-    "SG"
-   ],
-   "country_names": [
-    "Hong Kong",
-    "Singapore"
-   ],
-   "region": "Rest of world",
-   "family": "Pricing / Quant",
-   "role_level": "high",
-   "score": 50,
-   "score_breakdown": {
-    "role": 50,
-    "geo": 0,
-    "city": 0,
-    "timing": 0
-   },
-   "timing": "unknown",
-   "start": "2027",
-   "deadline": "",
-   "deadline_source": "",
-   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8975474002",
-   "posted_at": "2026-12-07",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
-   "active": true
-  },
-  {
-   "id": "scor-7e08d1a7af9e",
+   "id": "scor-2b5bb5439297",
    "employer": "SCOR",
    "employer_type": "insurance",
    "platform": "oracle",
-   "title": "Junior Analyst Intern - Financial Solutions Transaction - EMEA",
+   "title": "Investment Steering Internship",
    "location": "Paris, Ile-de-France, France",
    "countries": [
     "FR"
@@ -165,84 +29,18 @@
    "start": "",
    "deadline": "2027-04-30",
    "deadline_source": "estimée",
-   "url": "https://fa-errt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/5651",
-   "posted_at": "2026-12-08",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "url": "https://fa-errt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/5659",
+   "posted_at": "2026-12-09",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
-   "id": "state-street-8bd4e56a1c67",
-   "employer": "State Street",
-   "employer_type": "intl_bank",
-   "platform": "workday",
-   "title": "State Street Enterprise Risk Management - Interest Rate Risk Internship - Summer 2027",
-   "location": "Boston, Massachusetts",
-   "countries": [
-    "US"
-   ],
-   "country_names": [
-    "United States"
-   ],
-   "region": "Rest of world",
-   "family": "Risk",
-   "role_level": "medium",
-   "score": 42,
-   "score_breakdown": {
-    "role": 30,
-    "geo": 0,
-    "city": 0,
-    "timing": 12
-   },
-   "timing": "summer",
-   "start": "2027",
-   "deadline": "",
-   "deadline_source": "",
-   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Enterprise-Risk-Management---Interest-Rate-Risk-Internship---Summer-2027_R-801738",
-   "posted_at": "",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
-   "active": true
-  },
-  {
-   "id": "jpmorgan-016adbb83273",
-   "employer": "JPMorgan",
-   "employer_type": "intl_bank",
-   "platform": "oracle",
-   "title": "2027 – Equity Research – Off-Cycle Internship Program – London (March-May)",
-   "location": "LONDON, LONDON, United Kingdom",
-   "countries": [
-    "GB"
-   ],
-   "country_names": [
-    "United Kingdom"
-   ],
-   "region": "Europe (priority)",
-   "family": "Markets (other)",
-   "role_level": "low",
-   "score": 41,
-   "score_breakdown": {
-    "role": 10,
-    "geo": 20,
-    "city": 5,
-    "timing": 6
-   },
-   "timing": "off-cycle",
-   "start": "2027",
-   "deadline": "2027-04-30",
-   "deadline_source": "estimée",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813508",
-   "posted_at": "2026-12-08",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
-   "active": true
-  },
-  {
-   "id": "groupe-credit-agricole-04a6cc857ec4",
+   "id": "groupe-credit-agricole-994bd0900dd5",
    "employer": "Groupe Crédit Agricole",
    "employer_type": "french_bank",
    "platform": "generic",
-   "title": "Stage - Assistant(e) Cyber Resilience et Risques IT H/F",
+   "title": "Stage - Analyste ALM : Liquidité & Data H/F",
    "location": "",
    "countries": [
     "FR"
@@ -264,52 +62,19 @@
    "start": "",
    "deadline": "2027-04-30",
    "deadline_source": "estimée",
-   "url": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/579-170477-124-stage---assistante--cyber-resilience-et-risques-it-hf-reference--2026-118060--/",
+   "url": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/579-170479-3-stage---analyste-alm--liquidite-et-data-hf-reference--2026-117733--/",
    "posted_at": "",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
-   "id": "jefferies-e6c8d2cc9a6a",
-   "employer": "Jefferies",
-   "employer_type": "intl_bank",
-   "platform": "generic",
-   "title": "2027 Investment Banking Internship – Frankfurt, Equity Capital Markets (July / October Start Dates)",
-   "location": "",
-   "countries": [
-    "DE"
-   ],
-   "country_names": [
-    "Germany"
-   ],
-   "region": "Europe (priority)",
-   "family": "Markets (other)",
-   "role_level": "low",
-   "score": 30,
-   "score_breakdown": {
-    "role": 10,
-    "geo": 20,
-    "city": 0,
-    "timing": 0
-   },
-   "timing": "unknown",
-   "start": "2027",
-   "deadline": "",
-   "deadline_source": "",
-   "url": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/1833-2027-Investment-Banking-Internship-Frankfurt-Equity-Capital-Markets-July-October-Start-Dates/en-GB",
-   "posted_at": "",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
-   "active": true
-  },
-  {
-   "id": "franklin-templeton-ad556419bdd3",
-   "employer": "Franklin Templeton",
-   "employer_type": "asset_manager",
-   "platform": "phenom",
-   "title": "Intern – Investment Operations & Accounting",
-   "location": "Poznan, Poland",
+   "id": "euroclear-79ac8814eeb4",
+   "employer": "Euroclear",
+   "employer_type": "european_bank",
+   "platform": "oracle",
+   "title": "Internship in Credit Department",
+   "location": "Poland",
    "countries": [
     "PL"
    ],
@@ -330,89 +95,23 @@
    "start": "",
    "deadline": "2027-04-30",
    "deadline_source": "estimée",
-   "url": "https://careers.franklintempleton.com/us/en/job/870563",
-   "posted_at": "2026-11-16",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "url": "https://don.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/10545",
+   "posted_at": "2026-12-09",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
-   "id": "state-street-9cde21d88f40",
-   "employer": "State Street",
-   "employer_type": "intl_bank",
-   "platform": "workday",
-   "title": "State Street Enterprise Risk Management - Centralized Modeling, Analytics and Operations - Summer Internship 2027",
-   "location": "Boston, Massachusetts",
-   "countries": [
-    "US"
-   ],
-   "country_names": [
-    "United States"
-   ],
-   "region": "Rest of world",
-   "family": "Risk",
-   "role_level": "low",
-   "score": 22,
-   "score_breakdown": {
-    "role": 10,
-    "geo": 0,
-    "city": 0,
-    "timing": 12
-   },
-   "timing": "summer",
-   "start": "2027",
-   "deadline": "",
-   "deadline_source": "",
-   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Enterprise-Risk-Management---Centralized-Modeling--Analytics-and-Operations---Summer-Internship-2027_R-801735",
-   "posted_at": "",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
-   "active": true
-  },
-  {
-   "id": "t-rowe-price-d1a0aa6e007b",
-   "employer": "T. Rowe Price",
-   "employer_type": "asset_manager",
-   "platform": "workday",
-   "title": "2027 Summer MBA Intern – Fixed Income (Credit Research)",
-   "location": "Baltimore, MD",
-   "countries": [
-    "US"
-   ],
-   "country_names": [
-    "United States"
-   ],
-   "region": "Rest of world",
-   "family": "Markets (other)",
-   "role_level": "low",
-   "score": 22,
-   "score_breakdown": {
-    "role": 10,
-    "geo": 0,
-    "city": 0,
-    "timing": 12
-   },
-   "timing": "summer",
-   "start": "2027",
-   "deadline": "2027-04-30",
-   "deadline_source": "estimée",
-   "url": "https://troweprice.wd5.myworkdayjobs.com/TRowePrice/job/Baltimore-MD/XMLNAME-2026-Summer-MBA-Intern---Fixed-Income--Credit-Research-_84641",
-   "posted_at": "2026-11-24",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
-   "active": true
-  },
-  {
-   "id": "amundi-4d09f5f45c53",
+   "id": "amundi-f5ccb092be9f",
    "employer": "Amundi",
    "employer_type": "asset_manager",
    "platform": "generic",
-   "title": "Stage - Assistant(e) Cyber Resilience et Risques IT H/F",
+   "title": "Stage - Juriste Financier (ELA) H/F",
    "location": "",
    "countries": [],
    "country_names": [],
    "region": "Unknown",
-   "family": "Risk",
+   "family": "Markets (other)",
    "role_level": "low",
    "score": 10,
    "score_breakdown": {
@@ -425,26 +124,24 @@
    "start": "",
    "deadline": "2027-04-30",
    "deadline_source": "estimée",
-   "url": "https://jobs.amundi.com/job/job-stage-assistant-e-cyber-resilience-et-risques-it-h-f_118060.aspx",
+   "url": "https://jobs.amundi.com/job/job-stage-juriste-financier-ela-h-f_117090.aspx",
    "posted_at": "",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
    "active": true
   },
   {
-   "id": "qube-research-technologies-74e8c907ab92",
-   "employer": "Qube Research & Technologies",
-   "employer_type": "hedge_fund",
-   "platform": "greenhouse",
-   "title": "2027 – Internship, Data Scientist",
-   "location": "Hong Kong, Singapore; Hong Kong, Hong Kong; Singapore",
+   "id": "bloomberg-78a8fb5ac6f7",
+   "employer": "Bloomberg",
+   "employer_type": "software",
+   "platform": "generic",
+   "title": "BloombergNEF – Country Transition Research Internship (São Paulo)",
+   "location": "",
    "countries": [
-    "HK",
-    "SG"
+    "BR"
    ],
    "country_names": [
-    "Hong Kong",
-    "Singapore"
+    "Brazil"
    ],
    "region": "Rest of world",
    "family": "Markets (other)",
@@ -457,13 +154,46 @@
     "timing": 0
    },
    "timing": "unknown",
-   "start": "2027",
+   "start": "",
+   "deadline": "2027-04-30",
+   "deadline_source": "estimée",
+   "url": "https://bloomberg.avature.net/careers/JobDetail/BloombergNEF-Country-Transition-Research-Internship-S-o-Paulo/46404",
+   "posted_at": "",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "active": true
+  },
+  {
+   "id": "cboe-2feabdd5354b",
+   "employer": "Cboe",
+   "employer_type": "infrastructure",
+   "platform": "phenom",
+   "title": "Equities Rotational Internship Program",
+   "location": "New York, New York, United States of America",
+   "countries": [
+    "US"
+   ],
+   "country_names": [
+    "United States"
+   ],
+   "region": "Rest of world",
+   "family": "Markets (other)",
+   "role_level": "low",
+   "score": 10,
+   "score_breakdown": {
+    "role": 10,
+    "geo": 0,
+    "city": 0,
+    "timing": 0
+   },
+   "timing": "unknown",
+   "start": "",
    "deadline": "",
    "deadline_source": "",
-   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8855363002",
-   "posted_at": "2026-12-07",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "url": "https://careers.cboe.com/us/en/job/R-4903",
+   "posted_at": "2026-12-08",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
    "active": true
   }
  ]
