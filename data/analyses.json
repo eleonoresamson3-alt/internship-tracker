@@ -1,6 +1,179 @@
 {
  "days": [
   {
+   "date": "2026-12-10",
+   "generated_at": "2026-12-10T05:55:00+00:00",
+   "brief": [
+    "France : le gouvernement divise par deux sa prévision de croissance 2027 à 0,5 % (contre 1 %) et abaisse celle de 2026 à 0,2 % (contre 0,5 %), tout en maintenant l'objectif de déficit à 5 % du PIB, ce qui nécessiterait 3 à 4 milliards d'euros d'économies supplémentaires (Le Monde, L'Agefi).",
+    "Taux : le 10 ans français est à 4,465 % et le Bund à 3,24 % au 9 décembre, soit environ 122 points de base d'écart ; L'Agefi juge le risque sur le spread OAT-Bund désormais orienté à la hausse. Le 2 ans américain est à 4,79 % et le 10 ans à 5,01 % au 7 décembre (dernières données disponibles).",
+    "Fed : la décision était attendue mercredi 9 décembre et n'apparaît pas dans nos données ; MarketWatch parlait d'une deuxième hausse de 2026 attendue, et le FT d'investisseurs pariant sur des taux plus élevés jusqu'en 2029. Le FT rapporte aussi qu'une conseillère de Donald Trump a écrit à des responsables de la Fed pour réclamer une baisse.",
+    "Change : le dollar fort pèse sur le portage, les devises émergentes et celles des matières premières (FT) ; l'EUR/USD est à 1,088 au 9 décembre (+0,31 %). La dette mondiale atteint un record de 372 000 milliards de dollars (+16 000 depuis janvier) selon l'IIF.",
+    "Actions : au 8 décembre, S&P 500 à 7 257,08 (+0,48 %), Nasdaq à 24 026,1 (+0,84 %), VIX à 21,83 ; le Nikkei est à 59 354,99 (-1,1 %) au 9 décembre. Le marché attend l'échéance du rapport trimestriel retardé de Nvidia, fixée le jour de la décision de la Fed (FT)."
+   ],
+   "articles": [
+    {
+     "title": "France : croissance 2027 divisée par deux, déficit maintenu à 5 % et spread OAT-Bund « asymétrique »",
+     "theme": "credit_sovereign",
+     "lead": "Le gouvernement révise ses prévisions mais tient sa cible de déficit, ce qui suppose de nouvelles économies.",
+     "what": "Selon Le Monde, le gouvernement divise par deux sa prévision de croissance pour 2027, à 0,5 % contre 1 % initialement, et abaisse celle de 2026 à 0,2 % contre 0,5 % ; il maintient sa prévision de déficit à 5 % du PIB l'an prochain. L'Agefi précise que Roland Lescure a annoncé ces révisions et que tenir 5 % nécessiterait trois à quatre milliards d'euros d'économies supplémentaires. Dans nos données, le 10 ans français est à 4,465 % au 9 décembre (-32,4 points de base sur un mois), le Bund à 3,24 % : l'écart est d'environ 122 points de base. L'Agefi estime que le risque sur le spread OAT-Bund est devenu asymétrique : l'écart a bénéficié des sondages et de facteurs économiques, dont la baisse des prix de l'énergie, mais au niveau actuel le risque est orienté à la hausse.",
+     "why": "Une croissance plus faible réduit les recettes fiscales et alourdit le ratio de déficit : maintenir 5 % avec moins de croissance exige des économies ou des recettes nouvelles. Un risque « asymétrique » signifie que, vu le niveau déjà bas de l'écart, une mauvaise nouvelle ferait plus bouger le spread qu'une bonne. Le marché a déjà intégré en partie les sondages et le budget attendu ; les révisions montrent la fragilité de la trajectoire.",
+     "impact": "Si le spread remontait, le coût de financement de l'État et des banques françaises augmenterait, et les obligations françaises perdraient de la valeur. Pour les produits structurés émis par des banques françaises, un spread d'émetteur plus élevé baisse la valeur de la jambe obligataire et peut relever le coupon proposé, au prix d'un risque émetteur plus fort. La BCE a indiqué par la voix de Philip Lane qu'elle ne soutiendrait pas la France sans plan budgétaire solide, ce qui pèse sur la crédibilité du budget.",
+     "interview": {
+      "question": "Pourquoi le risque sur un spread souverain peut-il être « asymétrique », et quel est le lien entre prévisions de croissance, déficit et prime de risque ?",
+      "hints": [
+       "Niveau de départ du spread et marge de resserrement.",
+       "Croissance, recettes et dette en pourcentage du PIB.",
+       "Rôle des sondages et de la politique.",
+       "Effet sur les banques et les produits structurés."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Asymétrie du risque",
+       "definition": "Situation où l'amplitude d'une évolution défavorable potentielle dépasse celle d'une évolution favorable."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Le gouvernement français divise par deux sa prévision de croissance pour 2027, à 0,5 %, contre 1 % prévu initialement",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/09/le-gouvernement-francais-divise-par-deux-sa-prevision-de-croissance-pour-2027-a-0-5-contre-1-prevu-initialement_6819756_3234.html",
+       "source": "Le Monde"
+      },
+      {
+       "title": "Le gouvernement révise ses prévisions de croissance à la baisse",
+       "url": "https://www.agefi.fr/news/economie-marches/le-gouvernement-revise-ses-previsions-de-croissance-a-la-baisse",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "Le risque sur le spread OAT-Bund est devenu asymétrique",
+       "url": "https://www.agefi.fr/news/economie-marches/le-risque-sur-le-spread-oat-bund-est-devenu-asymetrique",
+       "source": "L'Agefi"
+      }
+     ]
+    },
+    {
+     "title": "Fed : une deuxième hausse de 2026, des taux élevés jusqu'en 2029 et la pression de la Maison-Blanche",
+     "theme": "central_banks",
+     "lead": "La décision du 9 décembre n’apparaît pas dans nos dernières données ; le marché parie sur des taux durablement hauts.",
+     "what": "Selon MarketWatch, la Fed devait relever son taux directeur pour la deuxième fois de 2026 mercredi, et les experts jugent que d'autres hausses pourraient suivre l'an prochain. Le FT indique que les investisseurs parient sur des taux d'intérêt plus élevés jusqu'en 2029 dans les grandes économies, malgré des économistes qui prévoient un ralentissement de l'inflation. Le FT rapporte aussi que Natalie Harp, conseillère de Donald Trump, a écrit à des responsables de la Fed pour réclamer une baisse de taux, ce qui devrait relancer les craintes sur l'indépendance de la banque centrale. Nos séries américaines s'arrêtent au 7 décembre : 2 ans à 4,79 %, 10 ans à 5,01 %. La décision elle-même et la réaction de marché ne figurent pas dans nos données.",
+     "why": "Un marché qui anticipe des taux élevés jusqu'en 2029 exige un rendement plus élevé sur les obligations longues (prime de terme). L'indépendance de la banque centrale est une condition de sa crédibilité sur l'inflation : une pression politique visible peut faire monter les rendements longs et fragiliser le dollar si les investisseurs doutent de son engagement. Ces effets sont des hypothèses du FT et de MarketWatch ; les données ne les mesurent pas.",
+     "impact": "Des taux longs élevés pèsent sur les valorisations d'actions de croissance, renchérissent le crédit immobilier et le financement des États (dette mondiale à 372 000 milliards de dollars selon l'IIF). Pour les produits structurés, des taux élevés rendent la protection du capital moins chère et soutiennent les coupons des produits de taux ; ils rendent aussi la volatilité des taux plus importante. Pour l'euro, la BCE est attendue en hausse le 17 décembre selon Philip Lane.",
+     "interview": {
+      "question": "Que signifie « des taux élevés jusqu'en 2029 » pour la courbe, la prime de terme et la valorisation des actifs, et en quoi l'indépendance de la banque centrale compte-t-elle ?",
+      "hints": [
+       "Pente de la courbe et prime de terme.",
+       "Crédibilité anti-inflation.",
+       "Effet sur les actions de croissance et l'immobilier.",
+       "Coût de la dette publique."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Prime de terme",
+       "definition": "Rendement supplémentaire exigé pour détenir une obligation de long terme plutôt que de réinvestir à court terme."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Planning to pay off debt and save more in 2027? Why Wednesday's Fed decision is critical for your financial resolutions.",
+       "url": "https://www.marketwatch.com/story/planning-to-pay-off-debt-and-save-more-in-2027-why-wednesdays-fed-decision-is-critical-for-your-financial-resolutions-76e94eb6?mod=mw_rss_topstories",
+       "source": "MarketWatch"
+      },
+      {
+       "title": "Investors bet on higher interest rates into 2029",
+       "url": "https://www.ft.com/content/44011f93-07c1-452a-8337-cd96a34acab8?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Trump aide Natalie Harp emailed Fed officials to demand rate cut",
+       "url": "https://www.ft.com/content/b7038898-3d17-49fd-a619-8093cab65a36?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      }
+     ]
+    },
+    {
+     "title": "Le dollar fort frappe les carry trades ; la dette mondiale atteint 372 000 milliards de dollars",
+     "theme": "fx_commodities",
+     "lead": "Les anticipations de hausse de la Fed soutiennent le billet vert au détriment des devises émergentes et des matières premières.",
+     "what": "Selon le FT, les attentes croissantes de hausses de taux américaines ont accru l'attrait du dollar et pesé sur les devises émergentes et celles des pays exportateurs de matières premières, ce qui frappe des opérations de portage rentables. L'Agefi rapporte, d'après l'IIF, que la dette mondiale a progressé de 16 000 milliards de dollars depuis le début de 2026 pour atteindre un record de 372 000 milliards, et qu'elle pourrait approcher 380 000 milliards à la fin de l'année ; les États et l'IA sont cités comme facteurs. L'EUR/USD est à 1,088 au 9 décembre (+0,31 % sur la séance, -2,8 % sur un mois). Le Brent est à 98,28 dollars au 1er décembre (donnée de neuf jours).",
+     "why": "Dans un portage, l'investisseur emprunte dans une devise à bas taux pour placer dans une devise mieux rémunérée : il gagne l'écart de taux tant que le change ne bouge pas. Un dollar qui monte ou une volatilité de change qui augmente peut annuler ce gain et déclencher des débouclages rapides, d'où la pression sur les devises émergentes. Une dette mondiale record renforce la sensibilité du système à la hausse des taux, même si les chiffres de l'IIF ne disent pas qui supporte le risque.",
+     "impact": "Un dollar plus fort renchérit le service de la dette en dollars des pays émergents et pèse sur leurs actifs ; il soutient les revenus en dollars des exportateurs européens traduits en euros. Pour les produits structurés multi-devises, la volatilité de change augmente le coût de couverture. La hausse des taux alourdit le coût de refinancement de la dette mondiale. Nos données ne contiennent pas de séries de devises émergentes.",
+     "interview": {
+      "question": "Qu'est-ce qu'un carry trade, pourquoi est-il vulnérable à un dollar fort, et comment une dette mondiale record accroît-elle la sensibilité aux taux ?",
+      "hints": [
+       "Écart de taux et risque de change.",
+       "Débouclage et volatilité.",
+       "Devises émergentes et dette en dollars.",
+       "Refinancement de la dette et taux élevés."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "IIF",
+       "definition": "Institute of International Finance, association de banques et d'institutions financières qui publie des statistiques sur la dette mondiale."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Surging dollar hits lucrative carry trades",
+       "url": "https://www.ft.com/content/b86fb1a2-f147-4a71-8da1-8376b93f8bc5?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Les Etats et l'IA gonflent la dette mondiale",
+       "url": "https://www.agefi.fr/news/economie-marches/les-etats-et-lia-gonflent-la-dette-mondiale",
+       "source": "L'Agefi"
+      }
+     ]
+    },
+    {
+     "title": "Tech : des bénéfices 2027 trop optimistes, Nvidia attendu au tournant et pertes sur le bitcoin",
+     "theme": "equities",
+     "lead": "Après un rebond fragile, les analystes anticipent encore plus de 20 % de hausse des bénéfices alors que les marchés restent nerveux.",
+     "what": "Selon L'Agefi, après une croissance de 30 %, les analystes anticipent plus de 20 % de hausse des bénéfices en 2027 ; un retour à des chiffres plus normaux, qui pourrait venir d'un ralentissement des investissements, imposerait des ajustements au-delà de la correction récente, ce qui est l'un des scénarios de risque pour 2027. Le FT indique que les indices américains oscillent avant la décision de la Fed, alors que les investisseurs attendent l'échéance du rapport trimestriel retardé de Nvidia, et que le retour du dirigeant de Nvidia ne calme pas des investisseurs nerveux. Le FT rapporte aussi que le pari de 2,5 milliards de dollars du groupe médias de Donald Trump sur le bitcoin se défait avec la chute des cours, avec plusieurs appels de marge. Au 8 décembre, le S&P 500 est à 7 257,08 (+0,48 %), le Nasdaq à 24 026,1 (+0,84 %), le VIX à 21,83.",
+     "why": "Une valorisation d'action repose sur des bénéfices attendus : si les analystes surestiment la croissance, la déception se traduit par une baisse de cours, au-delà de ce que la correction récente a déjà intégré. Un appel de marge oblige un emprunteur dont les actifs perdent de la valeur à fournir de la garantie ou à vendre : le cas décrit par le FT illustre le risque de levier sur des actifs volatils. Les prévisions d'analystes sont des estimations, non des faits.",
+     "impact": "Le VIX à 21,83 reste supérieur à ses niveaux de début décembre (18,38 le 2 décembre) : les autocalls sur le Nasdaq-100 affichent des coupons plus élevés mais des barrières plus exposées. L'échéance du rapport de Nvidia est un événement qui peut déplacer fortement le titre et l'indice : la volatilité implicite de court terme est en général élevée avant ce type d'annonce. Pour les titres liés aux cryptoactifs, la volatilité reste très élevée. Les liens avec le crédit ou les taux ne sont pas établis par nos données.",
+     "interview": {
+      "question": "Pourquoi des bénéfices attendus trop optimistes sont-ils un risque pour l'indice, et qu'est-ce qu'un appel de marge sur une position à effet de levier ?",
+      "hints": [
+       "Révisions de bénéfices et multiples.",
+       "Correction déjà intégrée ou non.",
+       "Levier, garantie et appel de marge.",
+       "Volatilité implicite avant un événement."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Appel de marge",
+       "definition": "Demande de garantie supplémentaire adressée à un emprunteur ou à un investisseur quand la valeur de ses actifs donnés en garantie baisse."
+      }
+     ],
+     "sources": [
+      {
+       "title": "L'optimisme excessif sur les profits fragilise la tech",
+       "url": "https://www.agefi.fr/news/economie-marches/loptimisme-excessif-sur-les-profits-fragilise-la-tech",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "US stocks waver ahead of Fed decision",
+       "url": "https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Market Huangst",
+       "url": "https://www.ft.com/content/23ee2406-025d-46ac-ac42-c2b889a20a54?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Trump media group's $2.5bn bitcoin bet unravels as crypto prices plummet",
+       "url": "https://www.ft.com/content/16d2bb74-57a5-4391-8149-ed98c8385c58?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-09",
    "generated_at": "2026-12-09T05:55:00+00:00",
    "brief": [
@@ -4015,5 +4188,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-09T05:55:00+00:00"
+ "updated_at": "2026-12-10T05:55:00+00:00"
 }
