@@ -1,6 +1,219 @@
 {
  "days": [
   {
+   "date": "2026-12-11",
+   "generated_at": "2026-12-11T05:55:00+00:00",
+   "brief": [
+    "Fed : elle a relevé ses taux mercredi 9 décembre à l'unanimité, pour la deuxième fois en 2026, et ses projections laissent prévoir de nouvelles hausses en 2027, malgré les demandes de baisse de Donald Trump (FT). Le FT rapporte que les actions américaines ont reculé et que le dollar a bondi après l'annonce ; nos données de marché s'arrêtent au 9 décembre, avant la décision.",
+    "Inflation américaine : 3,7 % sur un an en novembre, mais en recul sur un mois grâce à la baisse de l'énergie (L'Agefi) ; le FT note des signes d'élargissement des hausses de prix. Brent à 101,36 dollars au 8 décembre (+6,48 % sur la séance).",
+    "Banques : les règles finales de Bâle donnent environ 60 milliards de dollars de capital supplémentaire aux banques de Wall Street (FT) ; la plupart verront leurs exigences baisser (L'Agefi). L'UE trouve un accord sur le cadre juridique de l'euro numérique.",
+    "Crédit : l'écart de rendement entre émetteurs notés CCC et BB atteint son plus haut depuis le début de la pandémie (FT). Taux : OAT 10 ans à 4,483 % et Bund à 3,24 % au 10 décembre (environ 124 points de base d'écart).",
+    "Nvidia a publié son rapport trimestriel avec retard : il signale des « faiblesses importantes », une assignation liée à Megaspeed et ramène le salaire de Jensen Huang à 1 dollar (FT, L'Agefi). Au 9 décembre, S&P 500 à 7 258,07, Nasdaq à 24 063,38, VIX à 20,73 ; Nikkei à 59 814,04 au 10 décembre."
+   ],
+   "articles": [
+    {
+     "title": "La Fed relève ses taux à l'unanimité et prévoit de nouvelles hausses en 2027",
+     "theme": "central_banks",
+     "lead": "Une deuxième hausse en 2026, des projections restrictives et une réaction immédiate des marchés.",
+     "what": "Selon le FT, la Fed a relevé ses taux d'intérêt à l'unanimité mercredi 9 décembre, pour la deuxième fois en 2026, et ses projections pour l'an prochain laissent prévoir de nouvelles hausses, malgré les demandes de Donald Trump en faveur de baisses importantes. Le FT ajoute que les indices de Wall Street ont reculé et que le dollar a bondi après l'annonce. L'Agefi estime que le FOMC a montré une posture plus restrictive que ce qu'attendaient peut-être les marchés, malgré une économie robuste, et que la réunion a nourri le débat sur la fin des « dot plots ». MarketWatch observe que les hausses de la Fed aplatissent à nouveau la courbe des taux et que la faiblesse des actions bancaires pourrait être un signal avant une éventuelle inversion. Nos données s'arrêtent au 9 décembre pour les actions et au 8 pour les taux américains (2 ans 4,83 %, 10 ans 5,01 %) et ne montrent pas la réaction du marché ; l'EUR/USD est à 1,0855 au 10 décembre (-0,23 %).",
+     "why": "Une hausse unanime montre un comité uni sur l'urgence de lutter contre l'inflation, et des projections à la hausse indiquent que le marché ne doit pas compter sur un assouplissement rapide. Le dollar monte quand les taux américains attendus augmentent par rapport à ceux des autres zones. Aplatir la courbe signifie que les taux courts montent plus vite que les taux longs, ce qui est parfois interprété comme un signal de ralentissement. L'inversion est une possibilité évoquée par MarketWatch, non un fait.",
+     "impact": "Un dollar qui bondit pèse sur les devises émergentes et sur l'EUR/USD ; des actions américaines en baisse accroissent la volatilité implicite. Pour les produits structurés, des taux plus élevés rendent la protection du capital moins chère, tandis qu'un VIX en hausse renchérit les options et peut faire monter les coupons des autocalls, avec des barrières plus exposées. Les banques, dont les actions faiblissent selon MarketWatch, sont sensibles à l'aplatissement de la courbe qui comprime leur marge d'intérêt. La BCE se réunit les 16 et 17 décembre, avec une hausse presque certaine selon Philip Lane.",
+     "interview": {
+      "question": "Que signifie l'aplatissement de la courbe après une hausse de la Fed, pourquoi peut-il peser sur les banques, et que peut-on déduire d'une courbe inversée ?",
+      "hints": [
+       "Taux courts et taux longs.",
+       "Marge d'intermédiation bancaire.",
+       "Courbe inversée et signal de récession, avec ses limites.",
+       "Effet sur le dollar et les actions."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Dot plot",
+       "definition": "Graphique des projections de taux de chaque membre du comité de la Fed pour les années à venir."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Hawkish Fed unanimously raises rates and projects further rises in 2027",
+       "url": "https://www.ft.com/content/45eb604e-c2bd-4056-825e-d7d0903e2a2d",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Stocks slide and dollar surges after Fed signals further rate rises",
+       "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Les prévisions des gouverneurs de la Fed sèment le doute",
+       "url": "https://www.agefi.fr/news/economie-marches/les-previsions-des-gouverneurs-de-la-fed-sement-le-doute",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "Fed rate hikes are flattening the yield curve again. Could a recession warning be next?",
+       "url": "https://www.marketwatch.com/story/fed-rate-hikes-are-flattening-the-yield-curve-again-could-a-recession-warning-be-next-e8532034?mod=mw_rss_topstories",
+       "source": "MarketWatch"
+      }
+     ]
+    },
+    {
+     "title": "Inflation américaine à 3,7 % : recul mensuel grâce à l'énergie, mais des pressions qui s'élargissent",
+     "theme": "macro_inflation",
+     "lead": "Le pétrole remonte à 101 dollars, ce qui complique la lutte contre l'inflation.",
+     "what": "Selon L'Agefi, l'inflation américaine ressort à 3,7 % sur un an en novembre, mais elle a été négative sur un mois en raison notamment du repli des prix de l'énergie. Le FT juge que les pressions persistantes sur les coûts renforcent les paris sur de nouvelles hausses de la Fed, et note des signes d'un élargissement des hausses de prix qui compensent la baisse de l'énergie. MarketWatch estime que la guerre en Iran coûte 2 340 dollars à chaque famille américaine et que les hausses de taux pourraient aggraver la situation. Dans nos données, le Brent est à 101,36 dollars au 8 décembre (+6,48 % sur la séance, +3,61 % sur un mois).",
+     "why": "Un recul mensuel dû à l'énergie est volatil : il peut s'inverser avec le pétrole, comme le suggère le rebond du Brent. L'élargissement des hausses de prix à d'autres postes est plus préoccupant pour une banque centrale car il indique une inflation plus durable. C'est ce que lit le FT. Le chiffre de 2 340 dollars est une estimation de MarketWatch dont la méthode n'est pas donnée dans nos sources.",
+     "impact": "Une inflation encore à 3,7 % maintient les taux élevés plus longtemps et soutient les points morts d'inflation ; un pétrole à plus de 100 dollars alimente l'inflation importée en Europe aussi (la zone euro était à 3,7 % en novembre selon le FT). Pour les produits structurés, l'inflation élevée implique des taux élevés, favorables à la protection du capital, mais défavorables à la valorisation des actions de croissance. Les entreprises à forte consommation d'énergie voient leurs marges sous pression.",
+     "interview": {
+      "question": "Pourquoi l'inflation sous-jacente et l'élargissement des hausses de prix comptent-ils plus que le recul mensuel de l'énergie pour une banque centrale ?",
+      "hints": [
+       "Composantes volatiles et sous-jacentes.",
+       "Inflation durable et anticipations.",
+       "Effet du pétrole sur les points morts.",
+       "Conséquence pour la trajectoire des taux."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Point mort d'inflation",
+       "definition": "Inflation anticipée par le marché, déduite de l'écart entre obligations nominales et indexées."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Les prix ont légèrement baissé entre octobre et novembre aux Etats-Unis",
+       "url": "https://www.agefi.fr/news/economie-marches/les-prix-ont-legerement-baisse-entre-octobre-et-novembre-aux-etats-unis",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "US inflation lodged at 3.7% as price rises pulse across American economy",
+       "url": "https://www.ft.com/content/4e3aaec2-9a2c-4f4a-b178-18f5a59efe8d?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      },
+      {
+       "title": "November inflation data underpins Fed's hawkish shift",
+       "url": "https://www.ft.com/content/98e48b88-f19d-4340-9f0c-9a116022fc14",
+       "source": "Financial Times"
+      },
+      {
+       "title": "The Iran war is costing American families $2,340 each. The Fed's rate hikes could make things worse.",
+       "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+       "source": "MarketWatch"
+      }
+     ]
+    },
+    {
+     "title": "Règles de Bâle finalisées aux États-Unis : environ 60 milliards de dollars de capital libérés",
+     "theme": "banks",
+     "lead": "Les grandes banques américaines voient leurs exigences baisser, alors que l'UE avance sur l'euro numérique.",
+     "what": "Selon le FT, les règles finales de Bâle donnent un coup de pouce d'environ 60 milliards de dollars de capital aux banques de Wall Street, ce qui constitue une victoire majeure pour des établissements qui avaient fait pression pour assouplir les exigences. L'Agefi précise que la Réserve fédérale a finalisé le 10 décembre les règles finales du Comité de Bâle sur les fonds propres, et que la plupart des banques verront leurs exigences baisser. L'Agefi rapporte aussi que le Parlement européen et le Conseil de l'UE sont parvenus à un accord sur le cadre juridique de l'euro numérique, qui doit encore être adopté formellement, avec une phase préparatoire d'au moins 24 mois pour les banques. Nos données ne contiennent pas de séries sur les cours des banques.",
+     "why": "Les exigences en fonds propres fixent la part de risque que les banques doivent financer avec leurs propres ressources : plus elles baissent, plus la capacité de prêt ou de distribution augmente, mais plus la résilience diminue. Les banques estiment que les règles étaient trop strictes ; les superviseurs y voient une protection. Le sujet est un arbitrage et non un fait objectif. Pour l'euro numérique, l'enjeu est la place de la monnaie de banque centrale dans les paiements de détail face aux stablecoins.",
+     "impact": "Un capital libéré permet des rachats d'actions, des dividendes ou davantage de prêts : c'est positif pour les valorisations bancaires, mais ces effets restent à confirmer. Pour les banques européennes, des règles plus souples aux États-Unis posent une question de concurrence. Pour le crédit, une baisse des exigences peut augmenter l'offre de prêts mais aussi le risque. Les banques de la zone euro devront se préparer à l'euro numérique.",
+     "interview": {
+      "question": "Que sont les fonds propres réglementaires, et quels sont les arbitrages d'une baisse des exigences de capital pour les banques, les actionnaires et la stabilité financière ?",
+      "hints": [
+       "Actifs pondérés des risques et ratio de capital.",
+       "Rachats d'actions et dividendes.",
+       "Résilience versus capacité de prêt.",
+       "Concurrence entre juridictions."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Fonds propres réglementaires",
+       "definition": "Ressources financières d'une banque, hors dettes, qui absorbent les pertes ; leur niveau minimum est fixé par les règles de Bâle."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Wall Street banks given $60bn capital boost by final Basel rules",
+       "url": "https://www.ft.com/content/8753b193-18ff-4c83-be89-663ce3b8017c?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Les Etats-Unis libèrent le capital de leurs banques",
+       "url": "https://www.agefi.fr/news/banque-assurance/les-etats-unis-liberent-le-capital-de-leurs-banques",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "Après de fastidieux débats, l'Union européenne accorde ses violons sur l'euro numérique",
+       "url": "https://www.agefi.fr/news/tech-finance/apres-de-fastidieux-debats-lunion-europeenne-accorde-ses-violons-sur-leuro-numerique",
+       "source": "L'Agefi"
+      }
+     ]
+    },
+    {
+     "title": "Haut rendement : l'écart entre CCC et BB au plus haut depuis le début de la pandémie",
+     "theme": "credit_sovereign",
+     "lead": "Les émetteurs les moins bien notés paient le plus cher la hausse des taux.",
+     "what": "Selon le FT, l'écart de rendement entre les émetteurs notés triple C et double B atteint son plus haut niveau depuis le début de la pandémie de Covid-19 : les émetteurs les moins bien notés sont frappés par la hausse des coûts d'emprunt. MarketWatch note que Caterpillar est en baisse de 50 % par rapport à son plus haut de juin et que les pressions liées à l'IA dépassent largement la tech. Les niveaux de spreads ne figurent pas dans nos résumés ni dans nos séries.",
+     "why": "Un émetteur CCC a un risque de défaut nettement supérieur à un émetteur BB : quand les taux montent et que la croissance ralentit, les investisseurs exigent beaucoup plus pour porter le premier, d'où l'élargissement de l'écart. C'est un signal de sélectivité du marché : le stress se concentre sur les plus fragiles. Les liens entre l'IA et Caterpillar sont ceux de MarketWatch ; nos sources n'en détaillent pas le mécanisme.",
+     "impact": "Un élargissement CCC-BB pénalise les fonds de haut rendement exposés aux plus faibles notes et augmente les refinancements difficiles. Il peut précéder une hausse des défauts, mais ce n'est pas établi par nos données. Pour les produits structurés crédit, des spreads plus larges rendent les coupons plus élevés mais le risque de perte plus fort. La baisse des exigences de capital des banques américaines pourrait soutenir l'offre de prêts, ce qui reste une hypothèse.",
+     "interview": {
+      "question": "Que dit un écart CCC-BB qui s'élargit sur le cycle de crédit, et comment l'analysez-vous par rapport au niveau global des spreads ?",
+      "hints": [
+       "Défaut et taux de recouvrement par note.",
+       "Sélectivité versus stress systémique.",
+       "Coût de refinancement et mur de maturités.",
+       "Effet sur les produits structurés crédit."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Triple C",
+       "definition": "Catégorie de notation de crédit très spéculative, indiquant un risque de défaut élevé."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Lowest-rated junk issuers hit by higher borrowing costs",
+       "url": "https://www.ft.com/content/7c4c0457-8e05-4791-999a-05945d74eb46?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Caterpillar's stock weighs down the Dow and shows that AI pressures extend far beyond tech",
+       "url": "https://www.marketwatch.com/story/caterpillars-stock-weighs-down-the-dow-and-shows-that-ai-pressures-now-extend-far-beyond-tech-64977bc6?mod=mw_rss_topstories",
+       "source": "MarketWatch"
+      }
+     ]
+    },
+    {
+     "title": "Nvidia publie enfin son rapport : « faiblesses importantes », assignation et salaire de 1 dollar",
+     "theme": "equities",
+     "lead": "Le dépôt retardé confirme les chiffres de novembre mais détaille des risques croissants.",
+     "what": "Selon L'Agefi, Nvidia a publié avec retard son rapport trimestriel : les chiffres annoncés en novembre pour le troisième trimestre sont maintenus inchangés, mais le groupe insiste sur les risques croissants liés au développement des infrastructures d'IA et ramène le salaire de Jensen Huang à 1 dollar. Le FT précise que Nvidia dit avoir été assigné au sujet de Megaspeed, après avoir manqué la date limite de dépôt de son 10-Q en signalant des « faiblesses importantes » à la suite des révélations visant son dirigeant. Au 9 décembre, le S&P 500 est à 7 258,07, le Nasdaq à 24 063,38 (-4,71 % sur un mois) et le VIX à 20,73 ; le FT note que les actions ont reculé après la Fed. Les cours de Nvidia ne figurent pas dans nos données.",
+     "why": "Le 10-Q est le rapport trimestriel déposé auprès de la SEC : le retard et la mention de « faiblesses importantes » dans les contrôles internes indiquent des lacunes de processus que le marché sanctionne. Maintenir les chiffres de novembre rassure sur la comptabilité des revenus, mais l'assignation ajoute un risque juridique dont les conséquences ne sont pas chiffrées dans nos sources.",
+     "impact": "Nvidia pèse lourd dans le S&P 500 et le Nasdaq-100 : un rapport qui rassure ou inquiète déplace les indices et la volatilité implicite. Pour les produits structurés indexés sur le titre ou les indices technologiques, le risque de gap et la volatilité restent élevés. Les corrélations élevées au sein du secteur affectent les paniers worst-of. L'effet sur le crédit des fournisseurs de l'IA n'est pas documenté.",
+     "interview": {
+      "question": "Que signifie « faiblesse importante » dans le contrôle interne d'une société cotée, et quelles conséquences pour l'action, les investisseurs et les produits indexés ?",
+      "hints": [
+       "Contrôle interne et information financière.",
+       "Rôle de la SEC et du dépôt 10-Q.",
+       "Risque juridique et assignation.",
+       "Volatilité implicite et gap."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "10-Q",
+       "definition": "Rapport financier trimestriel que les sociétés cotées américaines déposent auprès de la SEC."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Nvidia ramène le salaire de Jensen Huang à 1 dollar et détaille les risques qui menacent le groupe",
+       "url": "https://www.agefi.fr/news/entreprises/nvidia-ramene-le-salaire-de-jensen-huang-a-1-dollar-et-detaille-les-risques-qui-menacent-le-groupe",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "Nvidia says it was subpoenaed over Megaspeed in delayed financial filing",
+       "url": "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-10",
    "generated_at": "2026-12-10T05:55:00+00:00",
    "brief": [
@@ -4019,174 +4232,7 @@
      ]
     }
    ]
-  },
-  {
-   "date": "2026-11-10",
-   "generated_at": "2026-11-10T05:55:00+00:00",
-   "brief": [
-    "Actions : Nvidia recule après l'annonce d'une enquête de son conseil d'administration sur la relation de son PDG avec une personne soupçonnée d'espionnage (allégations rapportées par la presse) ; Morgan Stanley juge que la correction entre dans sa phase finale mais conseille d'attendre avant d'acheter.",
-    "Volatilité : le VIX était à 28,18 le 5 novembre (+69,7 % sur la journée) et le S&P 500 à 7 353,73 (-4,36 %) ; le Nikkei rebondit de 2,33 % le 9 novembre (58 775,5) après sa chute de la semaine passée.",
-    "Taux : le 10 ans français (TEC 10) est à 4,789 % le 9 novembre (+3,0 points de base) contre 3,33 % pour le Bund, soit environ 146 points de base d'écart ; Le Monde note que la hausse des taux pèse sur les constructeurs automobiles via le coût des locations.",
-    "Banques : le Crédit Agricole propose de fusionner son entité italienne avec Banco BPM, ce qui créerait la troisième banque d'Italie, avec 45 % du capital pour le groupe français (L'Agefi).",
-    "Crédit : Thames Water obtient un an de répit sur plus de 12 milliards de livres de dette senior ; Solvay lance un refinancement de 500 millions d'euros."
-   ],
-   "articles": [
-    {
-     "title": "Nvidia chute après l'ouverture d'une enquête sur son PDG : un risque d'homme-clé pour l'IA",
-     "theme": "equities",
-     "lead": "Le conseil d'administration du fabricant de puces enquête sur la relation de son dirigeant avec une personne soupçonnée d'espionnage ; le titre recule, dans un marché de l'IA déjà fragilisé.",
-     "what": "Selon L'Agefi et MarketWatch, Nvidia a vu son cours chuter après l'annonce par son conseil d'administration d'une enquête visant son PDG, Jensen Huang, accusé par la presse d'une relation avec une femme d'affaires chinoise liée à Pékin et présentée comme une espionne présumée. Le dirigeant reste en poste et coopère à l'enquête ; des analystes cités par MarketWatch estiment que l'affaire peut peser sur le titre pendant un certain temps, et les observateurs s'interrogent sur la succession en cas de départ. Ces faits sont des allégations rapportées par la presse, non établies. Nos données ne contiennent pas encore le cours de Nvidia ; le Nasdaq était à 24 579,42 le 6 novembre (+1,09 %, -10,75 % sur un mois).",
-     "why": "Nvidia est un acteur central de l'IA : une grande part du thème boursier repose sur ses puces. Quand la gouvernance d'une telle entreprise est mise en cause, les investisseurs évaluent le risque d'homme-clé, c'est-à-dire la dépendance de l'entreprise à une personne, ainsi que le risque réglementaire et géopolitique lié aux relations avec la Chine. L'incertitude pèse d'autant plus que le thème de l'IA a déjà subi une forte correction. Nos sources se limitent à des faits rapportés : l'enquête est en cours et son résultat est inconnu.",
-     "impact": "Nvidia pèse lourd dans le Nasdaq et dans les paniers de semi-conducteurs : une baisse du titre peut entraîner l'indice, d'où un effet sur les autocalls indexés sur le Nasdaq ou sur des paniers technologiques, dont les cours se rapprochent des barrières. La volatilité implicite sur le titre devrait monter, renchérissant les options et les produits à capital protégé indexés sur ce sous-jacent. Dans un panier worst-of, un événement idiosyncratique sur un seul titre suffit à déterminer le résultat. Les teneurs de marché doivent aussi gérer le risque de gap en cas de nouvelles défavorables pendant la nuit.",
-     "interview": {
-      "question": "Un événement spécifique à l'émetteur, comme une enquête sur son PDG, fait chuter un titre très pondéré dans un indice : comment cela affecte-t-il la valorisation et la couverture d'un autocall ?",
-      "hints": [
-       "Risque idiosyncratique contre risque de marché.",
-       "Poids de la valeur dans l'indice et dans le panier worst-of.",
-       "Volatilité implicite, skew et risque de gap.",
-       "Rôle de la gouvernance et du risque d'homme-clé dans la valorisation."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "Risque d'homme-clé",
-       "definition": "Risque lié à la dépendance d'une entreprise envers un dirigeant dont le départ ou la mise en cause pourrait affecter son activité ou sa valorisation."
-      }
-     ],
-     "sources": [
-      {
-       "title": "Nvidia chute en Bourse alors que son patron fait face à une affaire de mœurs",
-       "url": "https://www.agefi.fr/news/entreprises/nvidia-chute-en-bourse-alors-que-son-patron-fait-face-a-une-affaire-de-mœurs",
-       "source": "L'Agefi"
-      },
-      {
-       "title": "A new setback for the AI trade: Nvidia's board is probing CEO Huang's relationship with an alleged spy",
-       "url": "https://www.marketwatch.com/story/nvidias-board-will-probe-ceo-jensen-huangs-relationship-with-an-alleged-spy-heres-what-to-know-86656cd9?mod=mw_rss_topstories",
-       "source": "MarketWatch"
-      },
-      {
-       "title": "FirstFT: Nvidia shares fall as it probes alleged Chinese spy scandal",
-       "url": "https://www.ft.com/content/494e9731-d195-40e0-9ad4-cf7811037c05?syn-25a6b1a6=1",
-       "source": "Financial Times"
-      }
-     ]
-    },
-    {
-     "title": "Morgan Stanley : la correction entre dans sa phase finale, mais il faut encore attendre",
-     "theme": "vol_derivatives",
-     "lead": "Le stratège en chef de la banque voit le S&P 500 pouvoir descendre encore vers le bas de sa fourchette avant de constituer une bonne occasion d'achat.",
-     "what": "Selon MarketWatch, le stratège en chef de Morgan Stanley estime que la correction du marché entre dans sa phase finale, mais conseille d'attendre avant d'acheter : le S&P 500 pourrait encore reculer vers le bas de sa cible de baisse dans les semaines à venir, ce qui offrirait alors une bonne occasion de reprendre du risque. Le FT note que la chute de la tech expose le pari du fondateur de SoftBank sur l'IA. Nos données donnent le S&P 500 à 7 353,73 le 5 novembre (-4,36 %, -5,95 % sur un mois), le VIX à 28,18 (+69,66 % sur la journée) et le Nikkei à 58 775,50 le 9 novembre (+2,33 %, -14,86 % sur un mois).",
-     "why": "Une correction est une baisse de plus de 10 % depuis un plus haut ; le stratège dit en substance qu'une partie de la baisse est derrière nous mais pas toute. Le VIX, indicateur de volatilité implicite du S&P 500, a fortement monté : il reflète la demande de protection des investisseurs. Cette prévision est celle d'une banque, avec une incertitude importante, et ne garantit pas le point bas. Elle illustre un débat classique : acheter tôt expose à de nouvelles baisses, acheter tard risque de manquer le rebond.",
-     "impact": "À 28, le VIX est nettement plus haut qu'il y a une semaine : les options sont chères, ce qui permet aux émetteurs de proposer des coupons plus élevés sur les autocalls nouvellement émis, mais avec des barrières plus proches du cours, donc un risque de perte en capital plus tangible. Les produits déjà émis voient leur valeur de marché baisser, et les clients qui souhaitent sortir avant l'échéance subissent un prix de rachat dégradé. Pour les teneurs de marché, une volatilité élevée augmente les coûts de couverture en vega et gamma. Une stabilisation du VIX réduirait ces tensions.",
-     "interview": {
-      "question": "Le VIX a presque doublé en un mois : que cela signifie-t-il pour le prix et le profil de risque d'un autocall émis aujourd'hui par rapport à un autocall émis il y a un mois ?",
-      "hints": [
-       "Volatilité implicite plus élevée : option plus chère, coupon plus généreux.",
-       "Barrière plus proche du cours en cas de baisse du marché.",
-       "Valorisation mark-to-market des produits existants.",
-       "Risque de gap et coût de la couverture."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "Mark-to-market",
-       "definition": "Valorisation d'une position au prix de marché du jour, par opposition à sa valeur à l'échéance."
-      }
-     ],
-     "sources": [
-      {
-       "title": "The market's correction is entering its final phase — but wait before buying the dip, says Morgan Stanley chief strategist",
-       "url": "https://www.marketwatch.com/story/the-markets-correction-is-entering-its-final-phase-but-wait-before-buying-the-dip-says-morgan-stanley-chief-strategist-2c1be13e?mod=mw_rss_topstories",
-       "source": "MarketWatch"
-      },
-      {
-       "title": "Tech sell-off raises risks for SoftBank's massive AI bet",
-       "url": "https://www.ft.com/content/e19c86dc-9437-4827-a5ae-14bd4033037b?syn-25a6b1a6=1",
-       "source": "Financial Times"
-      }
-     ]
-    },
-    {
-     "title": "Crédit Agricole veut fusionner son entité italienne avec Banco BPM",
-     "theme": "banks",
-     "lead": "Un projet « amical » créerait la troisième banque italienne, le groupe français montant à 45 % du capital de l'ensemble.",
-     "what": "Selon L'Agefi, le Crédit Agricole a dévoilé un projet, qualifié d'amical, de fusion de son entité italienne avec Banco BPM : l'opération créerait la troisième banque d'Italie et porterait la participation du groupe français à 45 % du capital du nouvel ensemble. Dans nos données, le 10 ans français est à 4,789 % le 9 novembre et le Bund 10 ans à 3,33 %. Les conditions financières détaillées (prix, calendrier, approbations réglementaires) ne figurent pas dans le résumé disponible.",
-     "why": "Les banques européennes cherchent de la taille pour mieux absorber les coûts fixes (technologie, conformité) et diversifier leurs revenus ; une fusion transfrontalière offre aussi une exposition à un autre marché national. Détenir 45 % sans contrôle total est une structure qui permet de partager le capital et le risque tout en gardant une influence forte. Le Monde a par ailleurs présenté, à propos d'un autre rapprochement bancaire européen, ces opérations comme une réponse à la concurrence des géants américains. Il reste à savoir si le projet sera approuvé par les actionnaires et les autorités, ce que l'article ne dit pas.",
-     "impact": "Pour un créancier, une fusion peut diversifier le risque pays de la banque, en réduisant sa dépendance à la France à un moment où les spreads sont élevés, ce qui peut améliorer sa notation, sans que ce soit acquis. Pour les produits structurés émis par ces banques, le spread de crédit de l'émetteur est un facteur de prix : un changement de profil de risque peut le modifier. Pour les actionnaires de Banco BPM, la prime offerte est un élément central, inconnu ici. Les banques d'investissement conseillant ce type d'opération perçoivent des commissions de conseil.",
-     "interview": {
-      "question": "Pourquoi une banque européenne cherche-t-elle à fusionner avec une banque d'un autre pays, et comment une fusion peut-elle modifier le spread de crédit de l'émetteur ?",
-      "hints": [
-       "Économies d'échelle, diversification géographique et réglementaire.",
-       "Risque pays et lien avec la notation souveraine.",
-       "Ratio de fonds propres et mode de financement de l'opération.",
-       "Effet sur les créanciers et sur les produits structurés émis."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "Fusion amicale",
-       "definition": "Rapprochement négocié et soutenu par les dirigeants des deux sociétés, par opposition à une offre hostile."
-      }
-     ],
-     "sources": [
-      {
-       "title": "Le Crédit Agricole veut fusionner son entité italienne avec Banco BPM",
-       "url": "https://www.agefi.fr/news/banque-assurance/le-credit-agricole-veut-fusionner-son-entite-italienne-avec-banco-bpm",
-       "source": "L'Agefi"
-      },
-      {
-       "title": "Comment la finance européenne espère combattre l'hégémonisme américain",
-       "url": "https://www.lemonde.fr/idees/article/2026/11/02/comment-la-finance-europeenne-espere-combattre-l-hegemonisme-americain_6805222_3232.html",
-       "source": "Le Monde"
-      }
-     ]
-    },
-    {
-     "title": "Thames Water gagne un an sur sa dette, Solvay refinance ses obligations",
-     "theme": "credit_sovereign",
-     "lead": "Le marché du crédit continue de fonctionner pour les émetteurs solides, tandis que les plus fragiles obtiennent des délais plutôt que des solutions.",
-     "what": "Selon L'Agefi, Thames Water, qui attend toujours d'être recapitalisée, a trouvé un accord pour repousser d'un an le paiement d'une dette senior de plus de 12 milliards de livres. Par ailleurs, Solvay lance le refinancement d'une partie de ses obligations : le rachat est conditionné au succès d'une nouvelle émission de 500 millions d'euros à taux fixe. Ares injecte un milliard de dollars dans Equinox après un refinancement d'urgence en 2024. Le Bund 10 ans est à 3,33 % le 9 novembre dans nos données.",
-     "why": "Un report de paiement donne du temps à une entreprise en difficulté mais ne règle pas le problème de fond : la dette reste, et la recapitalisation reste à faire. Le refinancement de Solvay illustre l'inverse : un émetteur solide remplace une dette ancienne par une nouvelle, souvent pour allonger l'échéance ou baisser le coût, tant que le marché est ouvert. Les deux cas montrent que l'accès au crédit dépend de la qualité de l'émetteur et des conditions de marché. Les termes précis de l'accord de Thames Water ne figurent pas dans nos sources.",
-     "impact": "Pour les investisseurs en obligations, un report d'échéance sur de la dette senior est un événement de crédit potentiel qui peut modifier le prix de ces titres et le coût de la protection (CDS) ; la façon dont il est défini dans les contrats est un point technique important. Pour les émetteurs solides comme Solvay, une émission réussie confirme que la demande reste présente. Pour les produits structurés, le choix de l'émetteur et son spread restent des éléments clés : une note émise par une entité fragile est moins chère mais plus risquée. La conditionnalité du rachat de Solvay à l'émission est un mécanisme courant pour limiter le risque d'exécution.",
-     "interview": {
-      "question": "Une entreprise obtient un an de report sur sa dette senior : est-ce un défaut, et comment les marchés de crédit et les CDS réagissent-ils ?",
-      "hints": [
-       "Distinguer report amiable, restructuration et défaut formel.",
-       "Définition des événements de crédit dans les contrats de CDS.",
-       "Position de la dette senior dans la structure du capital.",
-       "Effet sur le prix des obligations et sur le coût de refinancement."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "Dette senior",
-       "definition": "Dette remboursée en priorité avant les dettes subordonnées et les actions en cas de difficulté de l'emprunteur."
-      },
-      {
-       "term": "Événement de crédit",
-       "definition": "Situation définie dans un contrat de CDS (défaut, restructuration, faillite) qui déclenche le paiement de la protection."
-      }
-     ],
-     "sources": [
-      {
-       "title": "Thames Water obtient un nouveau répit pour rembourser sa dette",
-       "url": "https://www.agefi.fr/news/entreprises/thames-water-obtient-un-nouveau-repit-pour-rembourser-sa-dette",
-       "source": "L'Agefi"
-      },
-      {
-       "title": "Solvay lance le refinancement d'une partie de ses obligations",
-       "url": "https://www.agefi.fr/cash-risk/actualites/solvay-lance-le-refinancement-dune-partie-de-ses-obligations",
-       "source": "L'Agefi"
-      },
-      {
-       "title": "Ares injecte un milliard de dollars dans Equinox",
-       "url": "https://www.agefi.fr/private-equity/actualites/ares-injecte-un-milliard-de-dollars-dans-equinox",
-       "source": "L'Agefi"
-      }
-     ]
-    }
-   ]
   }
  ],
- "updated_at": "2026-12-10T05:55:00+00:00"
+ "updated_at": "2026-12-11T05:55:00+00:00"
 }
