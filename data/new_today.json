@@ -1,46 +1,13 @@
 {
- "generated_at": "2026-12-10T19:44:00+00:00",
- "date": "2026-12-10",
+ "generated_at": "2026-12-11T20:57:02+00:00",
+ "date": "2026-12-11",
  "jobs": [
   {
-   "id": "groupe-credit-agricole-c4890a4fd9d8",
+   "id": "groupe-credit-agricole-5ab9d4af29cb",
    "employer": "Groupe Crédit Agricole",
    "employer_type": "french_bank",
    "platform": "generic",
-   "title": "Praktikum im Bereich Risk Management / Performance m/w/d",
-   "location": "",
-   "countries": [
-    "FR"
-   ],
-   "country_names": [
-    "France"
-   ],
-   "region": "France",
-   "family": "Risk",
-   "role_level": "low",
-   "score": 40,
-   "score_breakdown": {
-    "role": 10,
-    "geo": 30,
-    "city": 0,
-    "timing": 0
-   },
-   "timing": "unknown",
-   "start": "",
-   "deadline": "2027-04-30",
-   "deadline_source": "estimée",
-   "url": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/579-170470-124-praktikum-im-bereich-risk-management--performance-mwd-reference--2026-118168--/",
-   "posted_at": "",
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "groupe-credit-agricole-15a6de46599d",
-   "employer": "Groupe Crédit Agricole",
-   "employer_type": "french_bank",
-   "platform": "generic",
-   "title": "Stage - Chargé(e) de Sécurité Financière H/F",
+   "title": "Stage - Ingénieur de recherche en intelligence artificielle et systèmes multi-agents H/F",
    "location": "",
    "countries": [
     "FR"
@@ -62,130 +29,200 @@
    "start": "",
    "deadline": "2027-04-30",
    "deadline_source": "estimée",
-   "url": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/579-170469-122-stage---chargee-de-securite-financiere-hf-reference--2026-116115--/",
+   "url": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/579-170477-124-stage---ingenieur-de-recherche-en-intelligence-artificielle-et-systemes-multi-agents-hf-reference--2026-118217--/",
    "posted_at": "",
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
    "active": true
   },
   {
-   "id": "groupe-credit-agricole-55c6077f3a7c",
-   "employer": "Groupe Crédit Agricole",
-   "employer_type": "french_bank",
-   "platform": "generic",
-   "title": "Stage - Chargé(e) de contrôle de données en private equity H/F",
-   "location": "",
+   "id": "cme-group-2a180d4357ac",
+   "employer": "CME Group",
+   "employer_type": "infrastructure",
+   "platform": "workday",
+   "title": "Applied AI Research Internship - Year Round",
+   "location": "Chicago - 20 S. Wacker",
    "countries": [
-    "FR"
+    "US"
    ],
    "country_names": [
-    "France"
+    "United States"
    ],
-   "region": "France",
+   "region": "Rest of world",
    "family": "Markets (other)",
    "role_level": "low",
-   "score": 40,
-   "score_breakdown": {
-    "role": 10,
-    "geo": 30,
-    "city": 0,
-    "timing": 0
-   },
-   "timing": "unknown",
-   "start": "",
-   "deadline": "2027-04-30",
-   "deadline_source": "estimée",
-   "url": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/579-170465-124-stage---chargee-de-controle-de-donnees-en-private-equity-hf-reference--2026-118176--/",
-   "posted_at": "",
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "amundi-426fbf7ba54a",
-   "employer": "Amundi",
-   "employer_type": "asset_manager",
-   "platform": "generic",
-   "title": "Praktikum im Bereich Risk Management / Performance m/w/d",
-   "location": "",
-   "countries": [],
-   "country_names": [],
-   "region": "Unknown",
-   "family": "Risk",
-   "role_level": "low",
-   "score": 10,
+   "score": 22,
    "score_breakdown": {
     "role": 10,
     "geo": 0,
     "city": 0,
-    "timing": 0
+    "timing": 12
    },
-   "timing": "unknown",
+   "timing": "summer",
    "start": "",
-   "deadline": "2027-04-30",
-   "deadline_source": "estimée",
-   "url": "https://jobs.amundi.com/job/job-praktikum-im-bereich-risk-management-performance-m-w-d_118168.aspx",
-   "posted_at": "",
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "deadline": "",
+   "deadline_source": "",
+   "url": "https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Chicago---20-S-Wacker/Applied-AI-Research-Internship---Year-Round_35121",
+   "posted_at": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
    "active": true
   },
   {
-   "id": "amundi-4ac05bfde862",
-   "employer": "Amundi",
-   "employer_type": "asset_manager",
-   "platform": "generic",
-   "title": "Stage - Chargé(e) de contrôle de données en private equity H/F",
-   "location": "",
-   "countries": [],
-   "country_names": [],
-   "region": "Unknown",
+   "id": "cme-group-a4d886ff8c74",
+   "employer": "CME Group",
+   "employer_type": "infrastructure",
+   "platform": "workday",
+   "title": "Rates and OTC Products Internship - Summer 2027",
+   "location": "Chicago - 20 S. Wacker",
+   "countries": [
+    "US"
+   ],
+   "country_names": [
+    "United States"
+   ],
+   "region": "Rest of world",
    "family": "Markets (other)",
    "role_level": "low",
-   "score": 10,
+   "score": 22,
    "score_breakdown": {
     "role": 10,
     "geo": 0,
     "city": 0,
-    "timing": 0
+    "timing": 12
    },
-   "timing": "unknown",
-   "start": "",
-   "deadline": "2027-04-30",
-   "deadline_source": "estimée",
-   "url": "https://jobs.amundi.com/job/job-stage-charge-e-de-controle-de-donnees-en-private-equity-h-f_118176.aspx",
-   "posted_at": "",
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
-   "active": true
-  },
-  {
-   "id": "unicredit-80990aa19d86",
-   "employer": "UniCredit",
-   "employer_type": "european_bank",
-   "platform": "generic",
-   "title": "Internship 2027 – Compliance Transversal Risk Management - Data Hub",
-   "location": "",
-   "countries": [],
-   "country_names": [],
-   "region": "Unknown",
-   "family": "Risk",
-   "role_level": "low",
-   "score": 10,
-   "score_breakdown": {
-    "role": 10,
-    "geo": 0,
-    "city": 0,
-    "timing": 0
-   },
-   "timing": "unknown",
+   "timing": "summer",
    "start": "2027",
+   "deadline": "",
+   "deadline_source": "",
+   "url": "https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Chicago---20-S-Wacker/Rates-and-OTC-Products-Internship---Summer-2027_35089",
+   "posted_at": "2026-12-10",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "active": true
+  },
+  {
+   "id": "scor-c2fea984a193",
+   "employer": "SCOR",
+   "employer_type": "insurance",
+   "platform": "oracle",
+   "title": "Data Science & Engineering Intern (6 Months)",
+   "location": "Singapore",
+   "countries": [
+    "SG"
+   ],
+   "country_names": [
+    "Singapore"
+   ],
+   "region": "Rest of world",
+   "family": "Markets (other)",
+   "role_level": "low",
+   "score": 15,
+   "score_breakdown": {
+    "role": 10,
+    "geo": 0,
+    "city": 0,
+    "timing": 5
+   },
+   "timing": "unknown",
+   "start": "",
    "deadline": "2027-04-30",
    "deadline_source": "estimée",
-   "url": "https://careers.unicredit.eu/en_GB/jobsuche/JobDetail/Internship-2027-Compliance-Transversal-Risk-Management-Data-Hub/124383",
+   "url": "https://fa-errt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/5670",
+   "posted_at": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "active": true
+  },
+  {
+   "id": "amundi-1e25ac4fe87f",
+   "employer": "Amundi",
+   "employer_type": "asset_manager",
+   "platform": "generic",
+   "title": "Stage - Ingénieur de recherche en intelligence artificielle et systèmes multi-agents H/F",
+   "location": "",
+   "countries": [],
+   "country_names": [],
+   "region": "Unknown",
+   "family": "Markets (other)",
+   "role_level": "low",
+   "score": 10,
+   "score_breakdown": {
+    "role": 10,
+    "geo": 0,
+    "city": 0,
+    "timing": 0
+   },
+   "timing": "unknown",
+   "start": "",
+   "deadline": "2027-04-30",
+   "deadline_source": "estimée",
+   "url": "https://jobs.amundi.com/job/job-stage-ingenieur-de-recherche-en-intelligence-artificielle-et-systemes-multi-agents-h-f_118217.aspx",
    "posted_at": "",
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "active": true
+  },
+  {
+   "id": "amundi-7ea2c9730d32",
+   "employer": "Amundi",
+   "employer_type": "asset_manager",
+   "platform": "generic",
+   "title": "Stage - Ingénieur quantitatif en gestion de portefeuille et intelligence artificielle H/F",
+   "location": "",
+   "countries": [],
+   "country_names": [],
+   "region": "Unknown",
+   "family": "Markets (other)",
+   "role_level": "low",
+   "score": 10,
+   "score_breakdown": {
+    "role": 10,
+    "geo": 0,
+    "city": 0,
+    "timing": 0
+   },
+   "timing": "unknown",
+   "start": "",
+   "deadline": "2027-04-30",
+   "deadline_source": "estimée",
+   "url": "https://jobs.amundi.com/job/job-stage-ingenieur-quantitatif-en-gestion-de-portefeuille-et-intelligence-artificielle-h-f_118208.aspx",
+   "posted_at": "",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "active": true
+  },
+  {
+   "id": "bloomberg-d5aff171f13a",
+   "employer": "Bloomberg",
+   "employer_type": "software",
+   "platform": "generic",
+   "title": "Sales Internship - Sao Paulo",
+   "location": "",
+   "countries": [
+    "BR"
+   ],
+   "country_names": [
+    "Brazil"
+   ],
+   "region": "Rest of world",
+   "family": "Markets (other)",
+   "role_level": "low",
+   "score": 10,
+   "score_breakdown": {
+    "role": 10,
+    "geo": 0,
+    "city": 0,
+    "timing": 0
+   },
+   "timing": "unknown",
+   "start": "",
+   "deadline": "2027-04-30",
+   "deadline_source": "estimée",
+   "url": "https://bloomberg.avature.net/careers/JobDetail/Sales-Internship-Sao-Paulo/46558",
+   "posted_at": "",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
    "active": true
   }
  ]
