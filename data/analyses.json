@@ -1,6 +1,169 @@
 {
  "days": [
   {
+   "date": "2026-12-13",
+   "generated_at": "2026-12-13T05:55:00+00:00",
+   "brief": [
+    "Actions : rebond limité vendredi 11 décembre : le S&P 500 gagne 0,28 % à 7 066,17 et le Nasdaq 1,09 % à 23 587,96, tandis que le Dow Jones perd 0,31 % à 48 993,88 ; sur la semaine, le S&P 500 recule de 3,16 % et le Nasdaq de 2,48 %. Le VIX était à 26,23 le 10 décembre (dernier chiffre disponible).",
+    "Pétrole : alors que le Brent avait chuté vendredi sur l'espoir d'une fin de la guerre en Iran, le FT rapporte que l'Iran étend ses attaques pour étrangler les exportations pétrolières du Golfe, des navires ayant été touchés au large de Fujairah ; notre dernière série Brent date du 8 décembre (101,36 dollars).",
+    "Taux : le 10 ans américain est à 4,93 % et le 2 ans à 4,78 % au 10 décembre ; le Bund 10 ans est à 3,20 % et l'OAT 10 ans à 4,455 % au 11 décembre, soit environ 126 points de base d'écart. EUR/USD à 1,082.",
+    "Brésil : le pays émet des « panda bonds » en yuans pour réduire sa dépendance aux États-Unis, selon Le Monde.",
+    "ETF : le FT estime que des centaines d'ETF ont trop peu d'actifs pour réussir et deviendront des « morts-vivants ». Agenda : BCE les 16-17 décembre, avec une hausse presque certaine selon Philip Lane."
+   ],
+   "articles": [
+    {
+     "title": "Wall Street : rebond limité après une semaine à -3 %, des gérants entre défense et confiance",
+     "theme": "equities",
+     "lead": "Les indices américains terminent la semaine en baisse malgré une séance de vendredi plus calme.",
+     "what": "Dans nos données, le 11 décembre, le S&P 500 gagne 0,28 % à 7 066,17 (-3,16 % sur une semaine, -7,26 % sur un mois), le Nasdaq 1,09 % à 23 587,96 (-7,38 % sur un mois) et le Dow Jones perd 0,31 % à 48 993,88. Le VIX était à 26,23 le 10 décembre (+42,09 % sur une semaine) : le chiffre du 11 n'est pas disponible. Dans L'Agefi, Guillaume Ozon (Richelieu Invest) juge la dynamique mondiale de croissance des bénéfices « puissante », tandis qu'Andrew Chorlton (M&G) privilégie un positionnement défensif sur le crédit face aux incertitudes sur la croissance, et Nicolas Forest (Candriam) estime que le yen est moins vulnérable qu'auparavant face au resserrement monétaire américain. Le FT note par ailleurs que la Corée et Taïwan sont des substituts des actions américaines de puces, et que leur forte corrélation éclipse d'autres aspects de l'histoire d'investissement.",
+     "why": "Un rebond d'une séance après une chute de près de 3 % ne change pas la tendance : le S&P 500 perd 7 % en un mois. Les avis de gérants sont divergents car ils reflètent des horizons et des mandats différents : un gérant actions met l'accent sur la croissance des bénéfices, un gérant obligataire sur la prudence face au ralentissement. Une forte corrélation entre marchés asiatiques de puces et actions américaines signifie que la diversification géographique n'offre pas de protection contre un choc sur la technologie.",
+     "impact": "Un VIX supérieur à 26 renchérit les options : les autocalls émis dans ces conditions affichent des coupons plus élevés, mais avec un risque de barrière plus important si la baisse reprend. La corrélation élevée limite la diversification d'un panier worst-of incluant Corée, Taïwan et États-Unis. Un crédit défensif suggère une préférence pour les notations élevées. Nos données n'incluent pas de série de spreads.",
+     "interview": {
+      "question": "Après une semaine à -3 %, comment distinguez-vous un simple rebond d'un retournement, et que dit une forte corrélation entre marchés de la diversification d'un portefeuille ?",
+      "hints": [
+       "Tendance, volatilité et volumes.",
+       "Corrélation en période de stress.",
+       "Croissance des bénéfices versus valorisation.",
+       "Produits structurés worst-of et diversification."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Corrélation",
+       "definition": "Mesure statistique de la tendance de deux actifs à évoluer ensemble ; plus elle est élevée, moins la diversification protège."
+      }
+     ],
+     "sources": [
+      {
+       "title": "« La dynamique mondiale de croissance des bénéfices est puissante »",
+       "url": "https://www.agefi.fr/news/economie-marches/la-dynamique-mondiale-de-croissance-des-benefices-est-puissante",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "« Face aux incertitudes sur la croissance, nous privilégions un positionnement défensif sur le marché du crédit »",
+       "url": "https://www.agefi.fr/news/economie-marches/face-aux-incertitudes-sur-la-croissance-nous-privilegions-un-positionnement-defensif-sur-le-marche-du-credit",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "«Le yen est moins vulnérable que par le passé face au resserrement monétaire américain»",
+       "url": "https://www.agefi.fr/news/economie-marches/le-yen-est-moins-vulnerable-que-par-le-passe-face-au-resserrement-monetaire-americain",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "Chart of the Week: Korea and Taiwan are US chip stock proxies",
+       "url": "https://www.ft.com/content/9555e029-538c-4432-804c-6e8c87da1996?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      }
+     ]
+    },
+    {
+     "title": "Golfe : l'Iran étend ses attaques contre les exportations pétrolières, malgré la baisse du Brent",
+     "theme": "fx_commodities",
+     "lead": "Deux signaux opposés sur le pétrole : espoir de paix pour les marchés, attaques maritimes pour les armateurs.",
+     "what": "Selon le FT, l'Iran étend ses attaques pour étrangler les exportations pétrolières du Golfe : les armateurs repensent leur système de transbordement après que des navires ont été frappés au large de Fujairah, dans le golfe d'Oman. Cette information intervient au lendemain d'une chute du Brent jusqu'à 7,1 % sur l'espoir d'une fin de la guerre, après l'éviction de Benjamin Netanyahu et une résolution de la Chambre des représentants américaine. Le résumé du FT ne donne ni le nombre de navires touchés ni les volumes exportés concernés. Notre dernier Brent date du 8 décembre (101,36 dollars, +6,48 % sur la séance) et ne montre pas la chute de vendredi. EUR/USD est à 1,082 au 11 décembre.",
+     "why": "Les marchés pétroliers réagissent à des anticipations politiques, mais l'offre physique dépend de la capacité réelle à exporter : des attaques sur les navires et sur les points de transbordement augmentent les coûts d'assurance et de fret et peuvent réduire les volumes livrés. Les deux informations ne sont pas contradictoires : l'une porte sur l'espoir d'un accord, l'autre sur la situation sur le terrain. Lequel domine reste incertain.",
+     "impact": "Si les attaques se poursuivent, une prime de risque pourrait réapparaître sur le Brent, alimentant l'inflation que les banques centrales combattent (Fed, BCE le 17 décembre). Les armateurs et assureurs maritimes sont directement concernés ; les compagnies aériennes et les industriels énergo-intensifs bénéficient d'un pétrole moins cher. Pour les produits structurés indexés sur le pétrole, la volatilité élevée finance des coupons plus généreux, avec un risque de barrière accru.",
+     "interview": {
+      "question": "Pourquoi les prix du pétrole peuvent-ils baisser sur l'espoir politique alors que des attaques perturbent physiquement les exportations, et comment lire cette divergence ?",
+      "hints": [
+       "Prix des futures versus offre physique.",
+       "Assurance et fret.",
+       "Prime de risque géopolitique.",
+       "Effet sur l'inflation et les banques centrales."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Transbordement",
+       "definition": "Transfert d'une cargaison d'un navire à un autre, ici pour contourner une zone de risque."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Iran expands attacks to throttle Gulf oil exports",
+       "url": "https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      }
+     ]
+    },
+    {
+     "title": "Brésil : les « panda bonds » en yuans pour réduire la dépendance aux États-Unis",
+     "theme": "credit_sovereign",
+     "lead": "Un État émergent diversifie ses sources de financement alors que le dollar est fort.",
+     "what": "Selon Le Monde, le Brésil emprunte en yuans via des « panda bonds » pour réduire sa dépendance aux États-Unis : le président Lula cherche à diversifier les sources de financement du pays, alors que Washington multiplie les moyens de pression sur les partenaires entretenant des liens avec la Chine. Le FT indiquait jeudi que le Brésil avait vendu 4,5 milliards de yuans de dette pour sa première opération de ce type. Le FT rapportait par ailleurs, le 9 décembre, que le dollar fort pèse sur les devises émergentes. L'EUR/USD est à 1,082 au 11 décembre ; nos données ne contiennent pas de série du real ni des taux brésiliens.",
+     "why": "Un panda bond est une obligation émise en yuans sur le marché chinois par un émetteur étranger. Emprunter en yuans permet de bénéficier de taux chinois bas, selon le FT, et d'éviter la dépendance au dollar. Le risque de change reste présent si les recettes du pays ne sont pas en yuans, et l'émission a une portée aussi politique que financière.",
+     "impact": "Pour un émetteur émergent, diversifier les devises réduit la vulnérabilité à un dollar fort et à la hausse des taux de la Fed. Pour les investisseurs en dette émergente, une base d'émetteurs plus large en devise locale chinoise ouvre de nouvelles opportunités mais aussi des risques réglementaires. Pour les banques chinoises et internationales actives sur ce marché, l'activité d'émission augmente. Les effets sur le spread du Brésil ne figurent pas dans nos données.",
+     "interview": {
+      "question": "Qu'est-ce qu'un panda bond, et quels avantages et risques présente-t-il pour un émetteur souverain émergent ?",
+      "hints": [
+       "Devise d'émission et risque de change.",
+       "Coût de financement comparé au dollar.",
+       "Diversification de la base d'investisseurs.",
+       "Dimension géopolitique."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Panda bond",
+       "definition": "Obligation libellée en yuans émise sur le marché chinois par un émetteur non chinois."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Avec les « Panda bonds », le Brésil emprunte en yuans pour réduire sa dépendance aux Etats-Unis",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/12/avec-les-panda-bonds-le-bresil-emprunte-en-yuans-pour-reduire-sa-dependance-aux-etats-unis_6821188_3234.html",
+       "source": "Le Monde"
+      },
+      {
+       "title": "Brazil taps low Chinese interest rates with its first 'panda bond'",
+       "url": "https://www.ft.com/content/8af6564e-9a66-47fb-a533-36185b43224b?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      }
+     ]
+    },
+    {
+     "title": "ETF « zombies » : des centaines de fonds trop petits pour survivre",
+     "theme": "structured",
+     "lead": "La ruée vers les ETF cache une concentration des actifs et un risque de fermetures.",
+     "what": "Selon le FT, des centaines de fonds cotés (ETF) n'ont pas assez d'actifs pour réussir, et les analystes estiment que davantage de fonds finiront « morts-vivants ». L'Agefi rapportait le 4 décembre que la collecte des ETF domiciliés en Europe atteignait 53 milliards d'euros en novembre, 30 % de plus que sur toute l'année 2025. Le FT mentionne aussi la direction d'un fonds spéculatif de 100 milliards de dollars, Coatue, secouée par le départ d'un coprésident. Les nombres d'ETF concernés et leurs encours ne figurent pas dans nos résumés.",
+     "why": "Un ETF a des coûts fixes (structuration, cotation, teneur de marché) : en dessous d'un certain encours, ses frais ne couvrent pas ses coûts, et l'émetteur peut le fermer. Les fonds les plus gros captent l'essentiel de la collecte. Pour l'investisseur, la fermeture d'un ETF oblige à vendre ou à transférer sa position, avec des conséquences fiscales possibles.",
+     "impact": "Les ETF thématiques et à faible encours sont plus exposés à la liquidité insuffisante et à des écarts de prix entre la valeur et le cours. Pour les gestionnaires, la consolidation est probable. À la différence d'un produit structuré à échéance définie, un ETF n'a ni date de remboursement ni protection du capital. Nos données n'incluent pas de série de flux d'ETF au-delà de ces chiffres.",
+     "interview": {
+      "question": "Pourquoi un ETF à faible encours est-il fragile, et quelles différences avec un produit structuré à échéance et protection ?",
+      "hints": [
+       "Coûts fixes et frais de gestion.",
+       "Liquidité et écart cours-valeur liquidative.",
+       "Risque de fermeture.",
+       "Produit structuré : échéance, barrière, risque émetteur."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Valeur liquidative",
+       "definition": "Valeur d'une part d'un fonds, égale à l'actif net divisé par le nombre de parts."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Zombie ETFs lurk in shadow of the boom",
+       "url": "https://www.ft.com/content/f24ec7a0-f825-4acd-bb63-b4a200538462",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Coatue co-president's exit triggers shake-up at $100bn hedge fund",
+       "url": "https://www.ft.com/content/803f3efd-4f08-4359-9873-9de1b17a869b?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Wall Street aimante les épargnants européens, ruée record sur les ETF",
+       "url": "https://www.agefi.fr/etf/wall-street-aimante-les-epargnants-europeens-ruee-record-sur-les-etf",
+       "source": "L'Agefi"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-12",
    "generated_at": "2026-12-12T05:55:00+00:00",
    "brief": [
@@ -4074,180 +4237,7 @@
      ]
     }
    ]
-  },
-  {
-   "date": "2026-11-12",
-   "generated_at": "2026-11-12T05:55:00+00:00",
-   "brief": [
-    "Inflation américaine : l'indice des prix d'octobre, publié mardi 10 novembre, est jugé élevé par MarketWatch, et Goldman Sachs intègre désormais un resserrement supplémentaire de la Fed ; nos séries n'ont pas encore le chiffre ni la réaction du 10 ans américain (4,88 % au 9 novembre).",
-    "Actions : le S&P 500 recule de 0,38 % le 10 novembre (7 520,93) et le Nasdaq de 0,74 % (25 065,87) ; le VIX est à 19,92 le 9 novembre (-22,3 % sur la journée) ; le Nikkei gagne 2,87 % (60 459,58).",
-    "Taux : le 10 ans français (TEC 10) est à 4,664 % le 10 novembre contre 3,31 % pour le Bund, soit environ 135 points de base d'écart ; Le Monde note que le marché immobilier français ralentit avec la hausse des taux.",
-    "Crédit : CoreWeave rassure avec 9 milliards de dollars de remboursements anticipés prévus, après un chiffre d'affaires supérieur aux attentes (MarketWatch).",
-    "Introductions en Bourse : Anthropic vise une valorisation jusqu'à 1 400 milliards de dollars, avec des actions vendues jusqu'à 78 $ (FT), après l'introduction record de SpaceX."
-   ],
-   "articles": [
-    {
-     "title": "Inflation américaine plus forte que prévu : Goldman Sachs prévoit un resserrement supplémentaire de la Fed",
-     "theme": "central_banks",
-     "lead": "Après la publication d'une inflation d'octobre élevée, la banque d'investissement révise sa trajectoire de taux, renforçant les craintes d'une hausse plus forte en décembre.",
-     "what": "Selon MarketWatch, après les chiffres d'inflation élevés publiés mardi, Goldman Sachs prévoit désormais un resserrement supplémentaire de la Fed. La veille, le gouverneur Christopher Waller avait évoqué une hausse de 50 points de base en décembre si l'inflation ne ralentissait pas ; le FT le décrit dans sa lettre sur les marchés comme un faucon de l'inflation. Le chiffre exact de l'indice des prix n'est pas dans nos sources. Dans nos données, le S&P 500 a reculé de 0,38 % le 10 novembre (7 520,93) et le Nasdaq de 0,74 % (25 065,87), le 10 ans américain étant à 4,88 % et le 2 ans à 4,56 % le 9 novembre, avant la publication.",
-     "why": "Les prévisions des banques d'investissement orientent les anticipations de marché : quand une grande banque révise sa trajectoire de taux, les investisseurs ajustent leurs positions sur les contrats à terme de taux. Une inflation élevée contraint la Fed à agir si elle veut préserver sa crédibilité, c'est-à-dire la confiance que l'inflation reviendra vers sa cible. Le lien avec la déclaration de Waller montre que le scénario d'une hausse plus forte, conditionnel la veille, devient plus plausible, sans être décidé. La réunion de la Fed est prévue les 8-9 décembre selon notre calendrier.",
-     "impact": "Une Fed plus restrictive relève les rendements courts et tend à aplatir la courbe. Les actions de croissance, dont la valeur dépend de flux lointains actualisés, sont pénalisées : cela est cohérent avec la baisse plus forte du Nasdaq que du Dow Jones le 10 novembre, sans que la causalité soit démontrée par nos sources. Pour les notes à capital protégé en dollars, des taux plus élevés réduisent le prix du zéro-coupon et augmentent le budget disponible pour l'option. La volatilité des taux, donc les prix des swaptions, devrait rester élevée jusqu'à la réunion. Le dollar tend à se renforcer quand les anticipations de taux américains montent.",
-     "interview": {
-      "question": "Une inflation américaine plus forte que prévu pousse Goldman Sachs à anticiper plus de hausses de la Fed : comment cela se lit-il dans la courbe des taux, le dollar et les actions de croissance ?",
-      "hints": [
-       "Effet sur les taux courts et sur la pente de la courbe.",
-       "Taux d'actualisation et valorisation des actions de croissance.",
-       "Dollar et différentiels de taux.",
-       "Impact sur les produits à capital protégé et les swaptions."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "Faucon (hawk)",
-       "definition": "Responsable de banque centrale plutôt favorable à des taux élevés pour lutter contre l'inflation."
-      }
-     ],
-     "sources": [
-      {
-       "title": "Why Goldman Sachs is now changing its Federal Reserve interest-rate forecast",
-       "url": "https://www.marketwatch.com/story/why-goldman-sachs-is-now-changing-its-federal-reserve-interest-rate-forecast-3753f968?mod=mw_rss_topstories",
-       "source": "MarketWatch"
-      },
-      {
-       "title": "Oil traders give peace a chance (but should they?)",
-       "url": "https://www.ft.com/content/aa40cb43-4d0f-4f3c-a7aa-fbc2606f5719?syn-25a6b1a6=1",
-       "source": "Financial Times"
-      },
-      {
-       "title": "Nvidia couldn't derail the stock market's rally. Hot inflation might.",
-       "url": "https://www.marketwatch.com/story/nvidia-couldnt-derail-the-stock-markets-rally-hot-inflation-might-8a572024?mod=mw_rss_topstories",
-       "source": "MarketWatch"
-      }
-     ]
-    },
-    {
-     "title": "CoreWeave : un nouveau schéma de financement apaise les craintes sur la dette",
-     "theme": "credit_sovereign",
-     "lead": "Le fournisseur d'infrastructures d'IA dépasse les attentes de chiffre d'affaires et prévoit 9 milliards de dollars de remboursements anticipés, ce qui rassure ses investisseurs.",
-     "what": "Selon MarketWatch, l'action de CoreWeave bondit après un chiffre d'affaires supérieur aux attentes au troisième trimestre et 9 milliards de dollars de remboursements anticipés prévus, qui apaisent les inquiétudes sur sa dette grâce à un nouveau schéma de financement. Le détail des opérations (instruments, calendrier, taux) ne figure pas dans le résumé disponible. Oracle avait dû proposer plus de 8 % sur ses obligations à 20 ans pour lever de la dette, et UBS avait abaissé son objectif de cours sur CoreWeave en octobre en raison de préoccupations sur l'infrastructure d'IA. Baird dégrade par ailleurs Nvidia à cause de la visibilité sur les centres de données (Investing.com).",
-     "why": "Les acteurs de l'infrastructure d'IA empruntent beaucoup pour acheter des puces et construire des centres de données ; la question est de savoir s'ils pourront rembourser avec les revenus futurs. Un remboursement anticipé réduit l'encours de dette et les charges d'intérêts, ce qui améliore le profil de crédit et peut faire baisser le coût du refinancement. Que le marché réagisse positivement montre que la dette était un sujet d'inquiétude majeur. Une bonne nouvelle d'un émetteur ne lève pas toutes les craintes sur le secteur, d'autant que nos sources ne détaillent pas la manière dont ces remboursements sont financés.",
-     "impact": "Pour les investisseurs en obligations de ces émetteurs, un désendettement annoncé resserre les spreads et valorise les titres existants. Pour les produits structurés dont le sous-jacent est une action de ce type, la volatilité implicite reste très élevée : les options sont chères, ce qui permet des coupons généreux avec une barrière de protection exposée à des chutes brutales (un titre qui monte fortement peut aussi chuter de même). Les CDS sur ces émetteurs sont un indicateur utile du stress de crédit du secteur. Pour les banques qui financent ces projets, le risque de concentration sur un thème est un point de surveillance.",
-     "interview": {
-      "question": "Une entreprise annonce des remboursements anticipés de dette et son action bondit : pourquoi, et que regardez-vous dans le profil de crédit avant et après l'opération ?",
-      "hints": [
-       "Levier, couverture des intérêts et profil d'échéances.",
-       "Origine des fonds du remboursement (cash, nouvelle dette, capital).",
-       "Spreads de crédit et CDS.",
-       "Lien entre solidité du bilan et volatilité de l'action."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "Remboursement anticipé",
-       "definition": "Paiement d'une dette avant son échéance contractuelle, qui réduit l'encours et les intérêts futurs."
-      }
-     ],
-     "sources": [
-      {
-       "title": "CoreWeave's stock pops as new financing playbook eases debt concerns",
-       "url": "https://www.marketwatch.com/story/coreweaves-stock-pops-as-new-financing-playbook-eases-debt-concerns-70241525?mod=mw_rss_topstories",
-       "source": "MarketWatch"
-      },
-      {
-       "title": "Oracle paie le prix fort pour se financer",
-       "url": "https://www.agefi.fr/news/entreprises/oracle-paie-le-prix-fort-pour-se-financer",
-       "source": "L'Agefi"
-      },
-      {
-       "title": "Baird dégrade la note de Nvidia en raison de la visibilité des centres de données",
-       "url": "https://fr.investing.com/news/analyst-ratings/baird-degrade-la-note-de-nvidia-en-raison-de-la-visibilite-des-centres-de-donnees-93CH-3690047",
-       "source": "Investing.com France"
-      }
-     ]
-    },
-    {
-     "title": "Immobilier : les transactions ralentissent avec la hausse des taux",
-     "theme": "credit_sovereign",
-     "lead": "Les prix baissent légèrement mais l'accès au crédit se durcit, et le marché locatif reste bloqué.",
-     "what": "Selon Le Monde, les transactions immobilières ralentissent en France sur fond de hausse des taux d'intérêt : les prix affichent une légère baisse, insuffisante pour compenser les difficultés d'accès au crédit, tandis que le marché de la location reste bloqué. Dans le même temps, Le Monde note que la hausse des taux pèse sur les constructeurs automobiles via le coût des locations. Nos données donnent le TEC 10 à 4,664 % et le TEC 2 ans à 3,473 % le 10 novembre ; le taux de dépôt de la BCE est à 2,5 %, et le Bund 10 ans à 3,31 %.",
-     "why": "Le taux d'un crédit immobilier suit le coût de financement des banques, qui dépend en partie des taux longs de l'État : quand le 10 ans français est autour de 4,7 % à 5 %, les prêteurs répercutent ce coût dans les taux proposés aux ménages. À mensualité donnée, un taux plus élevé réduit le capital qu'un ménage peut emprunter, donc la demande solvable, ce qui freine les transactions avant même que les prix ne baissent : c'est le mécanisme évoqué par le Monde. Les prix immobiliers s'ajustent lentement, car les vendeurs répugnent à baisser leurs prix.",
-     "impact": "Pour les banques, une baisse des volumes de crédit immobilier réduit leur production de prêts, tandis que la marge dépend de l'écart entre taux de prêt et coût de la ressource. Pour les produits structurés et les titres adossés à des prêts hypothécaires, un ralentissement du marché immobilier affecte la qualité future des actifs. La baisse récente des taux français (le TEC 10 a perdu environ 26 points de base en une semaine) pourrait avec retard atténuer ce frein, sans certitude. Les assureurs et les foncières sont aussi sensibles à ce cycle.",
-     "interview": {
-      "question": "Comment la hausse du rendement des emprunts d'État à 10 ans se transmet-elle aux taux des crédits immobiliers et au marché du logement ?",
-      "hints": [
-       "Coût de la ressource des banques et taux de swap.",
-       "Capacité d'emprunt à mensualité constante.",
-       "Délai d'ajustement des prix de l'immobilier.",
-       "Effet sur le risque de crédit des banques."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "Capacité d'emprunt",
-       "definition": "Montant maximal qu'un ménage peut emprunter compte tenu de ses revenus, de la durée et du taux du crédit."
-      }
-     ],
-     "sources": [
-      {
-       "title": "Immobilier : les transactions ralentissent sur fond de hausse des taux d'intérêt",
-       "url": "https://www.lemonde.fr/economie/article/2026/11/11/immobilier-les-transactions-ralentissent-sur-fond-de-hausse-des-taux-d-interet_6808945_3234.html",
-       "source": "Le Monde"
-      },
-      {
-       "title": "La hausse des taux d'intérêt pèse sur les constructeurs automobiles",
-       "url": "https://www.lemonde.fr/economie/article/2026/11/09/la-hausse-des-taux-d-interet-pese-sur-les-constructeurs-automobiles_6808636_3234.html",
-       "source": "Le Monde"
-      }
-     ]
-    },
-    {
-     "title": "Introductions en Bourse géantes : de SpaceX à Anthropic, quels effets sur les indices et les marchés ?",
-     "theme": "equities",
-     "lead": "Deux introductions record rythment la fin d'année, avec des questions sur l'effet sur les indices et sur la digestion par le marché.",
-     "what": "Selon le FT, Anthropic vise une valorisation allant jusqu'à 1 400 milliards de dollars pour son introduction en Bourse, la société et certains investisseurs prévoyant de vendre des actions jusqu'à 78 $ chacune ; MarketWatch évoque jusqu'à 63 milliards de dollars levés, l'opération étant attendue la semaine prochaine. Le FT estime dans une analyse que la demande énorme promet un début spectaculaire, mais que des ventes d'initiés et des soutiens croisés dans la chaîne d'approvisionnement pourraient provoquer une indigestion après l'introduction. Le FT publie aussi une analyse de l'effet de l'introduction record de SpaceX sur les indices. Nous rapportons ces informations telles que publiées, sans évaluer l'opération.",
-     "why": "Une introduction en Bourse change l'offre de titres disponibles : elle absorbe des capitaux qui auraient pu aller vers d'autres valeurs, et son entrée dans les indices oblige les fonds indiciels à acheter ; c'est l'enjeu de l'article du FT sur SpaceX. La valorisation d'une introduction repose sur des anticipations de croissance très élevées, ce qui la rend sensible au sentiment du marché : le FT et d'autres sources soulignent le contexte turbulent de l'IA. Les ventes d'initiés (insiders) en parallèle peuvent peser sur le cours après l'introduction. Les chiffres cités sont des objectifs de valorisation, non des prix de marché.",
-     "impact": "Pour les banques d'investissement qui placent ces titres, ces opérations génèrent des commissions importantes, mais le risque de placement est réel si la demande faiblit. Pour les indices, l'entrée de très grandes capitalisations modifie les pondérations et peut accentuer la concentration sur quelques valeurs. Pour les produits structurés, ces nouveaux titres peuvent devenir des sous-jacents de paniers, avec une volatilité élevée au début de leur cotation, donc des options chères et des coupons potentiellement attractifs mais un risque de baisse brutale. La liquidité du marché des options sur un nouveau titre met parfois du temps à se constituer.",
-     "interview": {
-      "question": "Quels sont les effets mécaniques d'une très grande introduction en Bourse sur les indices et sur les fonds indiciels, et pourquoi est-ce un sujet pour un gérant ou un structureur ?",
-      "hints": [
-       "Pondération par capitalisation flottante et achats des fonds indiciels.",
-       "Construction du carnet d'ordres et fixation du prix d'introduction.",
-       "Ventes d'initiés et fin des périodes de blocage (lock-up).",
-       "Volatilité initiale et pricing des options sur nouveaux titres."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "Lock-up",
-       "definition": "Période, après une introduction en Bourse, pendant laquelle les actionnaires initiaux ne peuvent pas vendre leurs titres."
-      }
-     ],
-     "sources": [
-      {
-       "title": "Anthropic targets valuation of up to $1.4tn in IPO",
-       "url": "https://www.ft.com/content/5654e210-4be3-4550-b975-129c9a2e7fe5?syn-25a6b1a6=1",
-       "source": "Financial Times"
-      },
-      {
-       "title": "Anthropic's IPO is too important to fail",
-       "url": "https://www.ft.com/content/26fd23df-830e-481b-a3bc-19bcab48c5f6",
-       "source": "Financial Times"
-      },
-      {
-       "title": "The index impact of SpaceX's record-shattering IPO",
-       "url": "https://www.ft.com/content/141176cd-79ce-4633-9def-eaee96db1762",
-       "source": "Financial Times"
-      },
-      {
-       "title": "Anthropic officially sets the stage for an IPO valuing the company north of $1 trillion",
-       "url": "https://www.marketwatch.com/story/anthropic-reportedly-retracts-ipo-terms-sent-to-banks-by-mistake-exposing-jitters-over-ai-investments-6116578d?mod=mw_rss_topstories",
-       "source": "MarketWatch"
-      }
-     ]
-    }
-   ]
   }
  ],
- "updated_at": "2026-12-12T05:55:00+00:00"
+ "updated_at": "2026-12-13T05:55:00+00:00"
 }
