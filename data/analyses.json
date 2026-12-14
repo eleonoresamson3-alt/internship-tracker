@@ -1,6 +1,174 @@
 {
  "days": [
   {
+   "date": "2026-12-14",
+   "generated_at": "2026-12-14T05:55:00+00:00",
+   "brief": [
+    "Crédit et IA : L'Agefi écrit que le risque d'une crise de crédit dans l'IA « tétanise » les marchés : des projets d'infrastructures d'IA ont été mis en pause ces dernières semaines, les difficultés de financement en étant la cause, alors que les conditions financières se sont durcies depuis septembre. Amundi indique avoir partiellement réduit son exposition aux actions.",
+    "Semaine à venir : BCE le 17 décembre (hausse presque certaine selon Philip Lane), résultats de Micron jeudi, sommet du G20 à Miami avec une rencontre Xi-Trump et l'audition du secrétaire au Commerce sur Nvidia ; le FT se demande si les marchés offriront un rallye de fin d'année.",
+    "Marchés : nos séries n'ont pas été mises à jour depuis vendredi 11 décembre : S&P 500 à 7 066,17 (-3,16 % sur la semaine), Nasdaq à 23 587,96, Nikkei à 57 564,61 ; VIX à 26,23 au 10 décembre. Taux : 10 ans américain à 4,93 % (10 décembre), Bund à 3,20 % et OAT à 4,455 % (11 décembre), soit environ 126 points de base d'écart.",
+    "Inflation : les prix des ordinateurs augmentent de plus de deux fois le rythme de l'inflation globale aux États-Unis, en zone euro, au Canada et au Royaume-Uni à cause de l'IA (FT). Budget 2027 français : l'État et ses opérateurs assumeraient plus de la moitié d'un effort supplémentaire de 4 milliards d'euros, selon Roland Lescure.",
+    "Sanctions : le FT affirme que le groupe A7, soutenu par le Kremlin, a blanchi 10 milliards de dollars via le stablecoin Tether pour aider des entreprises russes à payer leurs importations malgré les sanctions."
+   ],
+   "articles": [
+    {
+     "title": "Le risque d'une crise de crédit dans l'IA « tétanise » les marchés",
+     "theme": "credit_sovereign",
+     "lead": "Des projets d'infrastructures sont mis en pause alors que les conditions de financement se sont durcies depuis septembre.",
+     "what": "Selon L'Agefi, ces dernières semaines, des projets d'infrastructures d'IA ont été mis en pause ; les difficultés à trouver des financements en seraient la cause, les conditions financières s'étant durcies depuis septembre, et la complexité de certains montages rend difficile l'évaluation des risques. L'Agefi rapporte aussi que les entreprises en difficulté souffrent d'une crise de liquidités, avec des refinancements impossibles, selon le rapport 2026 de FTI Consulting sur la restructuration en Europe. Amélie Derambure (Amundi) dit avoir partiellement réduit l'exposition aux actions et renforcer la diversification. MarketWatch observe que des indicateurs montrent déjà que le resserrement de la Fed pèse sur l'économie américaine. Nos séries n'ont pas été mises à jour depuis le 11 décembre : S&P 500 à 7 066,17 (-7,26 % sur un mois), 10 ans américain à 4,93 % au 10 décembre.",
+     "why": "Les projets d'IA demandent d'énormes investissements financés en partie par la dette : si les prêteurs deviennent plus exigeants, les projets les plus fragiles ou les plus complexes s'arrêtent. Des montages complexes rendent le risque difficile à mesurer, ce qui accroît la prime exigée. Une crise de crédit est un scénario discuté, non un fait : nos sources décrivent des pauses, pas des défauts.",
+     "impact": "Un resserrement du crédit pèse sur les valeurs liées aux infrastructures d'IA (fournisseurs de puces, constructeurs de centres de données) et sur les spreads des émetteurs concernés. Pour les produits structurés crédit, des spreads plus larges augmentent les coupons mais aussi le risque de perte. Les actions technologiques voient leur valorisation dépendre du financement de leurs clients. Les banques prêteuses sont exposées si des projets sont abandonnés, ce que nos données ne permettent pas de mesurer.",
+     "interview": {
+      "question": "Comment un durcissement du crédit se transmet-il à des projets d'infrastructures d'IA très intensifs en capital, et quels indicateurs surveilleriez-vous ?",
+      "hints": [
+       "Dette de projet et refinancement.",
+       "Spreads et conditions de prêt.",
+       "Complexité des montages et mesure du risque.",
+       "Exposition des banques et des fonds."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Dette de projet",
+       "definition": "Financement d'un investissement remboursé par les flux qu'il génère, avec un recours limité sur la maison mère."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Le risque d'une crise de crédit dans l'IA tétanise les marchés",
+       "url": "https://www.agefi.fr/news/economie-marches/le-risque-dune-crise-de-credit-dans-lia-tetanise-les-marches",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "Les entreprises en difficulté souffrent d'une crise des liquidités",
+       "url": "https://www.agefi.fr/cash-risk/actualites/les-entreprises-en-difficulte-souffrent-dune-crise-des-liquidites",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "« Nous avons partiellement réduit notre exposition aux actions et renforçons notre diversification »",
+       "url": "https://www.agefi.fr/news/economie-marches/nous-avons-partiellement-reduit-notre-exposition-aux-actions-et-renforcons-notre-diversification",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "Markets fear tighter Fed policy will choke economic growth. These gauges show it's already happening.",
+       "url": "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories",
+       "source": "MarketWatch"
+      }
+     ]
+    },
+    {
+     "title": "Semaine du 14 décembre : BCE, Micron, G20 de Miami et espoir d'un rallye de Noël",
+     "theme": "central_banks",
+     "lead": "Un agenda dense après une semaine de baisse, avec une hausse de taux de la BCE quasi acquise.",
+     "what": "Selon le FT, le sommet du G20 s'ouvre à Miami, avec une rencontre entre Xi Jinping et Donald Trump et une audition de Howard Lutnick sur Nvidia ; le FT juge que les discussions sur l'IA entre les États-Unis et la Chine sont au point mort, compliquées par les règles sur les puces et le scandale Nvidia. Le FT se demande aussi si les marchés offriront un « rallye du Père Noël » cette année. MarketWatch indique que Micron publie ses résultats jeudi, au milieu d'une pénurie persistante de puces mémoire, et pourrait dépasser Nvidia comme première croissance de bénéfices du S&P 500. Philip Lane a dit au Monde qu'une hausse de la BCE le 17 décembre est presque certaine. Michaël Nizard (Edmond de Rothschild AM) juge que l'aplatissement de la courbe des taux se produira mais de façon limitée. Taux de dépôt de la BCE : 2,5 % ; Bund 2 ans à 2,97 % et 10 ans à 3,20 % au 11 décembre.",
+     "why": "Une banque centrale qui relève ses taux alors que les actions chutent accentue le débat sur le risque de ralentissement. Un aplatissement « limité » signifie que l'écart entre taux courts et longs se réduit sans s'inverser. Les résultats de Micron sont un test de la demande en mémoire pour l'IA. Les prévisions de saisonnalité (« Santa rally ») ne sont pas une garantie.",
+     "impact": "Une hausse de la BCE renchérit le crédit en zone euro et soutient l'euro ; pour les produits structurés en euros, des taux plus élevés rendent la protection du capital moins chère. Les résultats de Micron peuvent faire bouger le secteur des semi-conducteurs et la volatilité implicite. Le G20 peut influencer les droits de douane et les contrôles à l'exportation, ce qui touche les valeurs technologiques et les devises. Nos données de marché datent du 10-11 décembre.",
+     "interview": {
+      "question": "Quels événements surveilleriez-vous cette semaine et comment chacun peut-il se transmettre aux taux, au change et aux actions technologiques ?",
+      "hints": [
+       "Réunion de la BCE et anticipations.",
+       "Résultats d'un fournisseur de mémoire.",
+       "Commerce et contrôles à l'exportation.",
+       "Saisonnalité de fin d'année : portée et limites."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Rallye du Père Noël",
+       "definition": "Tendance saisonnière à la hausse des actions en fin d'année, qui n'a rien d'une règle."
+      }
+     ],
+     "sources": [
+      {
+       "title": "National leaders head to Miami",
+       "url": "https://www.ft.com/content/398381f7-1115-427e-b30b-af6345633b82?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Will markets deliver a 'Santa rally' this Christmas?",
+       "url": "https://www.ft.com/content/60e601ab-491f-4203-a3ac-46c48cd3e8c6?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Micron could bump Nvidia as the S&P 500's top profit grower this year. Its next big test is this week.",
+       "url": "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories",
+       "source": "MarketWatch"
+      },
+      {
+       "title": "« L'aplatissement de la courbe des taux se produira, mais de façon limitée »",
+       "url": "https://www.agefi.fr/news/economie-marches/laplatissement-de-la-courbe-des-taux-se-produira-mais-de-facon-limitee",
+       "source": "L'Agefi"
+      }
+     ]
+    },
+    {
+     "title": "Les prix des ordinateurs flambent à cause de l'IA : plus de deux fois l'inflation globale",
+     "theme": "macro_inflation",
+     "lead": "Une inflation sectorielle liée à la demande de puces, présente dans quatre grandes économies.",
+     "what": "Selon le FT, les prix des ordinateurs augmentent à un rythme record, plus de deux fois supérieur à celui de l'inflation globale aux États-Unis, en zone euro, au Canada et au Royaume-Uni, sous l'effet du boom de l'IA. Le résumé ne précise pas les niveaux. MarketWatch souligne la pénurie de puces mémoire, et Micron publie ses résultats jeudi. La zone euro était à 3,7 % d'inflation en novembre et les États-Unis à 3,7 % aussi. Le FT mentionne par ailleurs qu'Exxon s'apprête à approuver des usines de GNL pour 45 milliards de dollars, pour diversifier sa production loin du Moyen-Orient.",
+     "why": "Quand la demande pour des composants dépasse l'offre, leurs prix montent et se répercutent sur les produits finis. Pour une banque centrale, ce type d'inflation sectorielle est moins préoccupant s'il reste localisé, mais préoccupant s'il s'étend à d'autres prix, ce que le FT évoquait aux États-Unis. La question est de savoir si l'IA crée une pression durable.",
+     "impact": "Les fabricants de composants pourraient voir leurs marges augmenter, tandis que les utilisateurs de matériel informatique supportent des coûts plus élevés ; nos sources ne donnent pas de chiffres. Pour l'inflation mesurée, le poids des ordinateurs dans l'indice est faible : l'effet global dépend de ce poids, que nos sources ne précisent pas. Les investissements dans le GNL d'Exxon montrent un mouvement de diversification énergétique, sans lien direct avec les prix d'ordinateurs.",
+     "interview": {
+      "question": "Pourquoi un choc de prix sectoriel lié à l'IA peut-il compter pour l'inflation et la politique monétaire, et comment le distinguer d'une inflation généralisée ?",
+      "hints": [
+       "Inflation sous-jacente et pondérations.",
+       "Offre contrainte versus demande.",
+       "Effets de second tour.",
+       "Lien avec les marges des fabricants."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Pondération d'un indice des prix",
+       "definition": "Part d'un poste de dépense dans le panier utilisé pour calculer l'inflation."
+      }
+     ],
+     "sources": [
+      {
+       "title": "AI boom drives record rise in computer prices",
+       "url": "https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Exxon to approve LNG plants in $45bn push to become global gas 'powerhouse'",
+       "url": "https://www.ft.com/content/e44536f2-3a66-4dc3-8a68-210b30a03fdf?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      }
+     ]
+    },
+    {
+     "title": "Tether et sanctions : le FT décrit un circuit de 10 milliards de dollars lié au Kremlin",
+     "theme": "regulation",
+     "lead": "Les stablecoins au cœur des contournements de sanctions, selon une enquête de presse.",
+     "what": "Selon le FT, le groupe fintech A7, soutenu par le Kremlin, aurait blanchi 10 milliards de dollars en s'appuyant largement sur le stablecoin USDT pour aider des entreprises russes à payer leurs importations malgré les sanctions occidentales. Il s'agit d'allégations du journal rapportées par lui ; le résumé ne dit pas comment les autorités ou Tether réagissent. Le Monde publiait par ailleurs cette semaine des tribunes critiques sur le bitcoin. Nos données ne contiennent pas d'information de marché sur les stablecoins.",
+     "why": "Un stablecoin adossé au dollar circule sans passer par le système bancaire traditionnel : il peut faciliter des paiements transfrontaliers, légitimes ou non. Les régulateurs cherchent à appliquer les règles de lutte contre le blanchiment aux émetteurs et aux plateformes. Ce cas illustre l'enjeu : comment concilier innovation et contrôle des sanctions.",
+     "impact": "Pour les émetteurs de stablecoins et les plateformes, le risque réglementaire et de réputation augmente. Pour les banques, la conformité sanctions impose des contrôles accrus sur les flux liés aux cryptoactifs. L'Union européenne et les États-Unis avancent sur la supervision des cryptoactifs, comme le rapportait L'Agefi cette semaine. Nos sources ne permettent pas de mesurer un effet de marché.",
+     "interview": {
+      "question": "Pourquoi les stablecoins posent-ils un risque pour l'application des sanctions, et quelle réponse réglementaire envisager ?",
+      "hints": [
+       "Circulation hors du système bancaire.",
+       "Identification des clients (KYC) et traçabilité.",
+       "Responsabilité des émetteurs et des plateformes.",
+       "Risque pour les banques en contact avec ces flux."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Stablecoin",
+       "definition": "Cryptoactif conçu pour garder une valeur stable, souvent adossée à une monnaie comme le dollar."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Kremlin-backed fintech laundered $10bn using Tether",
+       "url": "https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-13",
    "generated_at": "2026-12-13T05:55:00+00:00",
    "brief": [
@@ -4084,160 +4252,7 @@
      ]
     }
    ]
-  },
-  {
-   "date": "2026-11-13",
-   "generated_at": "2026-11-13T05:55:00+00:00",
-   "brief": [
-    "Nvidia : le conseil d'administration pèserait l'avenir de son PDG ; le titre recule d'environ 7 % avant l'ouverture de Wall Street selon le FT, et la presse (MarketWatch, L'Agefi) s'interroge sur la dépendance de l'IA à un seul homme.",
-    "Allemagne : le Conseil des experts économiques constate une reprise plus solide qu'en France mais s'alarme de l'envolée de la dette et des dépenses de défense, au risque d'une « crise budgétaire » (Le Monde) ; le Bund 10 ans est à 3,36 % le 12 novembre, le 10 ans français à 4,762 %, soit environ 140 points de base d'écart.",
-    "Actions : le Nasdaq gagne 1,6 % le 11 novembre (25 466,19) et le Nikkei 1,31 % ; le VIX est à 19,46 le 10 novembre ; l'EUR/USD recule de 0,78 % à 1,1127 le 11 novembre.",
-    "Gestion d'actifs : ABP, plus grand fonds de pension d'Europe, renonce à la gestion active dans son portefeuille d'actions en raison de rendements insatisfaisants (L'Agefi) ; aux États-Unis, les actions de la SEC contre les sociétés cotées tombent à un plus bas depuis 2010 (FT).",
-    "Immobilier et banques : les réservations de logements neufs reculent de 24,4 % au troisième trimestre en France (Le Monde) ; le Crédit Agricole serait ouvert à la cession d'Anima dans son projet de fusion avec Banco BPM (Reuters via L'Agefi)."
-   ],
-   "articles": [
-    {
-     "title": "Nvidia : le conseil pèse l'avenir de son PDG, le titre chute de 7 % avant l'ouverture",
-     "theme": "equities",
-     "lead": "L'affaire visant le dirigeant du leader des puces d'IA prend de l'ampleur, et la presse y voit un test de la dépendance du secteur à une seule personne.",
-     "what": "Selon le FT, le cours de Nvidia recule d'environ 7 % avant l'ouverture de Wall Street, alors que le conseil d'administration décide du sort de son PDG, Jensen Huang. MarketWatch indique que le conseil se serait réuni mercredi soir pour trancher et que sa sortie pourrait distendre les liens étroits entre entreprises de l'IA. L'Agefi titre que l'affaire donne une leçon de gouvernance : aucun PDG ne doit être plus grand que l'entreprise qu'il dirige. Ces éléments reposent sur des informations de presse, non confirmées ; nos données ne contiennent pas encore le cours de Nvidia. Le Nasdaq était à 25 466,19 le 11 novembre (+1,6 %).",
-     "why": "Quand un dirigeant fondateur incarne une entreprise, les investisseurs craignent le risque d'homme-clé : son départ peut changer la stratégie, les relations avec les partenaires et la confiance des clients. Ici, MarketWatch souligne que des entreprises de l'IA sont liées entre elles par des relations commerciales et financières étroites : une crise de gouvernance chez l'un peut se propager. La gouvernance désigne l'ensemble des règles qui répartissent le pouvoir entre dirigeants, conseil et actionnaires ; l'Agefi y voit un enseignement général. L'issue de la décision du conseil est inconnue au moment de la rédaction.",
-     "impact": "Nvidia pèse lourd dans le Nasdaq et dans les paniers de semi-conducteurs : une chute de 7 % d'un titre aussi pondéré peut entraîner l'indice et rapprocher des barrières les autocalls indexés sur ces sous-jacents. La volatilité implicite du titre bondit en cas d'incertitude sur la direction, ce qui renchérit les options et les produits à capital protégé indexés sur lui. Dans un panier worst-of, une forte baisse d'un seul titre suffit à déterminer le résultat. Les teneurs de marché surveillent aussi le risque de gap à l'ouverture, car le cours avant ouverture n'est qu'une indication.",
-     "interview": {
-      "question": "Le conseil d'une entreprise cotée envisage de remplacer son PDG fondateur : comment les marchés évaluent-ils ce risque et quel effet sur le prix des options sur le titre ?",
-      "hints": [
-       "Risque d'homme-clé et rôle du conseil d'administration.",
-       "Volatilité implicite et skew autour d'un événement binaire.",
-       "Poids du titre dans l'indice et dans les paniers.",
-       "Risque de gap et couverture en delta."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "Gouvernance",
-       "definition": "Ensemble des règles et organes (conseil, comités, droits des actionnaires) qui encadrent le pouvoir des dirigeants d'une entreprise."
-      }
-     ],
-     "sources": [
-      {
-       "title": "Nvidia shares slide as board considers Huang's future",
-       "url": "https://www.ft.com/content/a93307a7-e2cd-4abd-bd89-c38832d8c40e?syn-25a6b1a6=1",
-       "source": "Financial Times"
-      },
-      {
-       "title": "Nvidia's Jensen Huang crisis tests how much of the AI industry depends on one man",
-       "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-dilemma-is-a-test-of-the-ai-industrys-dependence-on-one-flawed-man-a9a1d99c?mod=mw_rss_topstories",
-       "source": "MarketWatch"
-      },
-      {
-       "title": "L'affaire Huang donne une bonne leçon de gouvernance à Wall Street",
-       "url": "https://www.agefi.fr/news/entreprises/laffaire-huang-donne-une-bonne-lecon-de-gouvernance-a-wall-street",
-       "source": "L'Agefi"
-      }
-     ]
-    },
-    {
-     "title": "Allemagne : une économie qui repart, mais une dette qui inquiète les experts",
-     "theme": "credit_sovereign",
-     "lead": "Le rapport annuel des économistes du gouvernement confirme la reprise outre-Rhin tout en alertant sur la hausse des dépenses publiques, notamment pour la défense.",
-     "what": "Selon Le Monde, le rapport annuel du Conseil allemand des experts économiques, remis jeudi au chancelier Friedrich Merz, confirme la reprise de l'activité en Allemagne, mais alerte sur la hausse des dépenses publiques, notamment de défense, au point de faire craindre une « crise budgétaire » d'envergure. Le titre du Monde compare cette situation à celle de la France, dont l'économie va moins bien. Nos données donnent le Bund 10 ans à 3,36 % et le Bund 2 ans à 3,09 % le 12 novembre, le TEC 10 français à 4,762 % et le TEC 2 ans à 3,607 % : l'écart OAT-Bund à 10 ans est d'environ 140 points de base.",
-     "why": "Le Bund est le taux de référence sans risque de la zone euro parce que l'Allemagne a longtemps eu une dette faible et des comptes équilibrés. Si les dépenses augmentent fortement, l'offre de Bunds augmente et la prime de risque peut monter, même si le niveau de départ reste bas. L'alerte du Conseil des experts porte sur la trajectoire, pas sur un niveau actuel de tension. Le contraste avec la France montre que le marché ne punit pas seulement la dette élevée, mais aussi la croissance faible et la crédibilité de la trajectoire budgétaire ; c'est l'angle du Monde et il reste une analyse.",
-     "impact": "Une hausse de l'offre de Bunds pourrait tirer les taux de référence de la zone euro vers le haut, ce qui relèverait aussi le coût de financement des autres États et des banques. Le spread OAT-Bund se mesure par rapport à un Bund lui-même mouvant : un Bund qui monte peut réduire le spread sans que la France ne s'améliore. Pour les produits structurés en euros, un taux de swap plus élevé réduit le prix du zéro-coupon et libère du budget pour l'option. Les assureurs et fonds de pension, gros détenteurs de dette allemande, seraient sensibles à une baisse de prix des Bunds.",
-     "interview": {
-      "question": "Pourquoi le Bund sert-il de référence en zone euro, et comment une hausse de l'endettement allemand pourrait-elle modifier le spread OAT-Bund ?",
-      "hints": [
-       "Statut d'actif sûr et liquidité du Bund.",
-       "Offre de titres et prime de risque.",
-       "Spread = différence de rendement, qui dépend des deux composantes.",
-       "Effet sur les swaps et sur les produits structurés en euros."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "Actif sûr",
-       "definition": "Actif perçu comme très peu risqué et très liquide, recherché en période de stress, comme les obligations d'État allemandes ou américaines."
-      }
-     ],
-     "sources": [
-      {
-       "title": "En Allemagne, l'économie va mieux qu'en France, mais l'envolée de la dette fait craindre une « crise budgétaire » d'envergure",
-       "url": "https://www.lemonde.fr/economie/article/2026/11/12/en-allemagne-l-economie-va-mieux-qu-en-france-mais-l-envolee-de-la-dette-fait-craindre-une-crise-budgetaire-d-envergure_6809071_3234.html",
-       "source": "Le Monde"
-      },
-      {
-       "title": "Solid UK growth will not by itself push BoE to move in December",
-       "url": "https://www.ft.com/content/f92f05b4-0d1a-4bdb-8759-4d71f1cf58af",
-       "source": "Financial Times"
-      }
-     ]
-    },
-    {
-     "title": "ABP renonce à la gestion active sur ses actions : la fin d'un pari à grande échelle",
-     "theme": "equities",
-     "lead": "Le plus grand fonds de pension européen juge ses rendements actifs insatisfaisants et abandonne cette stratégie pour son portefeuille d'actions.",
-     "what": "Selon L'Agefi, ABP, gestionnaire du plus grand fonds de pension d'Europe, a décidé de mettre fin à sa stratégie active d'investissement en actions en raison de rendements insatisfaisants. Le même jour, L'Agefi indique que Mubadala Capital prend une participation minoritaire dans LSV Advisors, spécialiste new-yorkais des transactions secondaires de private equity, qui gère environ 5 milliards de dollars. Le montant de l'opération n'est pas divulgué et celui des actifs concernés par la décision d'ABP ne figure pas dans le résumé disponible.",
-     "why": "La gestion active consiste à essayer de battre un indice en choisissant des titres ; la gestion passive, à le répliquer à faible coût. Si, après frais, un gérant actif ne bat pas l'indice, l'investisseur paie plus cher pour un résultat inférieur : c'est la logique qui pousse ABP à renoncer. Une décision de cette taille compte parce qu'un grand fonds de pension influence le marché des mandats de gestion : moins de mandats actifs signifie plus de flux vers des fonds indiciels. Les raisons précises et les alternatives retenues ne figurent pas dans nos sources.",
-     "impact": "Pour les sociétés de gestion active, la perte d'un gros mandat réduit les revenus et accélère la pression sur les frais. Pour les marchés, davantage de flux vers la gestion passive renforce le poids des plus grandes capitalisations dans les indices, ce qui accentue la concentration sur quelques valeurs, un thème sensible en période de correction de la tech. Pour les structureurs, des clients institutionnels plus attentifs aux coûts demandent des produits plus transparents et moins chers. Les fonds de pension peuvent aussi se tourner vers des actifs privés, comme le suggère l'intérêt pour les transactions secondaires.",
-     "interview": {
-      "question": "Un grand fonds de pension abandonne la gestion active sur ses actions : quels arguments en faveur de la gestion passive, et quels effets sur la structure du marché ?",
-      "hints": [
-       "Frais de gestion et performance nette par rapport à l'indice.",
-       "Concentration des indices pondérés par la capitalisation.",
-       "Effets sur la liquidité et la formation des prix.",
-       "Alternatives : actifs privés, stratégies factorielles."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "Gestion passive",
-       "definition": "Stratégie qui réplique un indice à faible coût, sans chercher à le battre par la sélection de titres."
-      }
-     ],
-     "sources": [
-      {
-       "title": "ABP renonce à faire de la gestion active dans son portefeuille en actions",
-       "url": "https://www.agefi.fr/investisseurs-institutionnels/actualites/abp-renonce-a-faire-de-la-gestion-active-dans-son-portefeuille-en-actions",
-       "source": "L'Agefi"
-      },
-      {
-       "title": "Mubadala Capital prend une participation minoritaire dans LSV Advisors",
-       "url": "https://www.agefi.fr/investisseurs-institutionnels/actualites/mubadala-capital-prend-une-participation-minoritaire-dans-lsv-advisors",
-       "source": "L'Agefi"
-      }
-     ]
-    },
-    {
-     "title": "Régulation américaine : les poursuites de la SEC contre les sociétés cotées au plus bas depuis 2010",
-     "theme": "regulation",
-     "lead": "Le gendarme de Wall Street a engagé le moins d'actions contre des entreprises depuis au moins 2010, un signal pour la supervision des marchés.",
-     "what": "Selon le FT, qui cite un rapport, la Securities and Exchange Commission a engagé le moins d'actions contre des sociétés depuis au moins 2010, soit un plus bas de 16 ans. Les causes de ce recul ne figurent pas dans le résumé disponible. Dans nos données, le Nasdaq est à 25 466,19 le 11 novembre (+1,6 % sur la journée), mais rien n'indique de lien avec ce rapport.",
-     "why": "Une autorité de marché supervise les émetteurs cotés et sanctionne les infractions comme les informations trompeuses ; le nombre d'actions engagées est un indicateur de son activité, pas de la conformité réelle des entreprises. Une baisse peut refléter moins d'infractions, des moyens réduits ou des priorités différentes : nos sources n'en disent pas la raison. Pour les investisseurs, la rigueur de la supervision compte, notamment pendant des périodes d'introductions en Bourse et de valorisations élevées, car elle conditionne la confiance dans l'information publiée.",
-     "impact": "Une supervision plus légère peut réduire les coûts de conformité des entreprises, mais augmenter le risque d'information imparfaite pour les investisseurs, donc la prime de risque demandée. Pour les banques d'investissement, un cadre moins répressif facilite les opérations de marché, avec un risque de réputation en cas de scandale. Pour les produits structurés, la qualité de l'information sur les sous-jacents est un élément de la valorisation du risque. Les régulateurs européens, comme l'AMF, restent des acteurs séparés dont les règles s'appliquent aux produits distribués en France.",
-     "interview": {
-      "question": "Le nombre d'actions d'un régulateur de marché tombe à un plus bas de 16 ans : comment l'interprétez-vous, et pourquoi l'activité de supervision compte-t-elle pour un investisseur ?",
-      "hints": [
-       "Distinguer niveau de supervision et niveau de conformité réelle.",
-       "Confiance dans l'information financière et prime de risque.",
-       "Effets possibles sur les introductions en Bourse et sur les produits structurés.",
-       "Rôle du régulateur local (AMF) pour les produits distribués en France."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "SEC",
-       "definition": "Securities and Exchange Commission, autorité américaine de régulation des marchés financiers."
-      }
-     ],
-     "sources": [
-      {
-       "title": "Wall Street watchdog enforcement against public companies drops to 16-year low",
-       "url": "https://www.ft.com/content/74fa38d2-6925-4204-a61b-192e5277e063?syn-25a6b1a6=1",
-       "source": "Financial Times"
-      }
-     ]
-    }
-   ]
   }
  ],
- "updated_at": "2026-12-13T05:55:00+00:00"
+ "updated_at": "2026-12-14T05:55:00+00:00"
 }
