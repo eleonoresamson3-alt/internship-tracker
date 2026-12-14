@@ -1,5 +1,625 @@
 {
- "generated_at": "2026-12-13T19:08:01+00:00",
- "date": "2026-12-13",
- "jobs": []
+ "generated_at": "2026-12-14T20:56:44+00:00",
+ "date": "2026-12-14",
+ "jobs": [
+  {
+   "id": "groupe-credit-agricole-abe3bb22c083",
+   "employer": "Groupe Crédit Agricole",
+   "employer_type": "french_bank",
+   "platform": "generic",
+   "title": "Stage - Suivi de valorisation des dérivés OTC et amélioration des contrôles H/F",
+   "location": "",
+   "countries": [
+    "FR"
+   ],
+   "country_names": [
+    "France"
+   ],
+   "region": "France",
+   "family": "Pricing / Quant",
+   "role_level": "high",
+   "score": 80,
+   "score_breakdown": {
+    "role": 50,
+    "geo": 30,
+    "city": 0,
+    "timing": 0
+   },
+   "timing": "unknown",
+   "start": "",
+   "deadline": "2027-04-30",
+   "deadline_source": "estimée",
+   "url": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/579-170470-124-stage---suivi-de-valorisation-des-derives-otc-et-amelioration-des-controles-hf-reference--2026-118271--/",
+   "posted_at": "",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "active": true
+  },
+  {
+   "id": "deutsche-bank-75e20837cf1e",
+   "employer": "Deutsche Bank",
+   "employer_type": "intl_bank",
+   "platform": "workday",
+   "title": "Internship – Fixed Income Sales and Trading (f/m/x)",
+   "location": "Zürich Uraniastrasse 9",
+   "countries": [
+    "CH"
+   ],
+   "country_names": [
+    "Switzerland"
+   ],
+   "region": "Europe (priority)",
+   "family": "Trading",
+   "role_level": "medium",
+   "score": 55,
+   "score_breakdown": {
+    "role": 30,
+    "geo": 20,
+    "city": 0,
+    "timing": 5
+   },
+   "timing": "unknown",
+   "start": "",
+   "deadline": "",
+   "deadline_source": "",
+   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Zrich-Uraniastrasse-9/Internship---Fixed-Income-Sales-and-Trading--f-m-x-_R0457690",
+   "posted_at": "2026-11-18",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "active": true
+  },
+  {
+   "id": "amundi-2d83f9cb0370",
+   "employer": "Amundi",
+   "employer_type": "asset_manager",
+   "platform": "generic",
+   "title": "Stage - Suivi de valorisation des dérivés OTC et amélioration des contrôles H/F",
+   "location": "",
+   "countries": [],
+   "country_names": [],
+   "region": "Unknown",
+   "family": "Pricing / Quant",
+   "role_level": "high",
+   "score": 50,
+   "score_breakdown": {
+    "role": 50,
+    "geo": 0,
+    "city": 0,
+    "timing": 0
+   },
+   "timing": "unknown",
+   "start": "",
+   "deadline": "2027-04-30",
+   "deadline_source": "estimée",
+   "url": "https://jobs.amundi.com/job/job-stage-suivi-de-valorisation-des-derives-otc-et-amelioration-des-controles-h-f_118271.aspx",
+   "posted_at": "",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "active": true
+  },
+  {
+   "id": "unicredit-3213f49bb960",
+   "employer": "UniCredit",
+   "employer_type": "european_bank",
+   "platform": "generic",
+   "title": "Intern Equity & Derivatives Brokerage Trading (f/m/d)",
+   "location": "",
+   "countries": [],
+   "country_names": [],
+   "region": "Unknown",
+   "family": "Pricing / Quant",
+   "role_level": "high",
+   "score": 50,
+   "score_breakdown": {
+    "role": 50,
+    "geo": 0,
+    "city": 0,
+    "timing": 0
+   },
+   "timing": "unknown",
+   "start": "",
+   "deadline": "2027-04-30",
+   "deadline_source": "estimée",
+   "url": "https://careers.unicredit.eu/en_GB/jobsuche/JobDetail/Intern-Equity-Derivatives-Brokerage-Trading-f-m-d/123782",
+   "posted_at": "",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "active": true
+  },
+  {
+   "id": "jefferies-faaba664a9dd",
+   "employer": "Jefferies",
+   "employer_type": "intl_bank",
+   "platform": "generic",
+   "title": "2027 Equity Sales & Trading Quantitative Summer Analyst - New York",
+   "location": "",
+   "countries": [
+    "US"
+   ],
+   "country_names": [
+    "United States"
+   ],
+   "region": "Rest of world",
+   "family": "Trading",
+   "role_level": "medium",
+   "score": 42,
+   "score_breakdown": {
+    "role": 30,
+    "geo": 0,
+    "city": 0,
+    "timing": 12
+   },
+   "timing": "summer",
+   "start": "2027",
+   "deadline": "",
+   "deadline_source": "",
+   "url": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/2069-2027-Equity-Sales-Trading-Quantitative-Summer-Analyst-New-York/en-GB",
+   "posted_at": "",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "active": true
+  },
+  {
+   "id": "santander-cib-21047850e43f",
+   "employer": "Santander CIB",
+   "employer_type": "intl_bank",
+   "platform": "workday",
+   "title": "2028 Markets (Sales & Trading) Summer Analyst Program",
+   "location": "Madison Ave Corp",
+   "countries": [
+    "US"
+   ],
+   "country_names": [
+    "United States"
+   ],
+   "region": "Rest of world",
+   "family": "Trading",
+   "role_level": "medium",
+   "score": 42,
+   "score_breakdown": {
+    "role": 30,
+    "geo": 0,
+    "city": 0,
+    "timing": 12
+   },
+   "timing": "summer",
+   "start": "2029-05",
+   "deadline": "2028-11-30",
+   "deadline_source": "estimée",
+   "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Madison-Ave-Corp/XMLNAME-2028-Markets--Sales---Trading--Summer-Analyst-Program_Req1638400",
+   "posted_at": "2026-11-30",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "active": true
+  },
+  {
+   "id": "dz-bank-40f7e7db5e2b",
+   "employer": "DZ Bank",
+   "employer_type": "european_bank",
+   "platform": "successfactors",
+   "title": "Praktikum (m/w/d) im Bereich Corporate Finance / M&A am Standort Hamburg im 3./4. Quartal 2027",
+   "location": "Hamburg, DE",
+   "countries": [
+    "DE"
+   ],
+   "country_names": [
+    "Germany"
+   ],
+   "region": "Europe (priority)",
+   "family": "Treasury",
+   "role_level": "low",
+   "score": 30,
+   "score_breakdown": {
+    "role": 10,
+    "geo": 20,
+    "city": 0,
+    "timing": 0
+   },
+   "timing": "unknown",
+   "start": "2027",
+   "deadline": "2027-04-30",
+   "deadline_source": "estimée",
+   "url": "https://jobs.dzbank.de/job/Hamburg-Praktikum-%28mwd%29-im-Bereich-Corporate-Finance-M&A-am-Standort-Hamburg-im-3_4_-Quartal-2027/1458735533/",
+   "posted_at": "",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "active": true
+  },
+  {
+   "id": "deutsche-bank-6edc7d257438",
+   "employer": "Deutsche Bank",
+   "employer_type": "intl_bank",
+   "platform": "workday",
+   "title": "Internship Trade Finance & International Lending Sales - Corporate Bank - Milan (f/m/x)",
+   "location": "Milano Bicocca Calendario 3",
+   "countries": [
+    "IT"
+   ],
+   "country_names": [
+    "Italy"
+   ],
+   "region": "Europe (priority)",
+   "family": "Markets (other)",
+   "role_level": "low",
+   "score": 30,
+   "score_breakdown": {
+    "role": 10,
+    "geo": 20,
+    "city": 0,
+    "timing": 0
+   },
+   "timing": "unknown",
+   "start": "",
+   "deadline": "",
+   "deadline_source": "",
+   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Milano-Bicocca-Calendario-3/Internship-Trade-Finance---International-Lending-Sales---Corporate-Bank---Milan--f-m-x-_R0459373",
+   "posted_at": "",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "active": true
+  },
+  {
+   "id": "deutsche-bank-c89383bc5288",
+   "employer": "Deutsche Bank",
+   "employer_type": "intl_bank",
+   "platform": "workday",
+   "title": "2027 Summer Internship - Client Coverage (Xtrackers + Private Wealth Sales) - Hong Kong SAR",
+   "location": "Hong Kong, Intl Commerce Ctr",
+   "countries": [
+    "HK"
+   ],
+   "country_names": [
+    "Hong Kong"
+   ],
+   "region": "Rest of world",
+   "family": "Markets (other)",
+   "role_level": "low",
+   "score": 22,
+   "score_breakdown": {
+    "role": 10,
+    "geo": 0,
+    "city": 0,
+    "timing": 12
+   },
+   "timing": "summer",
+   "start": "2027",
+   "deadline": "",
+   "deadline_source": "",
+   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Hong-Kong-Intl-Commerce-Ctr/XMLNAME-2027-Summer-Internship---Client-Coverage--Xtrackers---Private-Wealth-Sales----Hong-Kong-SAR_R0445556-1",
+   "posted_at": "",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "active": true
+  },
+  {
+   "id": "scotiabank-49dabe815977",
+   "employer": "Scotiabank",
+   "employer_type": "intl_bank",
+   "platform": "successfactors",
+   "title": "Canadian Banking - Automotive Finance Internship/Co-op - Summer 2027",
+   "location": "Toronto, ON, CA",
+   "countries": [
+    "CA"
+   ],
+   "country_names": [
+    "Canada"
+   ],
+   "region": "Rest of world",
+   "family": "Markets (other)",
+   "role_level": "low",
+   "score": 22,
+   "score_breakdown": {
+    "role": 10,
+    "geo": 0,
+    "city": 0,
+    "timing": 12
+   },
+   "timing": "summer",
+   "start": "2027",
+   "deadline": "",
+   "deadline_source": "",
+   "url": "https://jobs.scotiabank.com/job/Toronto-Canadian-Banking-Automotive-Finance-InternshipCo-op-Summer-2027-ON/608942617/",
+   "posted_at": "",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "active": true
+  },
+  {
+   "id": "scotiabank-38dbcf780bc3",
+   "employer": "Scotiabank",
+   "employer_type": "intl_bank",
+   "platform": "successfactors",
+   "title": "Canadian Banking - Automotive Finance Internship/Co-op - Summer 2027 - Anjou",
+   "location": "Anjou, QC, CA",
+   "countries": [
+    "US"
+   ],
+   "country_names": [
+    "United States"
+   ],
+   "region": "Rest of world",
+   "family": "Markets (other)",
+   "role_level": "low",
+   "score": 22,
+   "score_breakdown": {
+    "role": 10,
+    "geo": 0,
+    "city": 0,
+    "timing": 12
+   },
+   "timing": "summer",
+   "start": "2027",
+   "deadline": "",
+   "deadline_source": "",
+   "url": "https://jobs.scotiabank.com/job/Anjou-Canadian-Banking-Automotive-Finance-InternshipCo-op-Summer-2027-Anjou-QC/608884117/",
+   "posted_at": "",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "active": true
+  },
+  {
+   "id": "scotiabank-1b8f4ce3a88d",
+   "employer": "Scotiabank",
+   "employer_type": "intl_bank",
+   "platform": "successfactors",
+   "title": "Canadian Banking - Finance Internship/Co-op - Summer 2027",
+   "location": "Toronto, ON, CA",
+   "countries": [
+    "CA"
+   ],
+   "country_names": [
+    "Canada"
+   ],
+   "region": "Rest of world",
+   "family": "Markets (other)",
+   "role_level": "low",
+   "score": 22,
+   "score_breakdown": {
+    "role": 10,
+    "geo": 0,
+    "city": 0,
+    "timing": 12
+   },
+   "timing": "summer",
+   "start": "2027",
+   "deadline": "",
+   "deadline_source": "",
+   "url": "https://jobs.scotiabank.com/job/Toronto-Canadian-Banking-Finance-InternshipCo-op-Summer-2027-ON/608954717/",
+   "posted_at": "",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "active": true
+  },
+  {
+   "id": "scotiabank-c8b135d082f6",
+   "employer": "Scotiabank",
+   "employer_type": "intl_bank",
+   "platform": "successfactors",
+   "title": "Cedar Leaf Capital Inc. - Debt Capital Markets Intern/Co-Op - Summer 2027",
+   "location": "Toronto, ON, CA",
+   "countries": [
+    "CA"
+   ],
+   "country_names": [
+    "Canada"
+   ],
+   "region": "Rest of world",
+   "family": "Markets (other)",
+   "role_level": "low",
+   "score": 22,
+   "score_breakdown": {
+    "role": 10,
+    "geo": 0,
+    "city": 0,
+    "timing": 12
+   },
+   "timing": "summer",
+   "start": "2027",
+   "deadline": "",
+   "deadline_source": "",
+   "url": "https://jobs.scotiabank.com/job/Toronto-Cedar-Leaf-Capital-Inc_-Debt-Capital-Markets-InternCo-Op-Summer-2027-ON/608938917/",
+   "posted_at": "",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "active": true
+  },
+  {
+   "id": "scotiabank-fc581ed50351",
+   "employer": "Scotiabank",
+   "employer_type": "intl_bank",
+   "platform": "successfactors",
+   "title": "GBM - Business Risk Management - Internship/Co-op - Summer 2027",
+   "location": "Toronto, ON, CA",
+   "countries": [
+    "CA"
+   ],
+   "country_names": [
+    "Canada"
+   ],
+   "region": "Rest of world",
+   "family": "Risk",
+   "role_level": "low",
+   "score": 22,
+   "score_breakdown": {
+    "role": 10,
+    "geo": 0,
+    "city": 0,
+    "timing": 12
+   },
+   "timing": "summer",
+   "start": "2027",
+   "deadline": "",
+   "deadline_source": "",
+   "url": "https://jobs.scotiabank.com/job/Toronto-GBM-Business-Risk-Management-InternshipCo-op-Summer-2027-ON/608938517/",
+   "posted_at": "",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "active": true
+  },
+  {
+   "id": "scotiabank-dea08f7b59cd",
+   "employer": "Scotiabank",
+   "employer_type": "intl_bank",
+   "platform": "successfactors",
+   "title": "Services bancaires canadiens - Stage en Financement Automobile - Été 2027 - Anjou",
+   "location": "Anjou, QC, CA",
+   "countries": [
+    "US"
+   ],
+   "country_names": [
+    "United States"
+   ],
+   "region": "Rest of world",
+   "family": "Treasury",
+   "role_level": "low",
+   "score": 22,
+   "score_breakdown": {
+    "role": 10,
+    "geo": 0,
+    "city": 0,
+    "timing": 12
+   },
+   "timing": "summer",
+   "start": "2027",
+   "deadline": "",
+   "deadline_source": "",
+   "url": "https://jobs.scotiabank.com/job/Anjou-Services-bancaires-canadiens-Stage-en-Financement-Automobile-%C3%89t%C3%A9-2027-Anjou-QC/608884017/",
+   "posted_at": "",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "active": true
+  },
+  {
+   "id": "scotiabank-38ecea5536f1",
+   "employer": "Scotiabank",
+   "employer_type": "intl_bank",
+   "platform": "successfactors",
+   "title": "Wealth Management - Finance Internship/Co-op - Summer 2027",
+   "location": "Toronto, ON, CA",
+   "countries": [
+    "CA"
+   ],
+   "country_names": [
+    "Canada"
+   ],
+   "region": "Rest of world",
+   "family": "Markets (other)",
+   "role_level": "low",
+   "score": 22,
+   "score_breakdown": {
+    "role": 10,
+    "geo": 0,
+    "city": 0,
+    "timing": 12
+   },
+   "timing": "summer",
+   "start": "2027",
+   "deadline": "",
+   "deadline_source": "",
+   "url": "https://jobs.scotiabank.com/job/Toronto-Wealth-Management-Finance-InternshipCo-op-Summer-2027-ON/608660017/",
+   "posted_at": "",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "active": true
+  },
+  {
+   "id": "scotiabank-0d11f7cce721",
+   "employer": "Scotiabank",
+   "employer_type": "intl_bank",
+   "platform": "successfactors",
+   "title": "Wealth Management - Financial Planner Internship/Co-op - Summer 2027",
+   "location": "Toronto, ON, CA",
+   "countries": [
+    "CA"
+   ],
+   "country_names": [
+    "Canada"
+   ],
+   "region": "Rest of world",
+   "family": "Markets (other)",
+   "role_level": "low",
+   "score": 22,
+   "score_breakdown": {
+    "role": 10,
+    "geo": 0,
+    "city": 0,
+    "timing": 12
+   },
+   "timing": "summer",
+   "start": "2027",
+   "deadline": "",
+   "deadline_source": "",
+   "url": "https://jobs.scotiabank.com/job/Toronto-Wealth-Management-Financial-Planner-InternshipCo-op-Summer-2027-ON/608859817/",
+   "posted_at": "",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "active": true
+  },
+  {
+   "id": "deutsche-bank-4800edbeea00",
+   "employer": "Deutsche Bank",
+   "employer_type": "intl_bank",
+   "platform": "workday",
+   "title": "Latam GEM Credit Flow Corporate Intern",
+   "location": "Brazil, Sao Paulo, Offsite",
+   "countries": [
+    "BR"
+   ],
+   "country_names": [
+    "Brazil"
+   ],
+   "region": "Rest of world",
+   "family": "Markets (other)",
+   "role_level": "low",
+   "score": 10,
+   "score_breakdown": {
+    "role": 10,
+    "geo": 0,
+    "city": 0,
+    "timing": 0
+   },
+   "timing": "unknown",
+   "start": "",
+   "deadline": "",
+   "deadline_source": "",
+   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Brazil-Sao-Paulo-Offsite/Latam-GEM-Credit-Flow-Corporate-Intern_R0452242-1",
+   "posted_at": "2026-11-19",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "active": true
+  },
+  {
+   "id": "schonfeld-a223e8bfdd2c",
+   "employer": "Schonfeld",
+   "employer_type": "hedge_fund",
+   "platform": "greenhouse",
+   "title": "2027 LATAM Investment Analyst Intern",
+   "location": "São Paulo, Brazil",
+   "countries": [
+    "BR"
+   ],
+   "country_names": [
+    "Brazil"
+   ],
+   "region": "Rest of world",
+   "family": "Markets (other)",
+   "role_level": "low",
+   "score": 10,
+   "score_breakdown": {
+    "role": 10,
+    "geo": 0,
+    "city": 0,
+    "timing": 0
+   },
+   "timing": "unknown",
+   "start": "2027",
+   "deadline": "",
+   "deadline_source": "",
+   "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8485266",
+   "posted_at": "2026-12-14",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "active": true
+  }
+ ]
 }
