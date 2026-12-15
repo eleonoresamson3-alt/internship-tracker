@@ -1,416 +1,405 @@
 {
- "generated_at": "2026-12-13T19:08:01+00:00",
+ "generated_at": "2026-12-14T20:56:44+00:00",
  "employers_total": 143,
- "employers_failed": 54,
+ "employers_failed": 51,
  "errors": [
   {
    "employer": "Morgan Stanley",
    "platform": "workday",
    "careers_url": "https://www.morganstanley.com/careers/students-graduates",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ms.wd5.myworkdayjobs.com/wday/cxs/ms/External/jobs",
-   "at": "2026-12-13T19:08:01+00:00"
+   "at": "2026-12-14T20:56:44+00:00"
   },
   {
    "employer": "Citi",
    "platform": "workday",
    "careers_url": "https://jobs.citi.com/",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/jobs",
-   "at": "2026-12-13T19:08:01+00:00"
+   "at": "2026-12-14T20:56:44+00:00"
   },
   {
    "employer": "Barclays",
    "platform": "workday",
    "careers_url": "https://search.jobs.barclays/",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://barclays.wd3.myworkdayjobs.com/wday/cxs/barclays/External_Career_Site_Barclays/jobs",
-   "at": "2026-12-13T19:08:01+00:00"
-  },
-  {
-   "employer": "Deutsche Bank",
-   "platform": "workday",
-   "careers_url": "https://careers.db.com/",
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://db.wd3.myworkdayjobs.com/wday/cxs/db/DBWebsite/jobs",
-   "at": "2026-12-13T19:08:01+00:00"
+   "at": "2026-12-14T20:56:44+00:00"
   },
   {
    "employer": "Mizuho",
    "platform": "workday",
    "careers_url": "https://www.mizuhogroup.com/emea/careers",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mizuho.wd1.myworkdayjobs.com/wday/cxs/mizuho/mizuhoamericas/jobs",
-   "at": "2026-12-13T19:08:02+00:00"
+   "at": "2026-12-14T20:56:45+00:00"
   },
   {
    "employer": "MUFG",
    "platform": "workday",
    "careers_url": "https://www.mufgemea.com/careers/",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mufgub.wd3.myworkdayjobs.com/wday/cxs/mufgub/MUFG-Careers/jobs",
-   "at": "2026-12-13T19:08:03+00:00"
-  },
-  {
-   "employer": "Santander CIB",
-   "platform": "workday",
-   "careers_url": "https://www.santandercib.com/careers",
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://santander.wd3.myworkdayjobs.com/wday/cxs/santander/SantanderCareers/jobs",
-   "at": "2026-12-13T19:08:09+00:00"
+   "at": "2026-12-14T20:56:46+00:00"
   },
   {
    "employer": "RBC Capital Markets",
    "platform": "workday",
    "careers_url": "https://jobs.rbc.com/ca/en",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rbc.wd3.myworkdayjobs.com/wday/cxs/rbc/RBCGLOBAL1/jobs",
-   "at": "2026-12-13T19:08:17+00:00"
+   "at": "2026-12-14T20:57:01+00:00"
   },
   {
    "employer": "State Street",
    "platform": "workday",
    "careers_url": "https://careers.statestreet.com/",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://statestreet.wd1.myworkdayjobs.com/wday/cxs/statestreet/Global/jobs",
-   "at": "2026-12-13T19:08:19+00:00"
+   "at": "2026-12-14T20:57:02+00:00"
   },
   {
    "employer": "Lloyds Banking Group",
    "platform": "workday",
    "careers_url": "https://www.lloydsbankinggroup.com/careers.html",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://lbg.wd3.myworkdayjobs.com/wday/cxs/lbg/lbg_Careers/jobs",
-   "at": "2026-12-13T19:08:21+00:00"
+   "at": "2026-12-14T20:57:08+00:00"
   },
   {
    "employer": "TD Securities",
    "platform": "workday",
    "careers_url": "https://jobs.td.com/",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://td.wd3.myworkdayjobs.com/wday/cxs/td/TD_Bank_Careers/jobs",
-   "at": "2026-12-13T19:08:30+00:00"
+   "at": "2026-12-14T20:57:14+00:00"
   },
   {
    "employer": "Daiwa",
    "platform": "teamtailor",
    "careers_url": "https://www.daiwa-cm.com/careers",
    "error": "RobotsDisallowed: robots.txt disallows https://daiwa.teamtailor.com/jobs.rss",
-   "at": "2026-12-13T19:08:35+00:00"
+   "at": "2026-12-14T20:57:20+00:00"
   },
   {
    "employer": "BlackRock",
    "platform": "workday",
    "careers_url": "https://careers.blackrock.com/",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blackrock.wd1.myworkdayjobs.com/wday/cxs/blackrock/BlackRock_Professional/jobs",
-   "at": "2026-12-13T19:08:37+00:00"
+   "at": "2026-12-14T20:57:24+00:00"
   },
   {
    "employer": "PIMCO",
    "platform": "workday",
    "careers_url": "https://www.pimco.com/en-us/careers",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://pimco.wd1.myworkdayjobs.com/wday/cxs/pimco/pimco-careers/jobs",
-   "at": "2026-12-13T19:08:43+00:00"
+   "at": "2026-12-14T20:57:27+00:00"
   },
   {
    "employer": "Fidelity International",
    "platform": "workday",
    "careers_url": "https://careers.fidelityinternational.com/",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://fil.wd3.myworkdayjobs.com/wday/cxs/fil/001/jobs",
-   "at": "2026-12-13T19:08:47+00:00"
+   "at": "2026-12-14T20:57:31+00:00"
   },
   {
    "employer": "Invesco",
    "platform": "workday",
    "careers_url": "https://careers.invesco.com/",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://invesco.wd1.myworkdayjobs.com/wday/cxs/invesco/IVZ/jobs",
-   "at": "2026-12-13T19:08:48+00:00"
+   "at": "2026-12-14T20:57:34+00:00"
   },
   {
    "employer": "M&G",
    "platform": "workday",
    "careers_url": "https://www.mandg.com/careers",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mgpru.wd3.myworkdayjobs.com/wday/cxs/mgpru/mandgprudential/jobs",
-   "at": "2026-12-13T19:08:48+00:00"
+   "at": "2026-12-14T20:57:34+00:00"
   },
   {
    "employer": "Aviva Investors",
    "platform": "workday",
    "careers_url": "https://www.avivainvestors.com/en-gb/about/careers/",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://aviva.wd1.myworkdayjobs.com/wday/cxs/aviva/Aviva_Investors_External/jobs",
-   "at": "2026-12-13T19:08:49+00:00"
+   "at": "2026-12-14T20:57:40+00:00"
+  },
+  {
+   "employer": "Arrowstreet Capital",
+   "platform": "workday",
+   "careers_url": "https://www.arrowstreetcapital.com/careers",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://arrowstreetcapital.wd5.myworkdayjobs.com/wday/cxs/arrowstreetcapital/Campus_Careers/jobs",
+   "at": "2026-12-14T20:57:44+00:00"
   },
   {
    "employer": "EDF Trading",
    "platform": "workday",
    "careers_url": "https://www.edftrading.com/careers/",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://edftrading.wd1.myworkdayjobs.com/wday/cxs/edftrading/EDFTrading/jobs",
-   "at": "2026-12-13T19:09:23+00:00"
+   "at": "2026-12-14T20:58:12+00:00"
   },
   {
    "employer": "Trafigura",
    "platform": "workday",
    "careers_url": "https://www.trafigura.com/careers/",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://trafigura.wd3.myworkdayjobs.com/wday/cxs/trafigura/TrafiguraCareerSite/jobs",
-   "at": "2026-12-13T19:09:25+00:00"
+   "at": "2026-12-14T20:58:14+00:00"
   },
   {
    "employer": "Gunvor",
    "platform": "workday",
    "careers_url": "https://gunvorgroup.com/careers/",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://gunvor.wd3.myworkdayjobs.com/wday/cxs/gunvor/Gunvor_Careers/jobs",
-   "at": "2026-12-13T19:09:26+00:00"
+   "at": "2026-12-14T20:58:15+00:00"
   },
   {
    "employer": "Shell Trading",
    "platform": "workday",
    "careers_url": "https://www.shell.com/careers.html",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://shell.wd3.myworkdayjobs.com/wday/cxs/shell/ShellCareers/jobs",
-   "at": "2026-12-13T19:09:28+00:00"
+   "at": "2026-12-14T20:58:15+00:00"
   },
   {
    "employer": "Euronext",
    "platform": "workday",
    "careers_url": "https://www.euronext.com/en/about/careers",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://hrhub.wd3.myworkdayjobs.com/wday/cxs/hrhub/Euronext_Career_Page/jobs",
-   "at": "2026-12-13T19:09:28+00:00"
+   "at": "2026-12-14T20:58:16+00:00"
   },
   {
    "employer": "LSEG",
    "platform": "workday",
    "careers_url": "https://www.lseg.com/en/careers",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://lseg.wd3.myworkdayjobs.com/wday/cxs/lseg/Careers/jobs",
-   "at": "2026-12-13T19:09:29+00:00"
+   "at": "2026-12-14T20:58:20+00:00"
   },
   {
    "employer": "CME Group",
    "platform": "workday",
    "careers_url": "https://www.cmegroup.com/careers.html",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cmegroup.wd1.myworkdayjobs.com/wday/cxs/cmegroup/cme_careers/jobs",
-   "at": "2026-12-13T19:09:31+00:00"
+   "at": "2026-12-14T20:58:29+00:00"
   },
   {
    "employer": "Murex",
    "platform": "workday",
    "careers_url": "https://www.murex.com/",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://murex.wd3.myworkdayjobs.com/wday/cxs/murex/MurexCareerPage1/jobs",
-   "at": "2026-12-13T19:09:40+00:00"
+   "at": "2026-12-14T20:58:30+00:00"
   },
   {
    "employer": "S&P Global",
    "platform": "workday",
    "careers_url": "https://careers.spglobal.com/",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://spgi.wd5.myworkdayjobs.com/wday/cxs/spgi/SPGI_Careers/jobs",
-   "at": "2026-12-13T19:09:43+00:00"
+   "at": "2026-12-14T20:58:33+00:00"
   },
   {
    "employer": "Banque de France",
    "platform": "workday",
    "careers_url": "https://www.banque-france.fr/",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bdf.wd103.myworkdayjobs.com/wday/cxs/bdf/recrutement-banque-de-France/jobs",
-   "at": "2026-12-13T19:09:48+00:00"
+   "at": "2026-12-14T20:58:45+00:00"
   },
   {
    "employer": "FCA",
    "platform": "workday",
    "careers_url": "https://www.fca.org.uk/careers",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://fca.wd3.myworkdayjobs.com/wday/cxs/fca/FCA_Careers/jobs",
-   "at": "2026-12-13T19:09:56+00:00"
+   "at": "2026-12-14T20:58:49+00:00"
   },
   {
    "employer": "PwC",
    "platform": "workday",
    "careers_url": "https://www.pwc.fr/",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Campus_Careers/jobs",
-   "at": "2026-12-13T19:10:02+00:00"
+   "at": "2026-12-14T20:58:55+00:00"
   },
   {
    "employer": "Accenture",
    "platform": "workday",
    "careers_url": "https://www.accenture.com/fr-fr/careers",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/AccentureCareers/jobs",
-   "at": "2026-12-13T19:10:06+00:00"
+   "at": "2026-12-14T20:59:00+00:00"
   },
   {
    "employer": "Lombard Odier",
    "platform": "workday",
    "careers_url": "https://www.lombardodier.com/",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://lombardodier.wd3.myworkdayjobs.com/wday/cxs/lombardodier/Lombard_Odier_Careers/jobs",
-   "at": "2026-12-13T19:10:09+00:00"
+   "at": "2026-12-14T20:59:05+00:00"
   },
   {
    "employer": "Vontobel",
    "platform": "workday",
    "careers_url": "https://www.vontobel.com/en-ch/about-vontobel/careers/",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://vontobel.wd3.myworkdayjobs.com/wday/cxs/vontobel/Vontobel_External_Career/jobs",
-   "at": "2026-12-13T19:10:11+00:00"
+   "at": "2026-12-14T20:59:06+00:00"
   },
   {
    "employer": "BBVA",
    "platform": "workday",
    "careers_url": "https://careers.bbva.com/",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bbva.wd3.myworkdayjobs.com/wday/cxs/bbva/BBVA/jobs",
-   "at": "2026-12-13T19:10:24+00:00"
+   "at": "2026-12-14T20:59:18+00:00"
   },
   {
    "employer": "Muzinich",
    "platform": "workday",
    "careers_url": "https://www.muzinich.com/careers",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://muzinich.wd5.myworkdayjobs.com/wday/cxs/muzinich/muzinichcareers/jobs",
-   "at": "2026-12-13T19:10:27+00:00"
+   "at": "2026-12-14T20:59:21+00:00"
   },
   {
    "employer": "Nasdaq (Calypso / Adenza)",
    "platform": "workday",
    "careers_url": "https://www.nasdaq.com/about/careers",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nasdaq.wd1.myworkdayjobs.com/wday/cxs/nasdaq/Global_External_Site/jobs",
-   "at": "2026-12-13T19:10:37+00:00"
+   "at": "2026-12-14T20:59:32+00:00"
   },
   {
    "employer": "Commonwealth Bank",
    "platform": "workday",
    "careers_url": "https://www.commbank.com.au/about-us/careers.html",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cba.wd3.myworkdayjobs.com/wday/cxs/cba/CommBank_Careers/jobs",
-   "at": "2026-12-13T19:10:41+00:00"
+   "at": "2026-12-14T20:59:35+00:00"
   },
   {
    "employer": "AllianceBernstein",
    "platform": "workday",
    "careers_url": "https://www.alliancebernstein.com/corporate/en/careers.html",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abglobal.wd1.myworkdayjobs.com/wday/cxs/abglobal/alliancebernsteincareers/jobs",
-   "at": "2026-12-13T19:10:43+00:00"
+   "at": "2026-12-14T20:59:38+00:00"
   },
   {
    "employer": "Wellington Management",
    "platform": "workday",
    "careers_url": "https://www.wellington.com/en/careers",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://wellington.wd5.myworkdayjobs.com/wday/cxs/wellington/External/jobs",
-   "at": "2026-12-13T19:10:44+00:00"
-  },
-  {
-   "employer": "T. Rowe Price",
-   "platform": "workday",
-   "careers_url": "https://www.troweprice.com/corporate/careers",
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://troweprice.wd5.myworkdayjobs.com/wday/cxs/troweprice/TRowePrice/jobs",
-   "at": "2026-12-13T19:10:48+00:00"
+   "at": "2026-12-14T20:59:48+00:00"
   },
   {
    "employer": "Capital Group",
    "platform": "workday",
    "careers_url": "https://www.capitalgroup.com/about-us/careers.html",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://capgroup.wd1.myworkdayjobs.com/wday/cxs/capgroup/capitalgroupcareers/jobs",
-   "at": "2026-12-13T19:10:54+00:00"
+   "at": "2026-12-14T20:59:49+00:00"
   },
   {
    "employer": "Northern Trust",
    "platform": "workday",
    "careers_url": "https://careers.northerntrust.com/",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ntrs.wd1.myworkdayjobs.com/wday/cxs/ntrs/northerntrust/jobs",
-   "at": "2026-12-13T19:11:00+00:00"
-  },
-  {
-   "employer": "Aberdeen",
-   "platform": "workday",
-   "careers_url": "https://www.aberdeenplc.com/en-gb/careers",
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://abrdn.wd3.myworkdayjobs.com/wday/cxs/abrdn/abrdn/jobs",
-   "at": "2026-12-13T19:11:00+00:00"
+   "at": "2026-12-14T20:59:54+00:00"
   },
   {
    "employer": "Kering",
    "platform": "workday",
    "careers_url": "https://www.kering.com/en/talent/job-offers/",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://kering.wd3.myworkdayjobs.com/wday/cxs/kering/Kering/jobs",
-   "at": "2026-12-13T19:11:05+00:00"
+   "at": "2026-12-14T21:00:04+00:00"
   },
   {
    "employer": "Pernod Ricard",
    "platform": "workday",
    "careers_url": "https://www.pernod-ricard.com/en/careers",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://pernodricard.wd3.myworkdayjobs.com/wday/cxs/pernodricard/pernod-ricard/jobs",
-   "at": "2026-12-13T19:11:06+00:00"
+   "at": "2026-12-14T21:00:04+00:00"
   },
   {
    "employer": "Airbus",
    "platform": "workday",
    "careers_url": "https://www.airbus.com/en/careers",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/Airbus/jobs",
-   "at": "2026-12-13T19:11:07+00:00"
+   "at": "2026-12-14T21:00:05+00:00"
   },
   {
    "employer": "Thales",
    "platform": "workday",
    "careers_url": "https://careers.thalesgroup.com/",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://thales.wd3.myworkdayjobs.com/wday/cxs/thales/Careers/jobs",
-   "at": "2026-12-13T19:11:11+00:00"
+   "at": "2026-12-14T21:00:05+00:00"
   },
   {
    "employer": "Michelin",
    "platform": "workday",
    "careers_url": "https://recrutement.michelin.fr/",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://michelinhr.wd3.myworkdayjobs.com/wday/cxs/michelinhr/Michelin/jobs",
-   "at": "2026-12-13T19:11:18+00:00"
+   "at": "2026-12-14T21:00:06+00:00"
   },
   {
    "employer": "Sanofi",
    "platform": "workday",
    "careers_url": "https://jobs.sanofi.com/",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sanofi.wd3.myworkdayjobs.com/wday/cxs/sanofi/SanofiCareers/jobs",
-   "at": "2026-12-13T19:11:24+00:00"
+   "at": "2026-12-14T21:00:11+00:00"
   },
   {
    "employer": "Air Liquide",
    "platform": "workday",
    "careers_url": "https://www.airliquide.com/careers",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://airliquidehr.wd3.myworkdayjobs.com/wday/cxs/airliquidehr/AirLiquideExternalCareer/jobs",
-   "at": "2026-12-13T19:11:24+00:00"
+   "at": "2026-12-14T21:00:22+00:00"
   },
   {
    "employer": "Unilever",
    "platform": "workday",
    "careers_url": "https://careers.unilever.com/",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs",
-   "at": "2026-12-13T19:11:36+00:00"
+   "at": "2026-12-14T21:00:22+00:00"
   },
   {
    "employer": "Novartis",
    "platform": "workday",
    "careers_url": "https://www.novartis.com/careers",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://novartis.wd3.myworkdayjobs.com/wday/cxs/novartis/Novartis_Careers/jobs",
-   "at": "2026-12-13T19:11:42+00:00"
+   "at": "2026-12-14T21:00:39+00:00"
   },
   {
    "employer": "Philips",
    "platform": "workday",
    "careers_url": "https://www.careers.philips.com/",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://philips.wd3.myworkdayjobs.com/wday/cxs/philips/jobs-and-careers/jobs",
-   "at": "2026-12-13T19:11:49+00:00"
+   "at": "2026-12-14T21:00:51+00:00"
   },
   {
    "employer": "Diageo",
    "platform": "workday",
    "careers_url": "https://www.diageo.com/en/careers",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://diageo.wd3.myworkdayjobs.com/wday/cxs/diageo/Diageo_Careers/jobs",
-   "at": "2026-12-13T19:11:54+00:00"
+   "at": "2026-12-14T21:00:54+00:00"
   }
  ],
  "stats": [
   {
    "employer": "Groupe Crédit Agricole",
-   "fetched": 8,
-   "kept": 2
+   "fetched": 7,
+   "kept": 1
   },
   {
    "employer": "JPMorgan",
-   "fetched": 507,
+   "fetched": 505,
    "kept": 10
   },
   {
    "employer": "Bank of America",
-   "fetched": 5,
+   "fetched": 4,
    "kept": 1
   },
   {
+   "employer": "Deutsche Bank",
+   "fetched": 27,
+   "kept": 12
+  },
+  {
    "employer": "Nomura",
-   "fetched": 11,
-   "kept": 2
+   "fetched": 9,
+   "kept": 0
+  },
+  {
+   "employer": "Santander CIB",
+   "fetched": 9,
+   "kept": 1
   },
   {
    "employer": "Jefferies",
-   "fetched": 32,
-   "kept": 7
+   "fetched": 33,
+   "kept": 8
   },
   {
    "employer": "BNY",
-   "fetched": 286,
+   "fetched": 287,
    "kept": 1
   },
   {
@@ -425,8 +414,8 @@
   },
   {
    "employer": "Scotiabank",
-   "fetched": 300,
-   "kept": 9
+   "fetched": 316,
+   "kept": 14
   },
   {
    "employer": "Kepler Cheuvreux",
@@ -436,7 +425,7 @@
   {
    "employer": "Amundi",
    "fetched": 36,
-   "kept": 10
+   "kept": 11
   },
   {
    "employer": "Rothschild & Co",
@@ -450,12 +439,12 @@
   },
   {
    "employer": "Schroders",
-   "fetched": 42,
+   "fetched": 40,
    "kept": 3
   },
   {
    "employer": "Man Group",
-   "fetched": 55,
+   "fetched": 54,
    "kept": 1
   },
   {
@@ -464,23 +453,18 @@
    "kept": 1
   },
   {
-   "employer": "Arrowstreet Capital",
-   "fetched": 4,
-   "kept": 3
-  },
-  {
    "employer": "Squarepoint",
    "fetched": 86,
    "kept": 1
   },
   {
    "employer": "Qube Research & Technologies",
-   "fetched": 211,
+   "fetched": 210,
    "kept": 5
   },
   {
    "employer": "Jane Street",
-   "fetched": 220,
+   "fetched": 218,
    "kept": 9
   },
   {
@@ -490,7 +474,7 @@
   },
   {
    "employer": "IMC",
-   "fetched": 138,
+   "fetched": 140,
    "kept": 6
   },
   {
@@ -505,7 +489,7 @@
   },
   {
    "employer": "DRW",
-   "fetched": 144,
+   "fetched": 147,
    "kept": 4
   },
   {
@@ -520,17 +504,17 @@
   },
   {
    "employer": "Tower Research",
-   "fetched": 90,
+   "fetched": 89,
    "kept": 8
   },
   {
    "employer": "Jump Trading",
-   "fetched": 71,
-   "kept": 7
+   "fetched": 67,
+   "kept": 6
   },
   {
    "employer": "Point72",
-   "fetched": 199,
+   "fetched": 198,
    "kept": 16
   },
   {
@@ -545,7 +529,7 @@
   },
   {
    "employer": "Maven Securities",
-   "fetched": 33,
+   "fetched": 34,
    "kept": 2
   },
   {
@@ -565,12 +549,12 @@
   },
   {
    "employer": "Virtu Financial",
-   "fetched": 39,
+   "fetched": 38,
    "kept": 4
   },
   {
    "employer": "Schonfeld",
-   "fetched": 64,
+   "fetched": 63,
    "kept": 3
   },
   {
@@ -585,7 +569,7 @@
   },
   {
    "employer": "Numerix",
-   "fetched": 11,
+   "fetched": 12,
    "kept": 0
   },
   {
@@ -600,22 +584,22 @@
   },
   {
    "employer": "SCOR",
-   "fetched": 137,
+   "fetched": 144,
    "kept": 11
   },
   {
    "employer": "Zurich",
-   "fetched": 285,
+   "fetched": 283,
    "kept": 5
   },
   {
    "employer": "BCE (ECB)",
-   "fetched": 3,
+   "fetched": 4,
    "kept": 0
   },
   {
    "employer": "Bank of England",
-   "fetched": 21,
+   "fetched": 24,
    "kept": 0
   },
   {
@@ -635,7 +619,7 @@
   },
   {
    "employer": "Forvis Mazars",
-   "fetched": 83,
+   "fetched": 85,
    "kept": 0
   },
   {
@@ -645,37 +629,37 @@
   },
   {
    "employer": "Zanders",
-   "fetched": 32,
-   "kept": 1
+   "fetched": 31,
+   "kept": 0
   },
   {
    "employer": "Euroclear",
-   "fetched": 55,
+   "fetched": 57,
    "kept": 3
   },
   {
    "employer": "DZ Bank",
-   "fetched": 16,
-   "kept": 0
+   "fetched": 19,
+   "kept": 1
   },
   {
    "employer": "UniCredit",
-   "fetched": 12,
-   "kept": 5
+   "fetched": 14,
+   "kept": 6
   },
   {
    "employer": "Raiffeisen Bank International",
-   "fetched": 26,
+   "fetched": 24,
    "kept": 0
   },
   {
    "employer": "WorldQuant",
-   "fetched": 81,
+   "fetched": 80,
    "kept": 2
   },
   {
    "employer": "Voleon",
-   "fetched": 61,
+   "fetched": 60,
    "kept": 2
   },
   {
@@ -715,7 +699,7 @@
   },
   {
    "employer": "Capco",
-   "fetched": 698,
+   "fetched": 692,
    "kept": 0
   },
   {
@@ -725,7 +709,7 @@
   },
   {
    "employer": "Grant Thornton",
-   "fetched": 49,
+   "fetched": 48,
    "kept": 0
   },
   {
@@ -735,7 +719,7 @@
   },
   {
    "employer": "Flowdesk",
-   "fetched": 10,
+   "fetched": 9,
    "kept": 0
   },
   {
@@ -755,7 +739,7 @@
   },
   {
    "employer": "Paradigm",
-   "fetched": 4,
+   "fetched": 5,
    "kept": 0
   },
   {
@@ -765,18 +749,28 @@
   },
   {
    "employer": "Cboe",
-   "fetched": 97,
+   "fetched": 96,
    "kept": 2
   },
   {
    "employer": "Clear Street",
-   "fetched": 27,
+   "fetched": 29,
    "kept": 0
+  },
+  {
+   "employer": "T. Rowe Price",
+   "fetched": 1,
+   "kept": 1
   },
   {
    "employer": "Franklin Templeton",
    "fetched": 100,
-   "kept": 3
+   "kept": 2
+  },
+  {
+   "employer": "Aberdeen",
+   "fetched": 0,
+   "kept": 0
   },
   {
    "employer": "Winton",
@@ -790,7 +784,7 @@
   },
   {
    "employer": "Capstone Investment Advisors",
-   "fetched": 7,
+   "fetched": 6,
    "kept": 0
   },
   {
@@ -800,7 +794,7 @@
   },
   {
    "employer": "LVMH",
-   "fetched": 34,
+   "fetched": 36,
    "kept": 0
   },
   {
@@ -810,17 +804,17 @@
   },
   {
    "employer": "Alstom",
-   "fetched": 363,
+   "fetched": 367,
    "kept": 1
   },
   {
    "employer": "Siemens",
-   "fetched": 21,
+   "fetched": 22,
    "kept": 0
   },
   {
    "employer": "Volkswagen Financial Services",
-   "fetched": 99,
+   "fetched": 98,
    "kept": 0
   },
   {
