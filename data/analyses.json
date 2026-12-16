@@ -1,6 +1,184 @@
 {
  "days": [
   {
+   "date": "2026-12-16",
+   "generated_at": "2026-12-16T05:55:00+00:00",
+   "brief": [
+    "BCE : le FT parle de « la dernière hausse de taux sous Lagarde » pour la réunion de jeudi 17 décembre (L'Agefi : de 2,50 % à 2,75 % pour le taux de dépôt) ; nos séries donnent encore 2,5 %. Au Royaume-Uni, les salaires progressent moins vite que l'inflation pour la première fois depuis 2023, à la veille de la décision de la BoE (FT).",
+    "Actions : nouvelle baisse : au 14 décembre, S&P 500 à 6 984,58 (-1,15 %) et Nasdaq à 23 308,75 (-1,18 %) ; Dow Jones à 47 713,51 (-1,62 %) et Nikkei à 58 198,21 (-0,83 %) au 15 décembre ; VIX à 24,61 (+5,85 %) au 14 décembre. L'action Nvidia a perdu 50 % en moins de 50 séances (MarketWatch).",
+    "Taux : OAT 10 ans à 4,396 % (-49,2 points de base sur un mois) et Bund à 3,17 % au 15 décembre, soit environ 123 points de base d'écart ; 2 ans américain à 4,72 % et 10 ans à 4,86 % au 14 décembre. Le FT note que les marchés de paris sur les candidats à la présidentielle influencent les rendements français. En Chine, le 10 ans tombe à 1,5 %, un record, les investisseurs pariant sur la déflation (FT).",
+    "Produits structurés : UBS AM lance un ETF Ucits à revenu fondé sur des autocallables américains (L'Agefi) ; Robeco propose une stratégie haut rendement sans dérivés visant 6 à 8 % de distribution annuelle.",
+    "Autres : première émission tokenisée de NEU CP le 15 décembre (Banque de France, Euroclear) ; la RBA a vendu près de la moitié de ses réserves d'or (FT) ; EUR/USD à 1,0733 au 15 décembre."
+   ],
+   "articles": [
+    {
+     "title": "BCE : « dernière hausse sous Lagarde » jeudi ; la BoE sous pression des salaires et du pétrole",
+     "theme": "central_banks",
+     "lead": "Deux banques centrales européennes décident cette semaine alors que l'énergie se détend.",
+     "what": "Selon le FT, la réunion de la BCE de jeudi 17 décembre marque la dernière hausse de taux sous la présidence de Christine Lagarde ; L'Agefi chiffrait la hausse attendue à 25 points de base, de 2,50 % à 2,75 % pour le taux de dépôt. Le FT indique par ailleurs que les salaires britanniques n'ont pas suivi l'inflation pour la première fois depuis 2023, à quelques jours de la décision de la Banque d'Angleterre ; lundi, il rapportait que la baisse du pétrole et les perspectives salariales réduisaient la probabilité d'une hausse britannique. Le FT juge aussi que l'indépendance de la Fed a triomphé de Donald Trump, dont les initiatives agressives n'ont rien changé. Dans nos données, le Bund 2 ans est à 2,95 % et le 10 ans à 3,17 % au 15 décembre, l'OAT à 4,396 %, le 2 ans américain à 4,72 % et le 10 ans à 4,86 % au 14 décembre ; EUR/USD à 1,0733.",
+     "why": "Un taux de dépôt de 2,75 % reste inférieur à l'inflation de la zone euro (3,7 % en novembre selon le FT) : le taux réel est négatif, ce qui explique la poursuite des hausses. En revanche, des salaires qui ne suivent pas l'inflation au Royaume-Uni réduisent le risque de boucle prix-salaires et permettent à la BoE d'hésiter. L'indépendance des banques centrales est la condition de leur crédibilité : le FT juge que la Fed l'a préservée.",
+     "impact": "Pour l'euro, une dernière hausse annoncée comme telle laisse la question de la suite (mars) ouverte : le ton de la conférence de presse comptera plus que la décision. Pour les gilts, la baisse du pétrole et des paris de hausse a fait passer le 10 ans sous 5 % selon le FT. Pour les produits structurés en euros, des taux plus élevés rendent la protection du capital moins chère. Le changement de présidence de la BCE ajoute une incertitude de communication.",
+     "interview": {
+      "question": "Que signifie « dernière hausse » pour la communication de la BCE, et comment analysez-vous l'arbitrage entre salaires, inflation et taux dans la décision de la BoE ?",
+      "hints": [
+       "Taux réel et fonction de réaction.",
+       "Salaires et inflation de second tour.",
+       "Communication et guidance.",
+       "Effet sur la courbe et le change."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Guidance",
+       "definition": "Indications données par une banque centrale sur la trajectoire probable de ses taux, qui orientent les anticipations des marchés."
+      }
+     ],
+     "sources": [
+      {
+       "title": "European Central Bank's last rate rise under Lagarde",
+       "url": "https://www.ft.com/content/d5b70dfe-88df-47dd-a58a-b8472af7054f",
+       "source": "Financial Times"
+      },
+      {
+       "title": "UK wage growth fails to keep up with inflation for the first time since 2023",
+       "url": "https://www.ft.com/content/ed44fc87-7f44-49fb-ae80-bea4d91fd530?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Fed independence triumphs over Trump",
+       "url": "https://www.ft.com/content/d6a21f28-5ab1-4731-bed5-9d1cd9525148?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      },
+      {
+       "title": "La BCE se prépare à l'un de ses derniers tours de vis",
+       "url": "https://www.agefi.fr/news/economie-marches/la-bce-se-prepare-a-lun-de-ses-derniers-tours-de-vis",
+       "source": "L'Agefi"
+      }
+     ]
+    },
+    {
+     "title": "Nvidia a perdu 50 % en moins de 50 séances ; Wall Street recule encore, les investisseurs restent prudents",
+     "theme": "equities",
+     "lead": "Une nouvelle baisse des indices à une semaine de Noël, sur fond de réserves des investisseurs pour 2027.",
+     "what": "Dans nos données, le S&P 500 perd 1,15 % à 6 984,58 le 14 décembre (-7,63 % sur un mois), le Nasdaq 1,18 % à 23 308,75, le Dow Jones 1,62 % à 47 713,51 le 15 décembre (-8,85 % sur un mois), et le Nikkei 0,83 % à 58 198,21 ; le VIX gagne 5,85 % à 24,61. MarketWatch indique que l'action Nvidia a perdu 50 % en moins de 50 séances, des analystes recommandant la patience. L'Agefi écrit que les investisseurs gardent des réserves pour 2027 : les récents mouvements marqués sur les marchés actions ont été exacerbés par l'absence d'investisseurs qui veulent figer leurs portefeuilles et ne pas ajouter de risque après un second semestre difficile. Le FT se demande si les marchés offriront un « rallye du Père Noël ». Les cours du 15 décembre pour les indices américains ne figurent pas tous dans nos séries.",
+     "why": "Quand les investisseurs réduisent leurs positions en fin d'année, la faible liquidité amplifie les mouvements de prix : une baisse peut s'accélérer sans nouvelle information. La chute de Nvidia pèse sur les indices en raison de son poids élevé. Les analystes cités par MarketWatch voient un équilibre entre risques et fondamentaux, ce qui est une opinion, non une prévision.",
+     "impact": "Un VIX à 24,61 renchérit les options : les coupons d'autocalls sur indices américains sont plus élevés, mais les barrières sont plus proches après une baisse de près de 8 % en un mois. Pour les produits sur Nvidia, une perte de 50 % rend le franchissement de barrières plausible selon leur niveau d'émission. La faible liquidité de fin d'année peut accentuer les gaps. Les paniers worst-of technologiques restent corrélés.",
+     "interview": {
+      "question": "Pourquoi la liquidité de fin d'année amplifie-t-elle les mouvements, et comment une baisse de 50 % d'un titre fait-elle évoluer le risque d'un produit structuré indexé ?",
+      "hints": [
+       "Liquidité et carnet d'ordres.",
+       "Volatilité implicite et skew.",
+       "Distance à la barrière.",
+       "Corrélation d'un panier."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Gap",
+       "definition": "Écart de prix entre deux cotations successives, sans négociation intermédiaire, qui peut faire franchir une barrière sans possibilité de réaction."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Nvidia's stock has officially shed 50% in less than 50 trading days: 'We think it will be hard for a while'",
+       "url": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
+       "source": "MarketWatch"
+      },
+      {
+       "title": "Les investisseurs gardent des réserves pour 2027",
+       "url": "https://www.agefi.fr/news/economie-marches/les-investisseurs-gardent-des-reserves-pour-2027",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "Punting on a Santa rally?",
+       "url": "https://www.ft.com/content/c72d8afa-3b3f-46ad-a738-8876381d3fcf",
+       "source": "Financial Times"
+      }
+     ]
+    },
+    {
+     "title": "« Le spread » : les marchés de paris sur la présidentielle influencent le rendement de l'OAT",
+     "theme": "credit_sovereign",
+     "lead": "Le rendement français recule de près de 50 points de base en un mois, avec un lien politique documenté par le FT.",
+     "what": "Selon le FT, les marchés de paris sur les candidats à la présidentielle s'avèrent influents sur les rendements obligataires : le journal décrit les facteurs qui animent « le spread » avant les élections françaises. Dans nos données, l'OAT 10 ans est à 4,396 % au 15 décembre (-49,2 points de base sur un mois, -2,8 sur la séance), le Bund à 3,17 % : l'écart est d'environ 123 points de base. Le FT note aussi que la patronne du Medef met en garde contre une dégradation du marché du travail, et Crédit Agricole SA dépréciera la totalité de l'écart d'acquisition de sa coentreprise Leasys avec Stellantis (372 millions d'euros, selon L'Agefi). Les détails des facteurs cités par le FT ne figurent pas dans le résumé.",
+     "why": "Les investisseurs intègrent dans le prix de la dette la probabilité de scénarios électoraux perçus comme favorables ou défavorables à la discipline budgétaire. Des marchés de paris donnent une probabilité lisible, mais leur fiabilité est discutable : ils reflètent aussi l'opinion de parieurs, qui peuvent se tromper. Le résultat est que le spread peut bouger sur de simples sondages ou cotes, sans changement des fondamentaux.",
+     "impact": "Un resserrement de l'écart réduit le coût de financement de l'État et des banques françaises ; une remontée le renchérirait. Pour les produits structurés d'émetteurs français, le spread émetteur influence la valeur de la jambe obligataire et le coupon. Pour les banques comme le Crédit Agricole, une dépréciation de goodwill est une charge non déductible qui pèse sur le résultat mais ne modifie pas la trésorerie. Un chômage en hausse alimenterait le débat politique.",
+     "interview": {
+      "question": "Comment les anticipations électorales se reflètent-elles dans l'écart OAT-Bund, et quelles limites voyez-vous à cette lecture ?",
+      "hints": [
+       "Prime de risque politique.",
+       "Marchés de paris et sondages.",
+       "Réversibilité du mouvement.",
+       "Effet sur les banques françaises."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Dépréciation d'écart d'acquisition",
+       "definition": "Charge comptable constatée quand la valeur d'une acquisition devient inférieure à celle inscrite au bilan, sans sortie de trésorerie."
+      }
+     ],
+     "sources": [
+      {
+       "title": "The factors driving 'le spread' ahead of French elections",
+       "url": "https://www.ft.com/content/fb4051ac-8f6f-4e57-bcc3-42f17c1594b7?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Crédit Agricole SA déprécie la totalité de l'écart d'acquisition sur sa coentreprise avec Stellantis",
+       "url": "https://www.agefi.fr/news/banque-assurance/credit-agricole-sa-deprecie-la-totalite-de-lecart-dacquisition-sur-sa-coentreprise-avec-stellantis",
+       "source": "L'Agefi"
+      }
+     ]
+    },
+    {
+     "title": "UBS AM lance un ETF sur autocalls américains ; Robeco propose du rendement sans dérivés",
+     "theme": "structured",
+     "lead": "Deux approches opposées de la quête de revenu : vendre de la volatilité ou s'en passer.",
+     "what": "Selon L'Agefi, UBS Asset Management lance un ETF Ucits à revenu fondé sur des autocallables américains, une stratégie jusqu'ici proposée via des produits structurés individuels. L'Agefi rapporte aussi que Robeco commercialise une stratégie quantitative à haut rendement qui exclut les dérivés, visant une distribution annuelle de 6 à 8 %, principalement alimentée par les revenus récurrents du portefeuille, à rebours des portefeuilles désormais nombreux qui recourent aux dérivés. Enfin, Blackstone lance un deuxième CLO hybride en Europe, une titrisation d'environ 660 millions d'euros adossée à des prêts à effet de levier et à de la dette privée, et les premiers NEU CP tokenisés ont été émis le 15 décembre. Les rendements et frais de l'ETF d'UBS ne figurent pas dans nos résumés.",
+     "why": "Un autocall paie un coupon, élevé quand la volatilité l'est, en échange d'un risque de perte si le sous-jacent passe sous une barrière : le détenteur est vendeur de volatilité. Empaqueter ce profil dans un ETF le rend liquide et accessible, mais l'investisseur perd les caractéristiques d'un produit à échéance définie et dépend de la gestion du portefeuille d'autocalls. Une stratégie sans dérivés, au contraire, vise un revenu issu des coupons des titres.",
+     "impact": "Avec un VIX à 24,61 au 14 décembre, les coupons d'autocalls sont attractifs mais les barrières plus proches : un ETF fondé sur eux subit des pertes si les sous-jacents baissent nettement. Pour les émetteurs de produits structurés, un ETF représente une concurrence sur le segment du revenu. Pour les investisseurs en crédit, les CLO hybrides illustrent la recherche de rendement. La tokenisation des NEU CP vise l'efficacité du marché de la dette à court terme.",
+     "interview": {
+      "question": "Quelles sont les différences entre détenir un autocall individuel et un ETF d'autocalls, et comment le niveau de volatilité influence-t-il le revenu et le risque ?",
+      "hints": [
+       "Vente de volatilité et barrière.",
+       "Échéance définie versus fonds ouvert.",
+       "Frais, liquidité et risque émetteur.",
+       "Comparaison avec une stratégie sans dérivés."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "CLO",
+       "definition": "Titrisation de prêts d'entreprises à effet de levier, dont les flux rémunèrent des tranches de risque différent."
+      }
+     ],
+     "sources": [
+      {
+       "title": "UBS AM monte un ETF européen sur des autocalls américains",
+       "url": "https://www.agefi.fr/etf/ubs-am-monte-un-etf-europeen-sur-des-autocalls-americains",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "Robeco commercialise une stratégie à haut rendement qui exclut les dérivés",
+       "url": "https://www.agefi.fr/asset-management/actualites/robeco-commercialise-une-strategie-a-haut-rendement-qui-exclut-les-derives",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "Blackstone lance le deuxième CLO hybride en Europe",
+       "url": "https://www.agefi.fr/news/economie-marches/blackstone-lance-le-deuxieme-clo-hybride-en-europe",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "Les premiers NEU CP tokenisés ont vu le jour",
+       "url": "https://www.agefi.fr/cash-risk/actualites/les-premiers-neu-cp-tokenises-ont-vu-le-jour",
+       "source": "L'Agefi"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-15",
    "generated_at": "2026-12-15T05:55:00+00:00",
    "brief": [
@@ -4289,5 +4467,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-15T05:55:00+00:00"
+ "updated_at": "2026-12-16T05:55:00+00:00"
 }
