@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T00:25:07+00:00",
+ "generated_at": "2026-12-16T15:25:27+00:00",
  "jobs": [
   {
    "id": "brevan-howard-c91c231352c9",
@@ -767,39 +767,6 @@
    "posted_at": "2026-09-07",
    "first_seen": "2026-10-22",
    "last_seen": "2026-11-15",
-   "active": true
-  },
-  {
-   "id": "allianz-1f9621479a7e",
-   "employer": "Allianz",
-   "employer_type": "insurance",
-   "platform": "phenom",
-   "title": "Praktikant für das Pricing Aktuariat (m/w/d)",
-   "location": "Unterföhring (bei München), Germany, 85774",
-   "countries": [
-    "DE"
-   ],
-   "country_names": [
-    "Germany"
-   ],
-   "region": "Europe (priority)",
-   "family": "Pricing / Quant",
-   "role_level": "high",
-   "score": 70,
-   "score_breakdown": {
-    "role": 50,
-    "geo": 20,
-    "city": 0,
-    "timing": 0
-   },
-   "timing": "unknown",
-   "start": "",
-   "deadline": "2027-04-30",
-   "deadline_source": "estimée",
-   "url": "https://careers.allianz.com/global/en/job/75621",
-   "posted_at": "2026-01-02",
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
    "active": true
   },
   {
@@ -5044,39 +5011,6 @@
    "active": true
   },
   {
-   "id": "groupe-credit-agricole-b363a55b379d",
-   "employer": "Groupe Crédit Agricole",
-   "employer_type": "french_bank",
-   "platform": "generic",
-   "title": "Stage - Analyste crédit H/F",
-   "location": "",
-   "countries": [
-    "FR"
-   ],
-   "country_names": [
-    "France"
-   ],
-   "region": "France",
-   "family": "Markets (other)",
-   "role_level": "low",
-   "score": 40,
-   "score_breakdown": {
-    "role": 10,
-    "geo": 30,
-    "city": 0,
-    "timing": 0
-   },
-   "timing": "unknown",
-   "start": "",
-   "deadline": "2027-04-30",
-   "deadline_source": "estimée",
-   "url": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/579-170466-122-stage----analyste-credit-hf-reference--2026-115817--/",
-   "posted_at": "",
-   "first_seen": "2026-11-21",
-   "last_seen": "2026-12-16",
-   "active": true
-  },
-  {
    "id": "kpmg-058ea969cc35",
    "employer": "KPMG",
    "employer_type": "consulting",
@@ -6096,35 +6030,6 @@
    "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Milano/Finance-Transformation-Analyst---Intern_R00369378",
    "posted_at": "",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-16",
-   "active": true
-  },
-  {
-   "id": "amundi-ea5a4f8c58a4",
-   "employer": "Amundi",
-   "employer_type": "asset_manager",
-   "platform": "generic",
-   "title": "Stagiaire Quantitative Specialist - ETF H/F",
-   "location": "",
-   "countries": [],
-   "country_names": [],
-   "region": "Unknown",
-   "family": "Pricing / Quant",
-   "role_level": "medium",
-   "score": 30,
-   "score_breakdown": {
-    "role": 30,
-    "geo": 0,
-    "city": 0,
-    "timing": 0
-   },
-   "timing": "unknown",
-   "start": "",
-   "deadline": "2027-04-30",
-   "deadline_source": "estimée",
-   "url": "https://jobs.amundi.com/job/job-stagiaire-quantitative-specialist-etf-h-f_117930.aspx",
-   "posted_at": "",
-   "first_seen": "2026-12-03",
    "last_seen": "2026-12-16",
    "active": true
   },
@@ -11437,39 +11342,6 @@
    "active": true
   },
   {
-   "id": "schroders-9d9851884441",
-   "employer": "Schroders",
-   "employer_type": "asset_manager",
-   "platform": "oracle",
-   "title": "2027 Japanese Equities Internship Programme (JPN)",
-   "location": "Tokyo, Japan",
-   "countries": [
-    "JP"
-   ],
-   "country_names": [
-    "Japan"
-   ],
-   "region": "Rest of world",
-   "family": "Markets (other)",
-   "role_level": "low",
-   "score": 10,
-   "score_breakdown": {
-    "role": 10,
-    "geo": 0,
-    "city": 0,
-    "timing": 0
-   },
-   "timing": "unknown",
-   "start": "2027",
-   "deadline": "2027-04-30",
-   "deadline_source": "estimée",
-   "url": "https://ekbq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2155",
-   "posted_at": "2026-10-30",
-   "first_seen": "2026-10-22",
-   "last_seen": "2026-12-16",
-   "active": true
-  },
-  {
    "id": "scotiabank-c5d0e8412e60",
    "employer": "Scotiabank",
    "employer_type": "intl_bank",
@@ -11706,35 +11578,6 @@
    "url": "https://careers.unicredit.eu/en_GB/jobsuche/JobDetail/Intern-Financial-Sponsor-Solutions-Leveraged-Finance-f-m-d/112381",
    "posted_at": "",
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-16",
-   "active": true
-  },
-  {
-   "id": "unicredit-95188830836a",
-   "employer": "UniCredit",
-   "employer_type": "european_bank",
-   "platform": "generic",
-   "title": "Intern INVESTMENT MANAGEMENT & STRATEGY (F/M/D)",
-   "location": "",
-   "countries": [],
-   "country_names": [],
-   "region": "Unknown",
-   "family": "Markets (other)",
-   "role_level": "low",
-   "score": 10,
-   "score_breakdown": {
-    "role": 10,
-    "geo": 0,
-    "city": 0,
-    "timing": 0
-   },
-   "timing": "unknown",
-   "start": "",
-   "deadline": "2027-04-30",
-   "deadline_source": "estimée",
-   "url": "https://careers.unicredit.eu/en_GB/jobsuche/JobDetail/INTERN-INVESTMENT-MANAGEMENT-STRATEGY-F-M-D/117664",
-   "posted_at": "",
-   "first_seen": "2026-11-19",
    "last_seen": "2026-12-16",
    "active": true
   },
@@ -12621,6 +12464,39 @@
    "posted_at": "2026-07-14",
    "first_seen": "2026-10-22",
    "last_seen": "2026-12-10",
+   "active": false
+  },
+  {
+   "id": "allianz-1f9621479a7e",
+   "employer": "Allianz",
+   "employer_type": "insurance",
+   "platform": "phenom",
+   "title": "Praktikant für das Pricing Aktuariat (m/w/d)",
+   "location": "Unterföhring (bei München), Germany, 85774",
+   "countries": [
+    "DE"
+   ],
+   "country_names": [
+    "Germany"
+   ],
+   "region": "Europe (priority)",
+   "family": "Pricing / Quant",
+   "role_level": "high",
+   "score": 70,
+   "score_breakdown": {
+    "role": 50,
+    "geo": 20,
+    "city": 0,
+    "timing": 0
+   },
+   "timing": "unknown",
+   "start": "",
+   "deadline": "2027-04-30",
+   "deadline_source": "estimée",
+   "url": "https://careers.allianz.com/global/en/job/75621",
+   "posted_at": "2026-01-02",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
    "active": false
   },
   {
@@ -16983,6 +16859,39 @@
    "active": false
   },
   {
+   "id": "groupe-credit-agricole-b363a55b379d",
+   "employer": "Groupe Crédit Agricole",
+   "employer_type": "french_bank",
+   "platform": "generic",
+   "title": "Stage - Analyste crédit H/F",
+   "location": "",
+   "countries": [
+    "FR"
+   ],
+   "country_names": [
+    "France"
+   ],
+   "region": "France",
+   "family": "Markets (other)",
+   "role_level": "low",
+   "score": 40,
+   "score_breakdown": {
+    "role": 10,
+    "geo": 30,
+    "city": 0,
+    "timing": 0
+   },
+   "timing": "unknown",
+   "start": "",
+   "deadline": "2027-04-30",
+   "deadline_source": "estimée",
+   "url": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/579-170466-122-stage----analyste-credit-hf-reference--2026-115817--/",
+   "posted_at": "",
+   "first_seen": "2026-11-21",
+   "last_seen": "2026-12-16",
+   "active": false
+  },
+  {
    "id": "groupe-credit-agricole-cff08038c08f",
    "employer": "Groupe Crédit Agricole",
    "employer_type": "french_bank",
@@ -19035,6 +18944,35 @@
    "posted_at": "",
    "first_seen": "2026-11-23",
    "last_seen": "2026-12-06",
+   "active": false
+  },
+  {
+   "id": "amundi-ea5a4f8c58a4",
+   "employer": "Amundi",
+   "employer_type": "asset_manager",
+   "platform": "generic",
+   "title": "Stagiaire Quantitative Specialist - ETF H/F",
+   "location": "",
+   "countries": [],
+   "country_names": [],
+   "region": "Unknown",
+   "family": "Pricing / Quant",
+   "role_level": "medium",
+   "score": 30,
+   "score_breakdown": {
+    "role": 30,
+    "geo": 0,
+    "city": 0,
+    "timing": 0
+   },
+   "timing": "unknown",
+   "start": "",
+   "deadline": "2027-04-30",
+   "deadline_source": "estimée",
+   "url": "https://jobs.amundi.com/job/job-stagiaire-quantitative-specialist-etf-h-f_117930.aspx",
+   "posted_at": "",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-16",
    "active": false
   },
   {
@@ -24930,6 +24868,39 @@
    "active": false
   },
   {
+   "id": "schroders-9d9851884441",
+   "employer": "Schroders",
+   "employer_type": "asset_manager",
+   "platform": "oracle",
+   "title": "2027 Japanese Equities Internship Programme (JPN)",
+   "location": "Tokyo, Japan",
+   "countries": [
+    "JP"
+   ],
+   "country_names": [
+    "Japan"
+   ],
+   "region": "Rest of world",
+   "family": "Markets (other)",
+   "role_level": "low",
+   "score": 10,
+   "score_breakdown": {
+    "role": 10,
+    "geo": 0,
+    "city": 0,
+    "timing": 0
+   },
+   "timing": "unknown",
+   "start": "2027",
+   "deadline": "2027-04-30",
+   "deadline_source": "estimée",
+   "url": "https://ekbq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2155",
+   "posted_at": "2026-10-30",
+   "first_seen": "2026-10-22",
+   "last_seen": "2026-12-16",
+   "active": false
+  },
+  {
    "id": "schroders-5ec475005d2a",
    "employer": "Schroders",
    "employer_type": "asset_manager",
@@ -25196,6 +25167,35 @@
    "posted_at": "",
    "first_seen": "2026-11-23",
    "last_seen": "2026-12-05",
+   "active": false
+  },
+  {
+   "id": "unicredit-95188830836a",
+   "employer": "UniCredit",
+   "employer_type": "european_bank",
+   "platform": "generic",
+   "title": "Intern INVESTMENT MANAGEMENT & STRATEGY (F/M/D)",
+   "location": "",
+   "countries": [],
+   "country_names": [],
+   "region": "Unknown",
+   "family": "Markets (other)",
+   "role_level": "low",
+   "score": 10,
+   "score_breakdown": {
+    "role": 10,
+    "geo": 0,
+    "city": 0,
+    "timing": 0
+   },
+   "timing": "unknown",
+   "start": "",
+   "deadline": "2027-04-30",
+   "deadline_source": "estimée",
+   "url": "https://careers.unicredit.eu/en_GB/jobsuche/JobDetail/INTERN-INVESTMENT-MANAGEMENT-STRATEGY-F-M-D/117664",
+   "posted_at": "",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-12-16",
    "active": false
   },
   {
