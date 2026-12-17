@@ -1,6 +1,184 @@
 {
  "days": [
   {
+   "date": "2026-12-17",
+   "generated_at": "2026-12-17T05:55:00+00:00",
+   "brief": [
+    "Banques centrales : jour de décision pour la BCE (hausse attendue du taux de dépôt de 2,50 % à 2,75 % selon L'Agefi) et la Banque d'Angleterre. L'inflation britannique est restée à 3,6 % en novembre, contre 3,7 % attendus, ce qui fait baisser la livre et renforce l'argument d'un statu quo de la BoE (FT, L'Agefi).",
+    "Conjoncture : le PMI composite de la zone euro recule à 51,3 en décembre, avec une activité qui se contracte encore en France ; aux États-Unis, MarketWatch parle d'un fléchissement de fin d'année selon deux enquêtes auprès de dirigeants, malgré des ventes au détail en forte hausse en novembre, et le FT rapporte que les entreprises prévoient de nouvelles hausses de prix marquées en 2027.",
+    "Actions : au 15 décembre, le S&P 500 perd 1,3 % à 6 893,46 (-5,01 % sur la semaine), le Nasdaq 0,87 % à 23 106,43, le Dow Jones est à 47 713,51 ; VIX à 25,4 (+3,21 %) ; Nikkei à 58 033,11 (-0,28 %) au 16 décembre. Nvidia a perdu environ la moitié de son record d'octobre, soit 2 900 milliards de dollars de capitalisation (FT).",
+    "Taux : OAT 10 ans à 4,408 % (-52,2 points de base sur un mois) et Bund à 3,17 % au 16 décembre, soit environ 124 points de base d'écart ; 2 ans américain à 4,72 % et 10 ans à 4,86 % au 14 décembre. EUR/USD à 1,0704 (-0,27 %). Le FT note que les investisseurs cherchent des obligations qui profiteraient de baisses de taux en 2027, avec un rally des obligations australiennes et norvégiennes.",
+    "Commerce : le secrétaire au Commerce Howard Lutnick est auditionné au Congrès sur l'accès de puces d'IA avancées à des acheteurs chinois (FT)."
+   ],
+   "articles": [
+    {
+     "title": "Inflation britannique à 3,6 % : la livre chute et la BoE pourrait s'en tenir au statu quo",
+     "theme": "central_banks",
+     "lead": "Un chiffre plus bas qu'attendu, tiré par les carburants, avant la décision de jeudi.",
+     "what": "Selon L'Agefi et le FT, l'inflation britannique s'est stabilisée à 3,6 % en novembre alors que les économistes anticipaient une accélération à 3,7 %. Le FT précise que les baisses mensuelles des prix de l'essence et du diesel contribuent à cette lecture plus douce que prévu, avec peu de signes d'inflation sous-jacente, et que la livre a reculé après la publication, les marchés doutant de l'ampleur des hausses de taux. Le FT titre que ces données plaident pour un maintien des taux de la BoE en décembre. Le même jour, la BCE devait relever son taux de dépôt de 2,50 % à 2,75 % selon L'Agefi. Dans nos données, l'EUR/USD est à 1,0704 au 16 décembre et le Bund 10 ans à 3,17 %.",
+     "why": "Une inflation au-dessous des attentes réduit la pression sur la banque centrale : si elle provient surtout de l'énergie, elle peut s'inverser avec le pétrole, mais la mesure sous-jacente, qui exclut les composantes volatiles, est le véritable indicateur de tendance. Une devise baisse quand les marchés révisent à la baisse les taux attendus, car les actifs libellés dans cette devise deviennent moins rémunérateurs. Nos sources ne donnent pas les niveaux de la livre.",
+     "impact": "Une pause de la BoE alors que la BCE monte ses taux modifierait l'écart de taux entre la livre et l'euro. Pour les gilts, des paris de hausse en recul soutiennent les prix : le FT notait lundi que le 10 ans britannique passait sous 5 %. Pour les produits structurés en livres, des taux plus bas réduisent légèrement la protection du capital. Les importateurs britanniques subissent la baisse de la livre.",
+     "interview": {
+      "question": "L'inflation britannique est plus basse qu'attendu grâce aux carburants : pourquoi la banque centrale regarde-t-elle l'inflation sous-jacente, et que se passe-t-il pour la devise ?",
+      "hints": [
+       "Composantes volatiles et tendance.",
+       "Anticipations de taux et change.",
+       "Écart BoE-BCE.",
+       "Effet sur gilts et importateurs."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Inflation sous-jacente",
+       "definition": "Inflation hors composantes volatiles comme l'énergie et l'alimentation, plus informative sur la tendance."
+      }
+     ],
+     "sources": [
+      {
+       "title": "L'inflation britannique n'a pas accéléré en novembre",
+       "url": "https://www.agefi.fr/news/economie-marches/linflation-britannique-na-pas-accelere-en-novembre",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "Pound sinks after inflation data casts doubt on extent of rate rises",
+       "url": "https://www.ft.com/content/555446e9-b171-45e0-9788-4eaa1b84a55e?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      },
+      {
+       "title": "November inflation data adds to case for a BoE December hold",
+       "url": "https://www.ft.com/content/4da0c881-6ed3-4acf-b3ff-7eb116f6f193",
+       "source": "Financial Times"
+      }
+     ]
+    },
+    {
+     "title": "Nvidia perd la moitié de sa valeur depuis octobre ; Lutnick sur le gril à Washington",
+     "theme": "equities",
+     "lead": "Une capitalisation divisée par deux, des indices en baisse et une audition politique qui s'annonce tendue.",
+     "what": "Selon le FT, l'action Nvidia a perdu la moitié de son record d'octobre, soit environ 2 900 milliards de dollars de valeur de marché, sur fond de craintes concernant le commerce de matériel d'IA et la concurrence États-Unis-Chine. Le FT indique aussi que le secrétaire au Commerce Howard Lutnick doit s'expliquer devant des élus sur la manière dont des puces d'IA avancées ont pu atteindre des acheteurs chinois. Dans nos données, le 15 décembre, le S&P 500 perd 1,3 % à 6 893,46 (-8,84 % sur un mois), le Nasdaq 0,87 % à 23 106,43 (-8,08 %) et le VIX gagne 3,21 % à 25,4. MarketWatch observe que des analystes de DataTrek jugent que les grandes capitalisations technologiques devraient revoir leur politique de dividende. Le FT consacre par ailleurs une lettre à « un peu de joie de Noël pour les actions ».",
+     "why": "La baisse d'un titre qui pèse lourd dans les indices entraîne ceux-ci : Nvidia est devenu un facteur de risque pour tout le marché. L'audition de Lutnick est un risque politique pour les contrôles à l'exportation. Les causes citées par le FT (concurrence, craintes sur le matériel d'IA) sont qualitatives.",
+     "impact": "Un VIX à 25,4 renchérit les options : les nouveaux autocalls sur indices américains offrent des coupons plus élevés mais avec des barrières plus proches, l'indice ayant perdu près de 9 % en un mois. Pour des produits indexés sur Nvidia, la perte de 50 % rapproche le titre des barrières selon leur niveau d'émission. Une politique de dividende revue chez les géants technologiques, évoquée par DataTrek, modifierait le profil de rendement des actions. Nos données ne contiennent pas le cours de Nvidia.",
+     "interview": {
+      "question": "Quand une action fortement pondérée perd 50 % en deux mois, quelles conséquences pour l'indice, la volatilité et les produits structurés ?",
+      "hints": [
+       "Contribution à la baisse de l'indice.",
+       "Volatilité implicite et skew.",
+       "Distance à la barrière.",
+       "Risque politique et réglementaire."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Capitalisation boursière",
+       "definition": "Valeur totale d'une entreprise en Bourse, égale au cours multiplié par le nombre d'actions."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Nvidia stock halves from October's record high",
+       "url": "https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Howard Lutnick: Trump's hard-charging dealmaker in the hot seat over Nvidia",
+       "url": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Microsoft, Apple and Alphabet need new dividend playbooks for the AI age, analyst says",
+       "url": "https://www.marketwatch.com/story/microsoft-apple-and-alphabet-need-new-dividend-playbooks-for-the-ai-age-analyst-says-932ab67c?mod=mw_rss_topstories",
+       "source": "MarketWatch"
+      }
+     ]
+    },
+    {
+     "title": "Conjoncture : PMI de la zone euro à 51,3, États-Unis entre ventes record et morosité des dirigeants",
+     "theme": "macro_inflation",
+     "lead": "Des signaux contradictoires sur la croissance et sur les prix à la veille des décisions de banques centrales.",
+     "what": "Selon L'Agefi, l'indice PMI composite de la zone euro a reculé à 51,3 en décembre : il baisse en France, qui reste dans le rouge (sous 50), et en Allemagne, où il demeure nettement supérieur à 50. La Banque de France indique que le coût des nouveaux crédits aux entreprises est stable en octobre, à 3,73 %. Aux États-Unis, MarketWatch signale que les ventes de détail ont fortement progressé en novembre grâce à la chute des prix de l'essence, mais qu'une paire d'enquêtes auprès de dirigeants révèle un moral maussade en fin d'année. Le FT rapporte que les directeurs financiers américains prévoient de relever fortement leurs prix en 2027 malgré les hausses de taux de la Fed. L'inflation de la zone euro était de 3,7 % en novembre et celle des États-Unis de 3,7 %.",
+     "why": "Un PMI supérieur à 50 indique une expansion de l'activité ; en dessous, une contraction : la zone euro croît encore, mais la France se contracte. Des ventes de détail fortes, boostées par une baisse de l'essence, ne disent rien du pouvoir d'achat sous-jacent si les prix hors énergie progressent. L'intention des entreprises de relever leurs prix indique une inflation persistante, que les banques centrales surveillent.",
+     "impact": "Une activité qui ralentit en Europe et une inflation qui reste élevée compliquent le choix des banques centrales entre soutien à la croissance et lutte contre l'inflation. Pour le crédit, un coût de 3,73 % stable est un signe de financement encore accessible. Pour les produits structurés, des taux élevés rendent la protection du capital moins chère. La France reste le maillon faible en zone euro selon le PMI.",
+     "interview": {
+      "question": "Que signifie un PMI composite de 51,3 pour la zone euro avec une France sous 50, et comment le combiner avec des anticipations d'inflation élevée pour juger la politique monétaire ?",
+      "hints": [
+       "Lecture du PMI : seuil de 50.",
+       "Divergence entre pays.",
+       "Anticipations de prix des entreprises.",
+       "Arbitrage croissance-inflation."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "PMI composite",
+       "definition": "Indice d'enquête auprès des directeurs d'achats combinant industrie et services ; un niveau supérieur à 50 indique une expansion."
+      }
+     ],
+     "sources": [
+      {
+       "title": "L'activité du secteur privé ralentit en zone euro et continue à se contracter en France",
+       "url": "https://www.agefi.fr/news/economie-marches/lactivite-du-secteur-prive-ralentit-en-zone-euro-et-continue-a-se-contracter-en-france",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "Le financement aux entreprises reste solide",
+       "url": "https://www.agefi.fr/cash-risk/actualites/le-financement-aux-entreprises-reste-solide",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "Not-so-merry Christmas? U.S. economy appears to stumble at the end of the year.",
+       "url": "https://www.marketwatch.com/story/not-so-merry-christmas-u-s-economy-appears-to-stumble-at-the-end-of-the-year-db55f113?mod=mw_rss_topstories",
+       "source": "MarketWatch"
+      },
+      {
+       "title": "Plunging gas prices give shoppers a boost. Retail sales rose sharply and pointed to a strong economy.",
+       "url": "https://www.marketwatch.com/story/plunging-gas-prices-give-shoppers-a-boost-retail-sales-rose-sharply-in-november-ac52c185?mod=mw_rss_topstories",
+       "source": "MarketWatch"
+      },
+      {
+       "title": "Corporate America to boost prices sharply again in 2027",
+       "url": "https://www.ft.com/content/7d6e8cc1-1af4-4a09-92fc-2bf763587b83?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      }
+     ]
+    },
+    {
+     "title": "Obligations : la chasse aux titres qui profiteraient de baisses de taux en 2027",
+     "theme": "credit_sovereign",
+     "lead": "Des investisseurs parient sur un retournement monétaire dans les économies fragilisées par la hausse des taux.",
+     "what": "Selon le FT, les investisseurs cherchent des obligations qui profiteraient de baisses de taux en 2027 : les obligations australiennes et norvégiennes rebondissent, les opérateurs visant les économies mises sous tension par la hausse des coûts d'emprunt de cette année. Dans nos données, le 10 ans français est à 4,408 % au 16 décembre (-52,2 points de base sur un mois) et le 2 ans à 3,356 % (-34,3), le Bund 10 ans à 3,17 % (-28) : l'écart OAT-Bund est d'environ 124 points de base. Le 10 ans américain est à 4,86 % au 14 décembre (-29 points de base sur un mois). Le FT rapporte aussi que la Reserve Bank of Australia a vendu près de la moitié de ses réserves d'or.",
+     "why": "Une obligation gagne en valeur quand les taux baissent, d'autant plus que sa duration est longue : parier sur des baisses en 2027 revient à acheter de la duration dans les pays où la politique monétaire est jugée trop restrictive. Le rendement du 10 ans français a déjà baissé de plus de 50 points de base en un mois, ce qui suggère qu'une part de ce pari est engagée. Les paris sont des opinions de marché, qui peuvent être démentis si l'inflation persiste.",
+     "impact": "Pour un investisseur obligataire, la duration est un pari sur la direction des taux ; la duration protège en cas de choc de croissance mais perd quand l'inflation surprend. Pour les produits structurés, des taux en baisse réduisent le budget d'option d'une note à capital protégé. Les États dont la dette est élevée bénéficient d'une baisse des coûts de financement. Les liens entre les ventes d'or de la RBA et les taux ne sont pas établis par nos sources.",
+     "interview": {
+      "question": "Qu'est-ce que la duration d'une obligation et comment construire un pari sur des baisses de taux en 2027 tout en limitant le risque d'inflation persistante ?",
+      "hints": [
+       "Duration et sensibilité au taux.",
+       "Pays et courbes.",
+       "Scénarios d'inflation.",
+       "Couverture."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Duration",
+       "definition": "Mesure de la sensibilité du prix d'une obligation aux variations de taux, exprimée en années."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Investors hunt for bonds poised to benefit from 2027 rate cuts",
+       "url": "https://www.ft.com/content/0f3f155a-5055-476a-a3db-350149d33a6c?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Australian central bank sells almost half its gold reserves",
+       "url": "https://www.ft.com/content/e19a5cff-e247-4a2f-abde-8952abe9addb?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-16",
    "generated_at": "2026-12-16T05:55:00+00:00",
    "brief": [
@@ -4467,5 +4645,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-16T05:55:00+00:00"
+ "updated_at": "2026-12-17T05:55:00+00:00"
 }
