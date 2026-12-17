@@ -1,40 +1,7 @@
 {
- "generated_at": "2026-12-16T00:25:07+00:00",
+ "generated_at": "2026-12-16T15:25:27+00:00",
  "date": "2026-12-16",
  "jobs": [
-  {
-   "id": "allianz-1f9621479a7e",
-   "employer": "Allianz",
-   "employer_type": "insurance",
-   "platform": "phenom",
-   "title": "Praktikant für das Pricing Aktuariat (m/w/d)",
-   "location": "Unterföhring (bei München), Germany, 85774",
-   "countries": [
-    "DE"
-   ],
-   "country_names": [
-    "Germany"
-   ],
-   "region": "Europe (priority)",
-   "family": "Pricing / Quant",
-   "role_level": "high",
-   "score": 70,
-   "score_breakdown": {
-    "role": 50,
-    "geo": 20,
-    "city": 0,
-    "timing": 0
-   },
-   "timing": "unknown",
-   "start": "",
-   "deadline": "2027-04-30",
-   "deadline_source": "estimée",
-   "url": "https://careers.allianz.com/global/en/job/75621",
-   "posted_at": "2026-01-02",
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
-   "active": true
-  },
   {
    "id": "scotiabank-40454ceb2945",
    "employer": "Scotiabank",
