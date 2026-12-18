@@ -1,80 +1,113 @@
 {
- "generated_at": "2026-12-17T10:58:57+00:00",
- "date": "2026-12-17",
+ "generated_at": "2026-12-18T10:35:23+00:00",
+ "date": "2026-12-18",
  "jobs": [
   {
-   "id": "groupe-credit-agricole-0123bb2e2059",
-   "employer": "Groupe Crédit Agricole",
-   "employer_type": "french_bank",
-   "platform": "generic",
-   "title": "STAGE - Fund Accountant - Private Equity & Real Estate Solutions H/F",
-   "location": "",
+   "id": "man-group-69cafb9027b1",
+   "employer": "Man Group",
+   "employer_type": "asset_manager",
+   "platform": "greenhouse",
+   "title": "2027 Systematic Quant Researcher Internship (6-Month Off-Cycle)",
+   "location": "London",
    "countries": [
-    "FR"
+    "GB"
    ],
    "country_names": [
-    "France"
+    "United Kingdom"
    ],
-   "region": "France",
-   "family": "Markets (other)",
-   "role_level": "low",
-   "score": 40,
+   "region": "Europe (priority)",
+   "family": "Pricing / Quant",
+   "role_level": "high",
+   "score": 86,
    "score_breakdown": {
-    "role": 10,
-    "geo": 30,
-    "city": 0,
-    "timing": 0
+    "role": 50,
+    "geo": 20,
+    "city": 5,
+    "timing": 11
    },
-   "timing": "unknown",
-   "start": "",
+   "timing": "off-cycle",
+   "start": "2027",
    "deadline": "2027-04-30",
    "deadline_source": "estimée",
-   "url": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/579-170464-136-stage---fund-accountant---private-equity-et-real-estate-solutions-hf-reference--2026-116463--/",
-   "posted_at": "",
-   "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17",
+   "url": "https://job-boards.eu.greenhouse.io/mangroup/jobs/5082551101",
+   "posted_at": "2026-12-17",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
-   "id": "groupe-credit-agricole-075b2df8bdd9",
-   "employer": "Groupe Crédit Agricole",
-   "employer_type": "french_bank",
-   "platform": "generic",
-   "title": "STAGE - Products & Client Solutions - Private Equity & Real Estate Solutions M/F H/F",
-   "location": "",
+   "id": "schonfeld-70aec8ed0abf",
+   "employer": "Schonfeld",
+   "employer_type": "hedge_fund",
+   "platform": "greenhouse",
+   "title": "2027 Quantitative Research Intern",
+   "location": "Greenwich, Connecticut, United States; United States",
    "countries": [
-    "FR"
+    "US"
    ],
    "country_names": [
-    "France"
+    "United States"
    ],
-   "region": "France",
-   "family": "Markets (other)",
-   "role_level": "low",
-   "score": 40,
+   "region": "Rest of world",
+   "family": "Pricing / Quant",
+   "role_level": "high",
+   "score": 62,
    "score_breakdown": {
-    "role": 10,
-    "geo": 30,
+    "role": 50,
+    "geo": 0,
     "city": 0,
-    "timing": 0
+    "timing": 12
    },
-   "timing": "unknown",
-   "start": "",
-   "deadline": "2027-04-30",
-   "deadline_source": "estimée",
-   "url": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/579-170466-136-stage---products-et-client-solutions---private-equity-et-real-estate-solutions-mf-hf-reference--2026-116824--/",
-   "posted_at": "",
-   "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17",
+   "timing": "summer",
+   "start": "2027",
+   "deadline": "",
+   "deadline_source": "",
+   "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8498386",
+   "posted_at": "2026-12-17",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
-   "id": "scotiabank-d68375826af1",
-   "employer": "Scotiabank",
+   "id": "nomura-97197c512624",
+   "employer": "Nomura",
    "employer_type": "intl_bank",
-   "platform": "successfactors",
-   "title": "Gestion de patrimoine - Stage en planification financière - Été 2027 - Région du Québec",
-   "location": "Abbotsford, QC, CA",
+   "platform": "generic",
+   "title": "2027 - Global Markets Off Cycle Internship – Madrid",
+   "location": "",
+   "countries": [
+    "ES"
+   ],
+   "country_names": [
+    "Spain"
+   ],
+   "region": "Europe (priority)",
+   "family": "Markets (other)",
+   "role_level": "low",
+   "score": 36,
+   "score_breakdown": {
+    "role": 10,
+    "geo": 20,
+    "city": 0,
+    "timing": 6
+   },
+   "timing": "off-cycle",
+   "start": "2027",
+   "deadline": "2027-04-30",
+   "deadline_source": "estimée",
+   "url": "https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/1/opp/1587-2027-Global-Markets-Off-Cycle-Internship-Madrid/en-GB",
+   "posted_at": "",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "active": true
+  },
+  {
+   "id": "schonfeld-b948aed875c0",
+   "employer": "Schonfeld",
+   "employer_type": "hedge_fund",
+   "platform": "greenhouse",
+   "title": "2027 Equity Middle Office Intern",
+   "location": "New York, New York, United States",
    "countries": [
     "US"
    ],
@@ -95,19 +128,19 @@
    "start": "2027",
    "deadline": "",
    "deadline_source": "",
-   "url": "https://jobs.scotiabank.com/job/Abbotsford-Gestion-de-patrimoine-Stage-en-planification-financi%C3%A8re-%C3%89t%C3%A9-2027-R%C3%A9gion-du-Qu%C3%A9bec-QC/609034417/",
-   "posted_at": "",
-   "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17",
+   "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8172068",
+   "posted_at": "2026-09-04",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
    "active": true
   },
   {
-   "id": "scotiabank-2f9c553a43c8",
-   "employer": "Scotiabank",
-   "employer_type": "intl_bank",
-   "platform": "successfactors",
-   "title": "Wealth Management - Financial Planner Internship/Co-op - Summer 2027 - Québec Region",
-   "location": "Abbotsford, QC, CA",
+   "id": "schonfeld-9d173016144b",
+   "employer": "Schonfeld",
+   "employer_type": "hedge_fund",
+   "platform": "greenhouse",
+   "title": "2027 Equity Middle Office Operations Intern",
+   "location": "Greenwich, Connecticut, United States; United States",
    "countries": [
     "US"
    ],
@@ -128,10 +161,76 @@
    "start": "2027",
    "deadline": "",
    "deadline_source": "",
-   "url": "https://jobs.scotiabank.com/job/Abbotsford-Wealth-Management-Financial-Planner-InternshipCo-op-Summer-2027-Qu%C3%A9bec-Region-QC/609034517/",
+   "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8498226",
+   "posted_at": "2026-12-17",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "active": true
+  },
+  {
+   "id": "scotiabank-869e6a5d95c9",
+   "employer": "Scotiabank",
+   "employer_type": "intl_bank",
+   "platform": "successfactors",
+   "title": "2027 Mortgage Capital Markets Summer Analyst - Houston",
+   "location": "Houston, TX, US",
+   "countries": [
+    "US"
+   ],
+   "country_names": [
+    "United States"
+   ],
+   "region": "Rest of world",
+   "family": "Markets (other)",
+   "role_level": "low",
+   "score": 22,
+   "score_breakdown": {
+    "role": 10,
+    "geo": 0,
+    "city": 0,
+    "timing": 12
+   },
+   "timing": "summer",
+   "start": "2027",
+   "deadline": "",
+   "deadline_source": "",
+   "url": "https://jobs.scotiabank.com/job/Houston-2027-Mortgage-Capital-Markets-Summer-Analyst-Houston-TX-78234/609047117/",
    "posted_at": "",
-   "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "active": true
+  },
+  {
+   "id": "bloomberg-d07cbb5d6936",
+   "employer": "Bloomberg",
+   "employer_type": "software",
+   "platform": "generic",
+   "title": "2027 Bloomberg Intelligence Research Associate Internship - Hong Kong",
+   "location": "",
+   "countries": [
+    "HK"
+   ],
+   "country_names": [
+    "Hong Kong"
+   ],
+   "region": "Rest of world",
+   "family": "Markets (other)",
+   "role_level": "low",
+   "score": 10,
+   "score_breakdown": {
+    "role": 10,
+    "geo": 0,
+    "city": 0,
+    "timing": 0
+   },
+   "timing": "unknown",
+   "start": "2027",
+   "deadline": "2027-04-30",
+   "deadline_source": "estimée",
+   "url": "https://bloomberg.avature.net/careers/JobDetail/2027-Bloomberg-Intelligence-Research-Associate-Internship-Hong-Kong/46620",
+   "posted_at": "",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
    "active": true
   }
  ]

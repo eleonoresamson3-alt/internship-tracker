@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T11:07:07+00:00",
+ "generated_at": "2026-12-18T10:43:41+00:00",
  "meetings": [
   {
    "bank": "Fed",
@@ -8,14 +8,6 @@
    "note": "avec projections économiques (SEP)",
    "source": "official",
    "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
-  },
-  {
-   "bank": "BCE",
-   "date": "2026-12-17",
-   "end": "2026-12-17",
-   "note": "décision et conférence de presse le dernier jour",
-   "source": "official",
-   "source_url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
   },
   {
    "bank": "Fed",
