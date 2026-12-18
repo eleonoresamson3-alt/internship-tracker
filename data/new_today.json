@@ -1,19 +1,85 @@
 {
- "generated_at": "2026-12-16T15:25:27+00:00",
- "date": "2026-12-16",
+ "generated_at": "2026-12-17T10:58:57+00:00",
+ "date": "2026-12-17",
  "jobs": [
   {
-   "id": "scotiabank-40454ceb2945",
+   "id": "groupe-credit-agricole-0123bb2e2059",
+   "employer": "Groupe Crédit Agricole",
+   "employer_type": "french_bank",
+   "platform": "generic",
+   "title": "STAGE - Fund Accountant - Private Equity & Real Estate Solutions H/F",
+   "location": "",
+   "countries": [
+    "FR"
+   ],
+   "country_names": [
+    "France"
+   ],
+   "region": "France",
+   "family": "Markets (other)",
+   "role_level": "low",
+   "score": 40,
+   "score_breakdown": {
+    "role": 10,
+    "geo": 30,
+    "city": 0,
+    "timing": 0
+   },
+   "timing": "unknown",
+   "start": "",
+   "deadline": "2027-04-30",
+   "deadline_source": "estimée",
+   "url": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/579-170464-136-stage---fund-accountant---private-equity-et-real-estate-solutions-hf-reference--2026-116463--/",
+   "posted_at": "",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "active": true
+  },
+  {
+   "id": "groupe-credit-agricole-075b2df8bdd9",
+   "employer": "Groupe Crédit Agricole",
+   "employer_type": "french_bank",
+   "platform": "generic",
+   "title": "STAGE - Products & Client Solutions - Private Equity & Real Estate Solutions M/F H/F",
+   "location": "",
+   "countries": [
+    "FR"
+   ],
+   "country_names": [
+    "France"
+   ],
+   "region": "France",
+   "family": "Markets (other)",
+   "role_level": "low",
+   "score": 40,
+   "score_breakdown": {
+    "role": 10,
+    "geo": 30,
+    "city": 0,
+    "timing": 0
+   },
+   "timing": "unknown",
+   "start": "",
+   "deadline": "2027-04-30",
+   "deadline_source": "estimée",
+   "url": "https://groupecreditagricole.jobs/fr/nos-offres-emploi/579-170466-136-stage---products-et-client-solutions---private-equity-et-real-estate-solutions-mf-hf-reference--2026-116824--/",
+   "posted_at": "",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "active": true
+  },
+  {
+   "id": "scotiabank-d68375826af1",
    "employer": "Scotiabank",
    "employer_type": "intl_bank",
    "platform": "successfactors",
-   "title": "Velocity - Tangerine Finance Internship/Co-op - Summer 2027",
-   "location": "Toronto, ON, CA",
+   "title": "Gestion de patrimoine - Stage en planification financière - Été 2027 - Région du Québec",
+   "location": "Abbotsford, QC, CA",
    "countries": [
-    "CA"
+    "US"
    ],
    "country_names": [
-    "Canada"
+    "United States"
    ],
    "region": "Rest of world",
    "family": "Markets (other)",
@@ -29,39 +95,43 @@
    "start": "2027",
    "deadline": "",
    "deadline_source": "",
-   "url": "https://jobs.scotiabank.com/Tangerine/job/Toronto-Velocity-Tangerine-Finance-InternshipCo-op-Summer-2027-ON/608971817/",
+   "url": "https://jobs.scotiabank.com/job/Abbotsford-Gestion-de-patrimoine-Stage-en-planification-financi%C3%A8re-%C3%89t%C3%A9-2027-R%C3%A9gion-du-Qu%C3%A9bec-QC/609034417/",
    "posted_at": "",
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
    "active": true
   },
   {
-   "id": "unicredit-f2189e2eea6b",
-   "employer": "UniCredit",
-   "employer_type": "european_bank",
-   "platform": "generic",
-   "title": "Internship 2027 - Global Client Risk Management Operations",
-   "location": "",
-   "countries": [],
-   "country_names": [],
-   "region": "Unknown",
-   "family": "Risk",
+   "id": "scotiabank-2f9c553a43c8",
+   "employer": "Scotiabank",
+   "employer_type": "intl_bank",
+   "platform": "successfactors",
+   "title": "Wealth Management - Financial Planner Internship/Co-op - Summer 2027 - Québec Region",
+   "location": "Abbotsford, QC, CA",
+   "countries": [
+    "US"
+   ],
+   "country_names": [
+    "United States"
+   ],
+   "region": "Rest of world",
+   "family": "Markets (other)",
    "role_level": "low",
-   "score": 10,
+   "score": 22,
    "score_breakdown": {
     "role": 10,
     "geo": 0,
     "city": 0,
-    "timing": 0
+    "timing": 12
    },
-   "timing": "unknown",
+   "timing": "summer",
    "start": "2027",
-   "deadline": "2027-04-30",
-   "deadline_source": "estimée",
-   "url": "https://careers.unicredit.eu/en_GB/jobsuche/JobDetail/Internship-2027-Global-Client-Risk-Management-Operations/124529",
+   "deadline": "",
+   "deadline_source": "",
+   "url": "https://jobs.scotiabank.com/job/Abbotsford-Wealth-Management-Financial-Planner-InternshipCo-op-Summer-2027-Qu%C3%A9bec-Region-QC/609034517/",
    "posted_at": "",
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
    "active": true
   }
  ]
