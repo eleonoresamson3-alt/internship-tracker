@@ -1,6 +1,174 @@
 {
  "days": [
   {
+   "date": "2026-12-18",
+   "generated_at": "2026-12-18T05:55:00+00:00",
+   "brief": [
+    "Stabilité financière : le responsable de la supervision à la Fed (vice-chair for supervision) alerte sur les risques du financement de plus en plus opaque des centres de données d'IA ; le FT chiffre à 2 200 milliards de dollars le gain de capital des banques américaines et britanniques grâce à des règles allégées.",
+    "Actions : au 16 décembre, le S&P 500 rebondit de 1,17 % à 6 974,08 (-5,97 % sur un mois), le Nasdaq de 1,48 % à 23 448,5, le Dow Jones de 0,43 % à 47 916,42 ; VIX à 25,4 au 15 décembre. Le S&P 500 est en passe de terminer en baisse quatre mois de suite en fin d'année, une première depuis 1941 (MarketWatch). JPMorgan estime que le marché valorise presque deux fois plus de risque de récession que les économistes de Wall Street.",
+    "Pétrole : le Brent est à 83,33 dollars au 15 décembre (-17,79 % sur une semaine) ; le FT rapporte néanmoins l'une des semaines d'attaques les plus lourdes sur des pétroliers près d'Ormuz. L'Agefi juge que l'importance donnée par la BCE aux prix de l'énergie pour les anticipations d'inflation est disproportionnée.",
+    "Banques centrales : la BCE et la BoE ont décidé jeudi 17 décembre (la hausse de la BCE à 2,75 % était attendue ; la décision ne figure pas dans nos données) ; la Banque du Japon est attendue en hausse vendredi, et le FT juge que ses taux pourraient dépasser 2 % en 2027.",
+    "Taux : OAT 10 ans à 4,408 % et Bund à 3,17 % au 16 décembre (environ 124 points de base d'écart, contre 175 en octobre selon L'Agefi) ; 2 ans américain à 4,67 % et 10 ans à 4,84 % au 15 décembre. EUR/USD à 1,0704."
+   ],
+   "articles": [
+    {
+     "title": "La Fed s'inquiète du financement opaque de l'IA, alors que les règles de capital des banques s'allègent",
+     "theme": "banks",
+     "lead": "Deux messages opposés : vigilance sur le crédit lié à l'IA, desserrement des exigences de fonds propres.",
+     "what": "Selon le FT, le titulaire du poste de vice-chair for supervision de la Fed met en garde contre une menace pour la stabilité financière liée au boom de l'IA, en soulignant les inquiétudes que suscite le financement de plus en plus opaque de la construction de centres de données. Le FT indique aussi que les banques américaines et britanniques bénéficient d'un gain de capital de 2 200 milliards de dollars grâce à des règles assouplies, dans le cadre d'une vague de déréglementation sous Donald Trump, après des années de lobbying contre les réformes de la crise financière. Le FT titrait lundi sur les prêts adossés à des puces d'IA dépassant 200 milliards de dollars. Les chiffres précis de capital et leur définition ne figurent pas dans les résumés.",
+     "why": "Quand des montages de financement sont complexes et peu transparents, les superviseurs ont du mal à évaluer qui porte le risque : c'est le mécanisme décrit pour 2008. Des exigences de capital plus faibles permettent aux banques de prêter davantage ou de distribuer plus, mais réduisent leur coussin en cas de pertes. Le contraste entre alerte de la Fed et allègement des règles est une tension de politique publique, non une contradiction établie.",
+     "impact": "Un resserrement du crédit à l'IA pèserait sur les fournisseurs de centres de données et leurs prêteurs ; un capital libéré peut soutenir les rachats d'actions et les dividendes des banques. Pour les produits structurés, le crédit de l'émetteur bancaire reste un déterminant du coupon. Nos données ne contiennent pas d'expositions de banques à l'IA.",
+     "interview": {
+      "question": "Pourquoi l'opacité d'un financement est-elle un risque de stabilité financière, et comment juger un allègement simultané des exigences de capital des banques ?",
+      "hints": [
+       "Transparence et mesure du risque.",
+       "Rôle des fonds propres comme coussin.",
+       "Montages complexes et crédit privé.",
+       "Arbitrage résilience-compétitivité."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Coussin de fonds propres",
+       "definition": "Capital que les banques doivent détenir en plus du minimum pour absorber des pertes en période de stress."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Top Fed official warns of threat to financial stability from AI boom",
+       "url": "https://www.ft.com/content/23ab4256-96d2-4321-b0ef-de661412e14e?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      },
+      {
+       "title": "US and UK banks enjoy $2.2tn boost from watered-down capital rules",
+       "url": "https://www.ft.com/content/ac36022c-be20-4b5e-943e-bae562df7d25?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      }
+     ]
+    },
+    {
+     "title": "Pétrole à 83 dollars malgré les attaques près d'Ormuz : le « mirage » de l'énergie dans l'inflation",
+     "theme": "fx_commodities",
+     "lead": "Le Brent recule fortement en une semaine, alors même que l'Iran multiplie les attaques de pétroliers.",
+     "what": "Dans nos données, le Brent est à 83,33 dollars au 15 décembre (-1,13 % sur la séance, -17,79 % sur une semaine, -12,44 % sur un mois), contre 101,36 dollars le 8 décembre. Le FT rapporte que l'Iran intensifie ses attaques de pétroliers autour du détroit d'Ormuz pour étrangler le commerce du pétrole : les navires subissent l'une des semaines d'attaques les plus lourdes depuis le début de la dernière guerre. L'Agefi juge, dans un article d'analyse, que l'importance accordée par la BCE aux prix de l'énergie sur les anticipations d'inflation à long terme apparaît disproportionnée, et que les indicateurs pris par les banques centrales pour justifier leur politique restrictive pourraient être insuffisamment représentatifs des perspectives futures. Le FT notait aussi que les grands producteurs du Moyen-Orient ont relevé leur production à des niveaux d'avant-guerre selon l'OPEP.",
+     "why": "Le prix reflète à la fois l'offre physique et les anticipations : une forte baisse malgré des attaques suggère que le marché mise sur une désescalade (vote du Congrès, changement politique en Israël) et sur une production retrouvée. L'argument de L'Agefi est que l'énergie, volatile, ne doit pas dicter les anticipations de long terme : c'est une opinion d'analyste.",
+     "impact": "Un Brent à 83 dollars réduit l'inflation importée et soulage les marges des industriels et des compagnies aériennes ; il pèse sur les groupes pétroliers et sur les pays producteurs. Il donne aux banques centrales un argument pour ne pas poursuivre les hausses, mais ce n'est pas la seule variable qu'elles regardent. Pour les produits structurés indexés sur l'énergie, la baisse rapproche le sous-jacent des barrières. Les attaques maritimes peuvent faire remonter les cours et les primes d'assurance.",
+     "interview": {
+      "question": "Le Brent perd 18 % en une semaine alors que les attaques de pétroliers se poursuivent : comment l'expliquer, et quelle place l'énergie doit-elle avoir dans les anticipations d'inflation d'une banque centrale ?",
+      "hints": [
+       "Prix, offre physique et anticipations.",
+       "Prime de risque géopolitique.",
+       "Énergie versus inflation sous-jacente.",
+       "Effets sur les produits structurés."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Anticipations d'inflation à long terme",
+       "definition": "Niveau d'inflation attendu à un horizon de plusieurs années, suivi de près par les banques centrales car il influence les salaires et les prix."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade",
+       "url": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Anticipations d'inflation : le mirage du pétrole",
+       "url": "https://www.agefi.fr/news/economie-marches/anticipations-dinflation-le-mirage-du-petrole",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "Biggest Middle Eastern oil producers lift output to prewar levels, says Opec",
+       "url": "https://www.ft.com/content/b2d8c075-6bcd-4dce-ae3f-0cd249a975e1?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      }
+     ]
+    },
+    {
+     "title": "S&P 500 : quatrième mois de baisse de fin d'année, une première depuis 1941",
+     "theme": "vol_derivatives",
+     "lead": "Les marchés valorisent près de deux fois plus de risque de récession que les économistes, selon JPMorgan.",
+     "what": "Selon MarketWatch, le S&P 500 est en passe d'enregistrer des pertes sur chacun des quatre derniers mois d'une année, pour la première fois depuis 1941 : il perd environ 5 % depuis le début de décembre. Dans nos données, il rebondit de 1,17 % à 6 974,08 le 16 décembre (-3,91 % sur une semaine, -5,97 % sur un mois), le Nasdaq de 1,48 % à 23 448,5 et le Dow Jones de 0,43 % ; le VIX est à 25,4 au 15 décembre (+31,61 % sur un mois). MarketWatch rapporte que des stratèges de JPMorgan estiment que le marché valorise presque deux fois plus de risque de récession que les économistes de Wall Street, la baisse des banques et d'autres cycliques posant la question. L'Agefi note que les valeurs défensives continuent de porter le marché, avec la rotation depuis la tech vers les styles faible volatilité et qualité.",
+     "why": "Les actions cycliques (banques, industrie) dépendent de la croissance : leur baisse suggère que les investisseurs craignent un ralentissement plus fort que ce que prévoient les économistes. Un écart entre risque de récession implicite et prévisions des économistes peut se résorber dans un sens ou dans l'autre. La statistique de 1941 est historique et ne prédit pas l'avenir.",
+     "impact": "Un VIX à 25,4 renchérit les options : les autocalls sur indices américains offrent des coupons élevés, mais avec des barrières déjà plus proches après plusieurs mois de baisse. La rotation vers les valeurs défensives et de faible volatilité réduit le risque d'un portefeuille mais limite la performance en cas de rebond cyclique. Les paniers worst-of mêlant cycliques et technologiques sont exposés. Le rebond de mercredi ne change pas la tendance mensuelle.",
+     "interview": {
+      "question": "Que dit une baisse des banques et des cycliques sur le risque de récession, et comment l'interpréter par rapport aux prévisions des économistes ?",
+      "hints": [
+       "Actions cycliques et défensives.",
+       "Prix des actifs versus prévisions macro.",
+       "Volatilité et VIX.",
+       "Conséquences sur un autocall."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Valeur défensive",
+       "definition": "Action d'une entreprise dont l'activité dépend peu du cycle économique (santé, alimentation, services publics)."
+      }
+     ],
+     "sources": [
+      {
+       "title": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
+       "url": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories",
+       "source": "MarketWatch"
+      },
+      {
+       "title": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
+       "url": "https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a?mod=mw_rss_topstories",
+       "source": "MarketWatch"
+      },
+      {
+       "title": "Les valeurs défensives continuent de porter le marché",
+       "url": "https://www.agefi.fr/news/economie-marches/les-valeurs-defensives-continuent-de-porter-le-marche",
+       "source": "L'Agefi"
+      }
+     ]
+    },
+    {
+     "title": "BoJ vendredi, BCE jeudi : taux japonais au-dessus de 2 % en 2027 et spread OAT-Bund revenu à 124 points",
+     "theme": "central_banks",
+     "lead": "Les banques centrales poursuivent le resserrement ; la prime de risque française a nettement reculé depuis octobre.",
+     "what": "Selon le FT, la Banque du Japon est attendue en hausse de taux vendredi 18 décembre, l'attention se tournant vers le rythme de resserrement en 2027 : des économistes estiment que les taux pourraient dépasser 2 % l'an prochain. La BCE et la BoE ont décidé jeudi 17 décembre ; la hausse de la BCE à 2,75 % pour le taux de dépôt était attendue selon L'Agefi, mais la décision ne figure pas dans nos données (taux de dépôt à 2,5 %). L'Agefi indique que le spread OAT-Bund à 10 ans, qui avait atteint 175 points de base en octobre, est revenu à moins de 130 au 7 décembre, et se demande si ce répit peut durer. Dans nos données, l'OAT est à 4,408 % et le Bund à 3,17 % au 16 décembre : l'écart est d'environ 124 points de base. Le FT publie aussi une chronique sur la « plomberie monétaire » de l'Europe.",
+     "why": "Une Banque du Japon qui relève ses taux met fin à des décennies de taux très bas : cela peut modifier les flux de capitaux, notamment les positions de portage financées en yen. Le recul du spread français s'explique, selon les sources déjà citées, par des facteurs politiques et par la baisse de l'énergie ; l'analyse de L'Agefi se demande s'il peut durer, sans donner de réponse dans le résumé.",
+     "impact": "Un resserrement de la BoJ peut renforcer le yen et peser sur les actifs financés par des emprunts en yen. Pour la France, un spread plus bas réduit le coût de financement de l'État et des banques. Pour les produits structurés, des taux plus élevés rendent la protection du capital moins chère. EUR/USD à 1,0704 au 16 décembre. Nos données ne contiennent pas de série japonaise de taux ni de USD/JPY.",
+     "interview": {
+      "question": "Pourquoi une hausse de taux de la Banque du Japon est-elle importante pour les marchés mondiaux, et comment lisez-vous l'évolution du spread OAT-Bund depuis octobre ?",
+      "hints": [
+       "Portage en yen et débouclage.",
+       "Rendements japonais et mondiaux.",
+       "Spread souverain et prime politique.",
+       "Effet sur les banques et produits structurés."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Carry trade en yen",
+       "definition": "Stratégie qui consiste à emprunter en yen à bas taux pour investir dans des actifs mieux rémunérés."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Japan interest rates could climb above 2% next year, economists say",
+       "url": "https://www.ft.com/content/cb076129-462c-45b9-b0a0-23aa34c68b5c?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Le répit sur le niveau de spread des obligations françaises peut-il durer ?",
+       "url": "https://www.agefi.fr/asset-management/analyses/le-repit-sur-le-niveau-de-spread-des-obligations-francaises-peut-il-durer",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "Europe's monetary plumbing",
+       "url": "https://www.ft.com/content/d7d65b4f-bce8-44ab-89ef-91538baa852c?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-17",
    "generated_at": "2026-12-17T05:55:00+00:00",
    "brief": [
@@ -4480,170 +4648,7 @@
      ]
     }
    ]
-  },
-  {
-   "date": "2026-11-17",
-   "generated_at": "2026-11-17T05:55:00+00:00",
-   "brief": [
-    "Taux : le 10 ans américain atteint 5,10 % le 12 novembre (+12 points de base sur la journée, +26 sur une semaine) et le 2 ans 4,86 % ; en Europe, le Bund 10 ans est à 3,45 % et le 10 ans français à 4,93 % le 16 novembre, soit environ 148 points de base d'écart.",
-    "Actions : le FT annonce une ouverture américaine en baisse à la veille des résultats de Nvidia, qui recule de 4 % avant l'ouverture, et CoreWeave de 8 % ; le Nasdaq était à 25 136,27 le 13 novembre (-0,91 %), le VIX à 18,7 le 12.",
-    "Stratégie : Morgan Stanley recommande une surpondération « maximale » des actions dans l'une des perspectives 2027 les plus optimistes ; un vétéran de marché parie au contraire sur un krach de 40 % et un pétrole à 500 $ (MarketWatch).",
-    "Produits : les obligations catastrophe (« cat bonds ») voient leur rendement s'éroder avec l'afflux d'investisseurs, après des niveaux proches de 10 % en 2023 (Le Monde).",
-    "À suivre : New World Development (Hong Kong) chute de 40 % sur une augmentation de capital avec une décote de 80 % (FT) ; Revolut est de nouveau épinglé en Italie pour sa lutte anti-blanchiment (L'Agefi)."
-   ],
-   "articles": [
-    {
-     "title": "Le 10 ans américain à 5,10 % : le rendement bondit après une semaine de hausse",
-     "theme": "credit_sovereign",
-     "lead": "Les rendements américains s'envolent après une inflation élevée et des propos fermes de la Fed ; l'Europe suit, avec un Bund à 3,45 %.",
-     "what": "Nos données donnent le 10 ans américain à 5,10 % le 12 novembre (+12 points de base sur la journée, +26 sur une semaine) et le 2 ans à 4,86 % (+13 ; +40 sur une semaine), des mouvements qui confirment la dureté de la semaine décrite par le FT. En Europe, le Bund 10 ans est à 3,45 % le 16 novembre (+2 points de base, +12 sur une semaine) et le 2 ans à 3,16 % (+3 ; +16), le TEC 10 français à 4,93 % (+4,2 ; +14,1) et le TEC 2 ans à 3,699 %. L'écart OAT-Bund à 10 ans est d'environ 148 points de base. Le taux de dépôt de la BCE est à 2,5 %. L'EUR/USD est à 1,1052 le 13 novembre (-0,26 %).",
-     "why": "Une hausse des rendements courts plus forte que celle des rendements longs, ici +40 points sur le 2 ans américain contre +26 sur le 10 ans en une semaine, traduit surtout un changement d'anticipations de taux directeurs : les investisseurs parient sur une Fed plus restrictive, comme l'a laissé entendre Christopher Waller. Quand le 10 ans américain dépasse 5 %, il devient plus rémunérateur de détenir des obligations d'État que des actions à faible rendement, ce qui pèse sur les valorisations de croissance. La contagion à l'Europe passe par l'arbitrage entre marchés obligataires, sans que nos sources disent si elle est durable.",
-     "impact": "Un 10 ans américain à 5,10 % renchérit le coût de financement des entreprises et des ménages et accroît le rendement offert par les zéro-coupons : pour les notes à capital protégé en dollars, cela libère du budget d'option, donc de la participation ou du coupon. Pour les actions, le taux d'actualisation plus élevé réduit la valeur actuelle des profits futurs, ce qui pénalise la tech. Pour les banques, des pertes latentes sur les portefeuilles d'obligations augmentent, tandis que la marge d'intérêt peut s'améliorer. Un dollar soutenu pèse sur l'EUR/USD.",
-     "interview": {
-      "question": "Le 2 ans américain monte plus vite que le 10 ans : que dit la pente de la courbe et que signifie un 10 ans à 5,10 % pour le prix des actions et des produits structurés ?",
-      "hints": [
-       "Pente 2 ans - 10 ans : anticipations de taux directeurs contre prime de terme.",
-       "Taux d'actualisation et valorisation des actions de croissance.",
-       "Prix du zéro-coupon et budget d'option d'une note à capital protégé.",
-       "Effet de contagion sur les taux européens et sur le dollar."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "Prime de terme",
-       "definition": "Rendement supplémentaire exigé pour détenir une obligation longue plutôt que de réinvestir régulièrement à court terme."
-      }
-     ],
-     "sources": [
-      {
-       "title": "US Treasuries set for worst week since Trump's 'liberation day'",
-       "url": "https://www.ft.com/content/7bebace2-dc87-410a-ae29-ffd9f3176def?syn-25a6b1a6=1",
-       "source": "Financial Times"
-      },
-      {
-       "title": "Hawkward timing",
-       "url": "https://www.ft.com/content/8c2639dc-e5d5-430d-a641-11776ac26f9c",
-       "source": "Financial Times"
-      }
-     ]
-    },
-    {
-     "title": "Nvidia avant ses résultats : le titre et CoreWeave reculent, la question de l'après-Huang",
-     "theme": "equities",
-     "lead": "À la veille des résultats, les premiers sous la direction par intérim de Colette Kress, le titre recule encore et le marché s'interroge sur l'après-Huang.",
-     "what": "Selon le FT, les valeurs technologiques américaines devraient ouvrir en baisse dans le sillage de Nvidia, qui recule de 4 % avant l'ouverture, tandis que CoreWeave perd 8 % sur fond d'inquiétudes persistantes sur l'IA. MarketWatch indique que la première conférence de résultats de Colette Kress comme PDG par intérim, attendue, donnera un aperçu de Nvidia après Jensen Huang. Un stratège de J.P. Morgan Asset Management estime que Nvidia peut éviter le sort des valeurs qui ont atteint le sommet de capitalisation : malgré des prévisions abaissées par de nombreux analystes, l'objectif de cours médian reste très supérieur au cours actuel de 280 $, et la situation de trésorerie et d'endettement du groupe est enviable.",
-     "why": "Un résultat sera jugé par rapport aux attentes, mais aussi par rapport aux perspectives et à la gouvernance. Le dirigeant par intérim ne dissipe pas l'incertitude sur la succession, point soulevé par MarketWatch. L'argument de JPMorgan est classique : une entreprise très profitable et peu endettée peut traverser une correction mieux qu'un acteur fragile, d'où l'écart entre Nvidia et CoreWeave, plus dépendant de la dette. Ces avis de banques sont des opinions et ne garantissent pas l'évolution du cours.",
-     "impact": "Un titre aussi pondéré que Nvidia entraîne le Nasdaq et les paniers de semi-conducteurs : les autocalls indexés sur ces sous-jacents restent proches de leurs barrières. La volatilité implicite reste élevée, ce qui rend les options chères et les coupons nouveaux attractifs, avec un risque de perte en capital plus visible. Les spreads et CDS sur les émetteurs endettés de l'IA, comme CoreWeave, sont un indicateur de stress du secteur. Les teneurs de marché surveillent le risque de gap à l'ouverture, car l'indication avant ouverture est incertaine.",
-     "interview": {
-      "question": "Nvidia s'apprête à publier ses résultats avec un dirigeant par intérim et recule : comment distinguer le risque de l'entreprise du risque de marché pour un produit structuré indexé sur le titre ?",
-      "hints": [
-       "Risque idiosyncratique contre risque de marché.",
-       "Rôle de la succession et de la gouvernance dans la valorisation.",
-       "Volatilité implicite autour des résultats.",
-       "Comparaison avec un émetteur plus endetté (CoreWeave)."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "Interim CEO",
-       "definition": "Dirigeant nommé temporairement, le temps de trouver un successeur permanent."
-      }
-     ],
-     "sources": [
-      {
-       "title": "US tech stocks set to open lower amid Nvidia fallout",
-       "url": "https://www.ft.com/content/12d927a9-98b1-40b9-8f75-01fb56a693d1?syn-25a6b1a6=1",
-       "source": "Financial Times"
-      },
-      {
-       "title": "Three questions for anyone considering the Nvidia CEO job",
-       "url": "https://www.marketwatch.com/story/three-questions-for-anyone-considering-the-nvidia-ceo-job-08ef8120?mod=mw_rss_topstories",
-       "source": "MarketWatch"
-      },
-      {
-       "title": "Why Nvidia can avoid the fate of most stocks that reached the market-cap apex, according to one strategist",
-       "url": "https://www.marketwatch.com/story/why-nvidia-can-avoid-the-fate-of-most-stocks-that-reached-the-apex-by-market-cap-according-to-one-strategist-461e33be?mod=mw_rss_topstories",
-       "source": "MarketWatch"
-      }
-     ]
-    },
-    {
-     "title": "Morgan Stanley surpondère « au maximum » les actions, tandis qu'un autre parie sur un krach : comment parier avec des options",
-     "theme": "vol_derivatives",
-     "lead": "Les avis de stratèges divergent fortement, et MarketWatch détaille une stratégie d'options pour parier contre la tech tout en limitant le risque.",
-     "what": "Selon MarketWatch, les stratèges de Morgan Stanley recommandent de porter l'allocation en actions au maximum possible, dans l'une des perspectives les plus optimistes pour l'an prochain. Un autre article présente un vétéran de marché de 40 ans, Ulf Lindahl, qui fait un pari « solitaire » sur un krach de 40 % des actions américaines et un pétrole à 500 $ dans quelques années. MarketWatch explique aussi comment utiliser des options qui donnent le droit d'acheter et de vendre des ETF de marché, pour miser sur la poursuite de la rotation hors des grandes valeurs technologiques tout en limitant le risque. Nos données donnent le S&P 500 à 7 561,67 le 13 novembre (-0,4 %) et le VIX à 18,7 le 12 novembre (+6,9 %).",
-     "why": "Une position qui donne le droit d'acheter et de vendre le même actif à la même échéance s'appelle un straddle (ou un strangle si les prix d'exercice diffèrent) : elle gagne si le marché bouge fortement dans un sens ou l'autre, et perd la prime payée si le marché reste stable. Elle parie donc sur la volatilité plutôt que sur la direction. Les prévisions extrêmes de Morgan Stanley et de Lindahl illustrent l'incertitude : ce sont des opinions, non des prévisions garanties, et elles se contredisent. Une prévision à plusieurs années comme le pétrole à 500 $ est très spéculative.",
-     "impact": "Quand les avis divergent autant, la demande d'options reste forte et la volatilité implicite se maintient, ce qui rend les produits structurés plus rémunérateurs pour le vendeur de volatilité qu'est le client d'un autocall, mais avec un risque de perte plus tangible. Les ETF d'indice sont des sous-jacents liquides pour des straddles, avec un coût égal à la somme d'un call et d'un put. Pour les banques, les ordres de volatilité alimentent l'activité de dérivés. Les stratégies à levier limité (spreads d'options) permettent de plafonner la perte.",
-     "interview": {
-      "question": "Qu'est-ce qu'un straddle, quand est-il rentable, et quel rapport avec la volatilité implicite et avec le coupon d'un autocall ?",
-      "hints": [
-       "Achat simultané d'un call et d'un put au même prix d'exercice.",
-       "Point mort : prix d'exercice plus ou moins la prime totale.",
-       "Volatilité implicite et coût de la position.",
-       "Lien entre vente de volatilité et coupon d'un autocall."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "Straddle",
-       "definition": "Stratégie d'options consistant à acheter un call et un put de même prix d'exercice et de même échéance, pour parier sur un fort mouvement dans un sens ou dans l'autre."
-      }
-     ],
-     "sources": [
-      {
-       "title": "How to use options to bet against Big Tech, while keeping risk in check",
-       "url": "https://www.marketwatch.com/story/how-to-use-options-to-bet-against-big-tech-while-keeping-risk-in-check-a2609641?mod=mw_rss_topstories",
-       "source": "MarketWatch"
-      },
-      {
-       "title": "Why Morgan Stanley says it's time to go 'max' overweight on stocks",
-       "url": "https://www.marketwatch.com/story/why-morgan-stanley-says-its-time-to-go-max-overweight-on-stocks-bd33b103?mod=mw_rss_topstories",
-       "source": "MarketWatch"
-      },
-      {
-       "title": "Why this 40-year market veteran is making a lonely bet on a 40% stock-market crash — and $500 oil",
-       "url": "https://www.marketwatch.com/story/why-this-40-year-market-veteran-is-making-a-lonely-bet-on-a-40-stock-market-crash-and-500-oil-c62aefdb?mod=mw_rss_topstories",
-       "source": "MarketWatch"
-      }
-     ]
-    },
-    {
-     "title": "Cat bonds : les rendements s'érodent avec l'afflux d'investisseurs",
-     "theme": "structured",
-     "lead": "Les obligations catastrophe attirent toujours plus de capitaux, mais leur rémunération baisse alors que le risque climatique s'intensifie.",
-     "what": "Selon Le Monde, les « cat bonds » (obligations catastrophe), portées par des rendements proches de 10 % en 2023, attirent toujours plus d'investisseurs. Ce succès provoque une érosion de leur rémunération au moment où le risque climatique s'intensifie. Le FT rapporte par ailleurs que des fonds de pension tirent la sonnette d'alarme sur le risque systémique lié aux événements climatiques lors de la COP31. Nos sources ne donnent pas le rendement actuel des cat bonds ni le montant du marché ; le taux de dépôt de la BCE est à 2,5 % et le 10 ans américain à 5,10 % le 12 novembre dans nos données.",
-     "why": "Un cat bond est une obligation dont le remboursement dépend de la non-survenance d'un événement défini (ouragan, séisme) : si la catastrophe se produit, l'investisseur perd tout ou partie du capital. Le rendement rémunère ce risque ; quand l'offre de capital augmente plus vite que l'offre de titres, la prime baisse, c'est l'érosion décrite par Le Monde. Ce type d'actif est peu corrélé aux marchés financiers, d'où son attrait pour la diversification. L'article note la tension entre baisse des primes et hausse du risque climatique.",
-     "impact": "Pour les investisseurs, une prime plus faible pour un risque qui augmente détériore le rapport rendement/risque. Pour les produits structurés, les cat bonds illustrent un mécanisme classique : vente d'un risque rémunérée par un coupon élevé, comme la vente de volatilité dans un autocall. Les assureurs et réassureurs transfèrent ainsi leurs risques aux marchés. Quand les taux montent, comme avec un 10 ans américain à 5,10 %, le rendement relatif des cat bonds par rapport aux obligations d'État diminue, ce qui pèse sur la demande.",
-     "interview": {
-      "question": "Comment fonctionne un cat bond et pourquoi son rendement baisse-t-il quand la demande des investisseurs augmente ?",
-      "hints": [
-       "Mécanisme de déclenchement et perte de capital.",
-       "Prime de risque contre probabilité de perte.",
-       "Faible corrélation avec les marchés financiers.",
-       "Analogie avec la vente d'options et les produits structurés."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "Cat bond",
-       "definition": "Obligation dont le capital peut être perdu si une catastrophe naturelle définie dans le contrat survient, utilisée par les assureurs pour transférer des risques."
-      }
-     ],
-     "sources": [
-      {
-       "title": "Miser sur les risques de catastrophes naturelles rapporte moins",
-       "url": "https://www.lemonde.fr/economie/article/2026/11/16/miser-sur-les-risques-de-catastrophes-naturelles-rapporte-moins_6811732_3234.html",
-       "source": "Le Monde"
-      },
-      {
-       "title": "Pension funds raise alarm on systemic risk from climate events",
-       "url": "https://www.ft.com/content/fcce6df7-7040-4c83-84ea-30f8fbac1239?syn-25a6b1a6=1",
-       "source": "Financial Times"
-      }
-     ]
-    }
-   ]
   }
  ],
- "updated_at": "2026-12-17T05:55:00+00:00"
+ "updated_at": "2026-12-18T05:55:00+00:00"
 }
