@@ -1,6 +1,189 @@
 {
  "days": [
   {
+   "date": "2026-12-19",
+   "generated_at": "2026-12-19T05:55:00+00:00",
+   "brief": [
+    "BCE : elle a relevé son taux de dépôt de 25 points de base à 2,75 % jeudi 17 décembre, sa troisième hausse depuis juin, et revu en hausse ses prévisions d'inflation malgré la forte baisse de l'énergie (FT, L'Agefi) ; nos séries affichent désormais 2,75 %. Pablo Hernández de Cos est confirmé comme prochain président.",
+    "Autres banques centrales : la BoE maintient son taux à 4 % par 5 voix contre 4, surprenant des investisseurs qui pariaient sur une hausse, mais n'exclut pas un nouveau tour de vis dès février (L'Agefi) ; la Banque du Japon relève son taux de 25 points de base à 1,5 %, un plus haut de 31 ans, sur fond d'inflation et de faiblesse du yen (FT).",
+    "Actions : fort rebond jeudi 17 décembre : le Nasdaq gagne 4,14 % à 24 420,18 et le Dow Jones 2,21 % à 48 973,79 ; le Nikkei 2,99 % à 59 765,96 ; S&P 500 à 6 974,08 au 16 décembre (dernier chiffre disponible) ; VIX à 23,77 au 16 décembre. Mais le FT anticipe un repli des valeurs technologiques à l'ouverture, et Micron recule après ses résultats (MarketWatch).",
+    "Taux : OAT 10 ans à 4,488 % (+8 points de base) et Bund à 3,21 % au 17 décembre, soit environ 128 points de base d'écart ; 2 ans américain à 4,71 % et 10 ans à 4,90 % au 16 décembre. EUR/USD à 1,0711.",
+    "Pétrole : le Brent est à 83,33 dollars au 15 décembre (plus bas de quatre mois selon le FT), qui se demande si le marché n'est pas trop baissier sur un nouveau choc d'offre."
+   ],
+   "articles": [
+    {
+     "title": "La BCE relève ses taux à 2,75 % et révise en hausse ses prévisions d'inflation",
+     "theme": "central_banks",
+     "lead": "Une troisième hausse depuis juin, malgré la baisse de l'énergie, avec une communication jugée floue.",
+     "what": "Selon le FT et L'Agefi, la BCE a relevé de 25 points de base son taux de rémunération des dépôts, à 2,75 %, troisième hausse depuis juin. Le FT précise que la banque centrale a revu à la hausse ses prévisions d'inflation malgré la forte baisse des prix de l'énergie, ce qui place la politique monétaire en territoire légèrement restrictif. L'Agefi écrit que Christine Lagarde, lors de son avant-dernière conférence de presse monétaire, est restée floue sur les projections économiques qui justifiaient la hausse. La BCE a par ailleurs publié un suivi des salaires indiquant 2,7 % en 2027, et le Conseil européen a confirmé Pablo Hernández de Cos comme prochain président. Dans nos données, le taux de dépôt est à 2,75 % (+25 points de base), le Bund 2 ans à 2,97 % et le 10 ans à 3,21 %, l'OAT à 4,488 % au 17 décembre : l'écart est d'environ 128 points de base.",
+     "why": "En relevant ses prévisions d'inflation alors que l'énergie recule, la BCE signale qu'elle regarde d'autres composantes (services, salaires) : le suivi des salaires à 2,7 % pour 2027 est un indicateur de la pression salariale. La notion de taux « légèrement restrictif » signifie que le taux directeur dépasse un peu le niveau supposé neutre. Un message flou réduit la prévisibilité de la politique monétaire, ce qui peut accroître la volatilité des taux courts.",
+     "impact": "Pour les obligations, la hausse était attendue : le Bund 10 ans a gagné 4 points de base et l'OAT 8 le jour de la décision, selon nos séries. Pour les banques, un taux plus élevé soutient la marge d'intérêt mais accroît le risque de crédit. Pour les produits structurés en euros, des taux plus élevés rendent la protection du capital moins chère. La transition de présidence ajoute une incertitude sur la suite après mars. Le Monde juge, dans une analyse qui reste une opinion, que la BCE prend le risque d'étouffer peu à peu l'économie.",
+     "interview": {
+      "question": "La BCE relève ses taux et révise en hausse l'inflation alors que l'énergie baisse : comment interprétez-vous ce choix, et que signifie « légèrement restrictif » ?",
+      "hints": [
+       "Inflation sous-jacente, services et salaires.",
+       "Taux neutre et position restrictive.",
+       "Communication et guidance.",
+       "Effet sur la courbe, les banques et l'euro."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Taux neutre",
+       "definition": "Niveau théorique du taux directeur qui ne stimule ni ne freine l'économie."
+      }
+     ],
+     "sources": [
+      {
+       "title": "ECB raises interest rates a quarter point to 2.75%",
+       "url": "https://www.ft.com/content/123215b3-f2d6-4384-893d-9215f625a83a?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      },
+      {
+       "title": "La BCE relève une nouvelle fois ses taux",
+       "url": "https://www.agefi.fr/news/economie-marches/la-bce-releve-une-nouvelle-fois-ses-taux",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "La BCE remonte ses taux dans un climat d'incertitude",
+       "url": "https://www.agefi.fr/news/economie-marches/la-bce-remonte-ses-taux-dans-un-climat-dincertitude",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "ECB wage tracker at 2.7% in 2027",
+       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+       "source": "BCE"
+      },
+      {
+       "title": "En Europe, en rehaussant les taux, la BCE prend le risque d’étouffer peu à peu l’économie : « On dirait Don Quichotte qui se bat contre les moulins à vent ! »",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/17/en-europe-en-rehaussant-les-taux-la-bce-prend-le-risque-d-etouffer-peu-a-peu-l-economie-on-dirait-don-quichotte-qui-se-bat-contre-les-moulins-a-vent_6822585_3234.html",
+       "source": "Le Monde"
+      }
+     ]
+    },
+    {
+     "title": "BoE : statu quo à 4 % par 5 voix contre 4 ; BoJ : hausse à 1,5 %, plus haut en 31 ans",
+     "theme": "central_banks",
+     "lead": "Deux banques centrales divergentes : l'une marque une pause, l'autre poursuit la normalisation.",
+     "what": "Selon L'Agefi et le FT, la Banque d'Angleterre a maintenu son taux directeur à 4 % par 5 voix contre 4, surprenant les investisseurs qui pariaient sur une hausse ; elle n'exclut pas un nouveau tour de vis dès février. Le FT lie ce choix à la récente baisse du pétrole. Le FT indique par ailleurs que la Banque du Japon a relevé son taux de 25 points de base à 1,5 %, un plus haut de 31 ans, alors que l'inflation japonaise accélère à son rythme le plus rapide en un an et que le yen est faible. Le Nikkei gagne 2,99 % à 59 765,96 le 17 décembre dans nos données ; nos séries ne contiennent pas de taux britanniques ni de USD/JPY.",
+     "why": "Un vote serré (5-4) montre un comité divisé : le résultat dépend de quelques voix et des données à venir, ce qui explique l'incertitude sur février. La Banque du Japon, quant à elle, sort de décennies de taux ultra-bas, motivée par l'inflation et la faiblesse de la monnaie : un yen faible renchérit les importations. Chacune de ces décisions est une réaction aux conditions nationales, mais elles influencent les flux de capitaux.",
+     "impact": "Une pause britannique peut peser sur la livre et soutenir les gilts, alors qu'un resserrement japonais pourrait renforcer le yen et modifier les stratégies de portage. Les hausses de la BCE (2,75 %) et de la BoJ (1,5 %) coexistent avec une BoE à 4 % : l'écart de taux entre devises détermine le change. Pour les produits structurés multi-devises, la volatilité de change entre dans le prix. Aucun effet de marché précis n'est mesuré dans nos données.",
+     "interview": {
+      "question": "Comment interprétez-vous un vote 5-4 pour le maintien d'un taux directeur, et que change une hausse de la Banque du Japon pour les marchés mondiaux ?",
+      "hints": [
+       "Division du comité et incertitude.",
+       "Lien inflation, énergie et salaires.",
+       "Portage en yen.",
+       "Écart de taux et change."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Comité de politique monétaire (MPC)",
+       "definition": "Organe de la Banque d'Angleterre qui vote sur le taux directeur ; ses votes sont publiés."
+      }
+     ],
+     "sources": [
+      {
+       "title": "La Banque d'Angleterre surprend en maintenant ses taux inchangés",
+       "url": "https://www.agefi.fr/news/economie-marches/la-banque-dangleterre-surprend-en-maintenant-ses-taux-inchanges",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "Bank of England holds rates steady at 4%",
+       "url": "https://www.ft.com/content/dfed6b96-75fa-4269-a9f5-87b4fc890cfb?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Bank of Japan raises rates to 31-year high",
+       "url": "https://www.ft.com/content/71e0f823-6fbe-4731-b1f7-c0f290ac9b8b",
+       "source": "Financial Times"
+      },
+      {
+       "title": "La Banque du Japon relève ses taux à un plus haut de 31 ans",
+       "url": "https://www.agefi.fr/news/economie-marches/la-banque-du-japon-releve-ses-taux-a-un-plus-haut-de-31-ans",
+       "source": "L'Agefi"
+      }
+     ]
+    },
+    {
+     "title": "Nasdaq +4,1 % jeudi, puis nouveau repli attendu : Micron et la dépendance des particuliers à l'IA",
+     "theme": "vol_derivatives",
+     "lead": "Une journée de rebond spectaculaire suivie d'un doute sur la durabilité du boom de la mémoire.",
+     "what": "Dans nos données, le Nasdaq gagne 4,14 % à 24 420,18 le 17 décembre (+4,65 % sur une semaine), le Dow Jones 2,21 % à 48 973,79, et le Nikkei 2,99 % ; le VIX est à 23,77 au 16 décembre. Selon le FT, le Nasdaq a bondi alors que des opérateurs revenaient sur les valeurs de l'IA, Nvidia menant la hausse ; le FT juge cependant que les valeurs technologiques américaines devraient reculer à l'ouverture après cette hausse d'une journée, les marchés prolongeant une série volatile. MarketWatch indique que Micron baisse après ses résultats, qui n'ont pas dissipé les craintes que le boom de la mémoire atteigne un pic. Le FT rapporte aussi que l'exposition des particuliers américains aux actions de l'IA dépasse un tiers de leurs avoirs, ce qui renforce les craintes qu'un ralentissement affecte les consommateurs et l'économie. Le FT se demande s'il est trop tôt pour dire que la correction de l'IA est terminée.",
+     "why": "Une hausse de plus de 4 % en une séance dans un marché volatil ne confirme pas un retournement : de tels rebonds surviennent aussi dans des tendances baissières. Si les investisseurs particuliers détiennent plus du tiers de leurs actions dans l'IA, une baisse prolongée réduirait leur richesse et leur consommation. Les résultats de Micron comptent comme indicateur de la demande de mémoire pour l'IA.",
+     "impact": "Une volatilité élevée (VIX 23,77) soutient les coupons des autocalls, mais les barrières sont exposées si la tendance se retourne. Pour des produits sur le Nasdaq-100, un mouvement de 4 % en une séance peut déclencher un rappel ou rapprocher d'une barrière selon la date d'observation. Les corrélations élevées dans l'IA limitent la diversification d'un worst-of. Le FT parle d'un repli attendu à l'ouverture de vendredi, que nos données ne confirment pas.",
+     "interview": {
+      "question": "Après un rebond de 4 % d'un indice technologique, comment évaluez-vous la durabilité du mouvement, et quels effets sur la volatilité implicite et les produits structurés ?",
+      "hints": [
+       "Rebond technique versus retournement.",
+       "Concentration des détentions des particuliers.",
+       "Volatilité implicite et skew.",
+       "Rappel ou barrière d'un autocall à date d'observation."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Date d'observation",
+       "definition": "Date à laquelle on compare le niveau du sous-jacent à des seuils pour déterminer rappel anticipé, coupon ou franchissement de barrière."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Nasdaq soars as traders pivot back into AI stocks in late-year rally",
+       "url": "https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      },
+      {
+       "title": "US tech stocks set to slide after one-day surge",
+       "url": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Why Micron's stock is dropping after earnings — and weighing down the broader AI trade",
+       "url": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
+       "source": "MarketWatch"
+      },
+      {
+       "title": "US retail investors' exposure to AI stocks grows to more than a third",
+       "url": "https://www.ft.com/content/c089cba1-d02f-4198-b13a-80534995808b?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      }
+     ]
+    },
+    {
+     "title": "Pétrole : le marché est-il trop baissier après un plus bas de quatre mois ?",
+     "theme": "fx_commodities",
+     "lead": "Le Brent à 83 dollars intègre-t-il le risque d'un nouveau choc d'offre ?",
+     "what": "Selon le FT, les cours du Brent sont tombés à un plus bas de quatre mois, mais les opérateurs pourraient sous-estimer le risque d'un nouveau choc d'offre. Dans nos données, le Brent est à 83,33 dollars au 15 décembre (-17,79 % sur une semaine, -12,44 % sur un mois) ; cette série n'a pas été actualisée depuis. Le FT rapportait que l'Iran intensifiait ses attaques sur des pétroliers autour d'Ormuz, et que la BoE a invoqué la baisse du pétrole dans son maintien des taux. La BCE a de son côté relevé ses prévisions d'inflation malgré la forte baisse de l'énergie. Le détail de l'argumentation du FT sur l'offre ne figure pas dans le résumé.",
+     "why": "Un prix qui baisse fortement après une prime de risque intègre l'espoir d'une désescalade ; si cet espoir est déçu, le prix peut remonter vite. La baisse aide à réduire l'inflation, mais les banques centrales ne s'y fient pas : la BCE regarde l'inflation sous-jacente et les salaires. La conclusion du FT est une opinion sur la sous-estimation du risque, non un fait établi.",
+     "impact": "Un pétrole moins cher soutient la consommation et les marges des industriels, mais le risque d'un retournement entretient une volatilité implicite élevée sur le Brent. Pour les produits structurés indexés sur l'énergie, un sous-jacent plus bas rapproche des barrières ; un choc d'offre aurait l'effet inverse mais dégraderait les indices d'actions. Les compagnies pétrolières voient leurs résultats dépendre du prix.",
+     "interview": {
+      "question": "Pourquoi un marché pétrolier peut-il être « trop baissier », et comment les banques centrales doivent-elles traiter une baisse de l'énergie qui peut s'inverser ?",
+      "hints": [
+       "Prime de risque géopolitique.",
+       "Positionnement des opérateurs.",
+       "Inflation sous-jacente versus énergie.",
+       "Volatilité et produits structurés."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Choc d'offre",
+       "definition": "Perturbation soudaine de la production ou de l'acheminement d'un produit, qui fait monter son prix."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Is the market too bearish on oil?",
+       "url": "https://www.ft.com/content/9e4dd02c-427a-4efd-b92a-b1d263303ad2?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-18",
    "generated_at": "2026-12-18T05:55:00+00:00",
    "brief": [
@@ -4480,175 +4663,7 @@
      ]
     }
    ]
-  },
-  {
-   "date": "2026-11-18",
-   "generated_at": "2026-11-18T05:55:00+00:00",
-   "brief": [
-    "Wall Street : le S&P 500 a perdu 1,92 % et le Nasdaq 2,49 % le 16 novembre (24 509,76 points) ; le FT voit les contrats à terme du Nasdaq 100 repartir avant l'ouverture, les investisseurs attendant les résultats de Nvidia.",
-    "Banques : Deutsche Bank chute en Bourse après la publication d'une enquête fondée sur 15 millions de documents internes (FT, Le Monde, L'Agefi) ; la banque répond que les informations sont anciennes et qu'elle a renforcé ses contrôles.",
-    "Change : le dollar efface ses pertes du « Liberation Day » avec la hausse des anticipations de taux (FT) ; l'EUR/USD est à 1,1014 le 16 novembre (-1,6 % sur une semaine) ; le 10 ans américain est à 5,15 % le 13 novembre.",
-    "Europe : Bruxelles relève ses prévisions de croissance de la zone euro grâce aux exportations liées à l'IA, mais divise par deux celles de la France ; le 10 ans français est à 4,913 % le 17 novembre contre 3,42 % pour le Bund, soit environ 149 points de base d'écart.",
-    "BCE : Berlin désigne Markus Brunnermeier pour le directoire, ce qui ouvrirait la voie à une présidence espagnole avec Pablo Hernández de Cos, selon le FT."
-   ],
-   "articles": [
-    {
-     "title": "Deutsche Bank : 15 millions de documents internes fuités, le titre chute",
-     "theme": "banks",
-     "lead": "Une enquête de presse internationale met en cause les contrôles de la banque ; elle répond que les faits sont anciens et que ses dispositifs ont été renforcés.",
-     "what": "Selon Le Monde et le FT, une fuite de 15 millions de documents internes de Deutsche Bank, exploitée par une enquête internationale à laquelle Le Monde a participé, mettrait en évidence des défaillances systémiques : la banque aurait ignoré ses propres dispositifs d'alerte pour préserver des marchés très lucratifs, selon l'enquête. L'action chute en Bourse mardi. L'Agefi indique que la banque se défend en disant que les informations sont datées et qu'elle a amélioré ses contrôles depuis ; les pratiques du directeur général, Christian Sewing, sont aussi évoquées par la presse. Ces éléments sont des allégations de presse et des réponses de la banque, non des conclusions d'une autorité. Le cours exact de la baisse ne figure pas dans nos données.",
-     "why": "Les banques sont tenues de surveiller les transactions suspectes (lutte contre le blanchiment, sanctions). Quand des documents internes suggèrent que des alertes ont été ignorées, les investisseurs craignent des enquêtes de régulateurs, des amendes et une atteinte à la réputation. La banque répond que les faits sont anciens : le marché cherche à savoir si les problèmes sont réglés ou persistants, ce que nos sources ne tranchent pas. Une fuite de cette taille n'est pas une décision d'un régulateur : les conséquences juridiques dépendent d'éventuelles enquêtes.",
-     "impact": "Pour une banque cotée, une chute de l'action élève aussi le risque perçu sur sa dette : le spread de crédit de la banque peut s'élargir si le marché anticipe des sanctions, ce qui renchérit son financement et le prix des produits structurés qu'elle émet (la jambe obligataire vaut moins). Pour un client détenteur d'une note émise par cette banque, le risque émetteur est le même quelle que soit la protection de capital affichée. Pour les concurrents, l'affaire peut accroître les exigences de conformité et les coûts. Les amendes passées dans le secteur montrent que de telles affaires peuvent coûter cher, sans qu'on puisse chiffrer ici l'impact.",
-     "interview": {
-      "question": "Une enquête de presse met en cause les contrôles de conformité d'une grande banque et l'action chute : comment le risque se propage-t-il à la dette, aux CDS et aux produits structurés émis par cette banque ?",
-      "hints": [
-       "Risque de réputation, amendes et exigences de capital.",
-       "Spread de crédit et CDS de la banque.",
-       "Risque émetteur d'une note structurée.",
-       "Distinguer allégation de presse et décision d'un régulateur."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "Risque émetteur",
-       "definition": "Risque que l'émetteur d'un produit structuré ne puisse pas honorer ses engagements, indépendamment de la performance du sous-jacent."
-      }
-     ],
-     "sources": [
-      {
-       "title": "« Inside Deutsche Bank » : l'action de la banque chute en Bourse après la publication de l'enquête",
-       "url": "https://www.lemonde.fr/economie/article/2026/11/17/deutsche-bank-chute-en-bourse-apres-une-enquete-sur-une-fuite-de-documents-internes_6812937_3234.html",
-       "source": "Le Monde"
-      },
-      {
-       "title": "Deutsche Bank se défend de problèmes de conformité après des révélations de presse",
-       "url": "https://www.agefi.fr/news/banque-assurance/deutsche-bank-se-defend-apres-des-revelations-basees-sur-des-documents-fuites",
-       "source": "L'Agefi"
-      },
-      {
-       "title": "FirstFT: Leak of 15mn Deutsche Bank files exposes systemic failures",
-       "url": "https://www.ft.com/content/e3364118-7282-4faa-9686-e56e854dab7d?syn-25a6b1a6=1",
-       "source": "Financial Times"
-      }
-     ]
-    },
-    {
-     "title": "Le dollar efface ses pertes du « Liberation Day » alors que les anticipations de taux montent",
-     "theme": "fx_commodities",
-     "lead": "La monnaie américaine retrouve ses niveaux d'avril 2025, portée par des facteurs que le FT qualifie de « tempête parfaite », et les discours de banquiers centraux restent déterminants.",
-     "what": "Selon le FT, le dollar américain est revenu à des niveaux jamais vus depuis avril 2025, effaçant ses pertes du « Liberation Day », sous l'effet de la hausse des anticipations de taux et d'une « tempête parfaite » de facteurs favorables. Dans nos données, l'EUR/USD est à 1,1014 le 16 novembre (-0,34 % sur la journée, -1,6 % sur une semaine, -2,12 % sur un mois) ; le 10 ans américain est à 5,15 % (+5 points de base, +29 sur une semaine) et le 2 ans à 4,88 % le 13 novembre. Une analyse du FT oppose par ailleurs les discours de Christopher Waller (Fed) et de Clare Lombardelli (Banque d'Angleterre), montrant que la communication des banques centrales reste déterminante.",
-     "why": "Un taux de change reflète en partie les écarts de rendement : quand les taux américains montent plus vite que les taux européens, les capitaux affluent vers le dollar, qui s'apprécie. Les anticipations de hausses de la Fed, avec l'hypothèse évoquée par Waller d'un relèvement de 50 points de base, soutiennent cette dynamique. La notion de « tempête parfaite » du FT désigne la convergence de plusieurs facteurs, que le résumé ne détaille pas. Un dollar fort alourdit la dette libellée en dollars des pays émergents et pèse sur les profits des multinationales américaines.",
-     "impact": "Un EUR/USD autour de 1,10 renchérit les importations de la zone euro, dont l'énergie, facturée en dollars, mais soutient les exportateurs européens. Pour les produits structurés, un dollar plus fort modifie le coût de couverture de change des notes en euros indexées sur des actifs américains. Les produits à capital protégé en dollars profitent de rendements américains élevés (zéro-coupon moins cher). Pour les gérants, une couverture de change onéreuse réduit le rendement net : les entreprises de private equity, par exemple, voient leur trésorerie éprouvée par les appels de marge sur ces couvertures, comme le rappelle L'Agefi.",
-     "interview": {
-      "question": "Le dollar atteint ses plus hauts depuis avril 2025 avec la hausse des anticipations de taux : quels canaux expliquent ce lien, et comment un structureur gère-t-il le risque de change d'un produit libellé en euros sur un sous-jacent américain ?",
-      "hints": [
-       "Différentiel de taux et flux de capitaux.",
-       "Couverture de change : coût et appels de marge.",
-       "Effet sur les importations énergétiques de la zone euro.",
-       "Produit quanto ou couvert contre produit non couvert."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "Quanto",
-       "definition": "Produit dérivé dont le paiement, indexé sur un actif en devise étrangère, est converti à un taux de change fixé à l'avance, ce qui élimine le risque de change."
-      }
-     ],
-     "sources": [
-      {
-       "title": "US dollar rally erases 'liberation day' losses as rate expectations rise",
-       "url": "https://www.ft.com/content/b8215e9c-bed2-49e8-a36f-6d7aca599bba?syn-25a6b1a6=1",
-       "source": "Financial Times"
-      },
-      {
-       "title": "A misty outlook for rates",
-       "url": "https://www.ft.com/content/c53ae58c-64b9-4d90-8a0b-d338e80f4614?syn-25a6b1a6=1",
-       "source": "Financial Times"
-      },
-      {
-       "title": "Private equity : quand la couverture de change met la trésorerie à l'épreuve",
-       "url": "https://www.agefi.fr/private-equity/analyses/private-equity-quand-la-couverture-de-change-met-la-tresorerie-a-lepreuve",
-       "source": "L'Agefi"
-      }
-     ]
-    },
-    {
-     "title": "Prévisions d'automne de Bruxelles : la zone euro résiste grâce à l'IA, la France décroche",
-     "theme": "macro_inflation",
-     "lead": "La Commission relève sa croissance pour la zone euro, portée par les exportations liées à l'IA, mais divise par deux ses projections pour la France.",
-     "what": "Selon le FT, Bruxelles relève ses prévisions de croissance de la zone euro, les exportations liées à l'essor de l'IA tirant l'activité, mais les projections de PIB pour la France sont divisées par deux. Le Monde ajoute que la croissance de l'Union a mieux résisté que prévu en 2026, sauf en France, et que l'inflation continuera de peser sur le pouvoir d'achat dans l'ensemble de l'UE en 2027. Nos données donnent le TEC 10 français à 4,913 % et le Bund à 3,42 % le 17 novembre : l'écart OAT-Bund est d'environ 149 points de base. Les chiffres de croissance précis ne figurent pas dans les résumés disponibles.",
-     "why": "Une prévision de la Commission sert de référence aux gouvernements pour bâtir leur budget : une croissance plus faible que prévu réduit les recettes fiscales et augmente le déficit en pourcentage du PIB, ce qui complique la trajectoire de la dette. L'écart entre la zone euro et la France explique en partie l'attention des marchés à l'écart de taux avec l'Allemagne. La mention des exportations liées à l'IA indique que la reprise européenne dépend en partie du cycle d'investissement mondial dans cette technologie, ce qui la rend sensible à un retournement.",
-     "impact": "Une croissance française plus faible alimente le risque perçu sur la dette souveraine, donc le spread OAT-Bund et le coût de financement des banques et entreprises françaises, avec un effet sur le prix des notes structurées émises par des banques françaises. Une zone euro plus solide soutient les actions cycliques européennes et peut réduire la pression sur la BCE pour soutenir l'activité. L'inflation persistante limite la marge de manœuvre de la BCE. Pour les assureurs et banques, la qualité des actifs dépend de la croissance.",
-     "interview": {
-      "question": "La Commission divise par deux la prévision de croissance de la France alors que celle de la zone euro est relevée : quels effets sur la dette, le spread OAT-Bund et le coût de financement des banques françaises ?",
-      "hints": [
-       "Lien croissance - recettes - déficit - dette.",
-       "Spread souverain et prime de risque.",
-       "Transmission aux banques et aux émetteurs de produits structurés.",
-       "Dépendance de la reprise européenne à la demande mondiale d'IA."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "Déficit public",
-       "definition": "Écart annuel négatif entre les recettes et les dépenses de l'État, généralement exprimé en pourcentage du PIB."
-      }
-     ],
-     "sources": [
-      {
-       "title": "Brussels raises Eurozone growth forecasts as AI boom drives exports",
-       "url": "https://www.ft.com/content/ce0f66b9-703d-4e04-b046-bf04a3d9209a?syn-25a6b1a6=1",
-       "source": "Financial Times"
-      },
-      {
-       "title": "La Commission européenne confirme le décrochage de la France dans ses prévisions économiques d'automne",
-       "url": "https://www.lemonde.fr/economie/article/2026/11/17/la-commission-europeenne-confirme-le-decrochage-de-la-france-dans-ses-previsions-economiques-d-automne_6812945_3234.html",
-       "source": "Le Monde"
-      }
-     ]
-    },
-    {
-     "title": "Les gérants réduisent leurs paris sur la tech au rythme le plus rapide en vingt ans",
-     "theme": "equities",
-     "lead": "Une enquête auprès des gérants montre un virage rapide hors des méga-capitalisations, alors que les indices américains ont encore reculé le 16 novembre.",
-     "what": "Selon MarketWatch, les gérants de fonds ont réduit leurs paris sur la tech au rythme le plus rapide depuis vingt ans, se déportant des méga-capitalisations technologiques et devenant moins pessimistes sur les obligations, tout en gardant des positions en liquidités très faibles alors que les prévisions de croissance mondiale sont optimistes ; le risque de queue qui les inquiète n'est pas détaillé dans le résumé. MarketWatch rapporte aussi que des fonds comme ceux de Tepper et Loeb avaient accumulé Nvidia et d'autres valeurs avant la baisse d'octobre, selon leurs déclarations 13-F. Nos données donnent le S&P 500 à 7 416,59 le 16 novembre (-1,92 %), le Nasdaq à 24 509,76 (-2,49 %) et le Dow Jones à 51 608,17 (-1,41 %) ; le FT annonce des contrats à terme du Nasdaq 100 en hausse avant l'ouverture, avant les résultats de Nvidia.",
-     "why": "Le positionnement des gérants mesure combien de fonds sont exposés à un thème : quand tous les gérants sont surpondérés, peu d'acheteurs restent pour pousser les prix ; quand ils réduisent, la baisse s'amplifie, puis le thème devient moins encombré, ce qui peut permettre un rebond. Un niveau de liquidités très bas signifie que les gérants ont peu de réserves pour acheter la baisse, ou qu'ils comptent sur la croissance : c'est le point qui préoccupe l'enquête. Les 13-F sont des déclarations trimestrielles des positions des grands fonds américains : elles sont publiées avec retard.",
-     "impact": "Un marché moins encombré par la tech peut réduire le risque de nouveaux débouclages forcés et soutenir un rebond, mais une dispersion plus forte entre valeurs pèse sur les produits worst-of sur paniers technologiques. Le VIX, à 19,3 le 13 novembre (+3,2 %), reste modéré dans nos données, avant la baisse du 16 novembre qu'il ne reflète pas. Pour les autocalls, la baisse du Nasdaq de 2,5 % en une séance rapproche les barrières ; les coupons nouveaux restent attractifs avec la volatilité implicite. Des rebonds brusques sont possibles si les résultats de Nvidia surprennent.",
-     "interview": {
-      "question": "Les gérants réduisent massivement leur exposition à la tech tout en gardant peu de liquidités : que révèle le positionnement du marché sur le risque de rebond ou de nouvelle baisse ?",
-      "hints": [
-       "Positionnement encombré et ventes forcées.",
-       "Rôle des liquidités des gérants comme carburant d'achat.",
-       "Dispersion intra-sectorielle et risque des worst-of.",
-       "Lecture du VIX par rapport à la volatilité réalisée."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "13-F",
-       "definition": "Déclaration trimestrielle aux autorités américaines des positions en actions détenues par les grands gestionnaires de fonds."
-      }
-     ],
-     "sources": [
-      {
-       "title": "Fund managers just slashed their tech bets at the fastest pace in two decades — and this is the tail risk keeping them up at night",
-       "url": "https://www.marketwatch.com/story/fund-managers-just-slashed-their-tech-bets-at-the-fastest-pace-in-two-decades-and-this-is-the-tail-risk-keeping-them-up-at-night-60fcc160?mod=mw_rss_topstories",
-       "source": "MarketWatch"
-      },
-      {
-       "title": "Tepper and Loeb among fund managers piling into Nvidia and other megacap tech stocks on eve of October drawdown",
-       "url": "https://www.marketwatch.com/story/tepper-loeb-among-fund-managers-piling-into-nvidia-and-other-megacap-tech-on-the-eve-of-october-drawdown-de45f572?mod=mw_rss_topstories",
-       "source": "MarketWatch"
-      },
-      {
-       "title": "US tech stocks set to stabilise after volatile run of trading",
-       "url": "https://www.ft.com/content/4a3b9892-67c6-4177-8503-80c0a5eb3b60?syn-25a6b1a6=1",
-       "source": "Financial Times"
-      }
-     ]
-    }
-   ]
   }
  ],
- "updated_at": "2026-12-18T05:55:00+00:00"
+ "updated_at": "2026-12-19T05:55:00+00:00"
 }
