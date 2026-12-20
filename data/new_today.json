@@ -1,217 +1,85 @@
 {
- "generated_at": "2026-12-18T10:35:23+00:00",
- "date": "2026-12-18",
+ "generated_at": "2026-12-19T10:04:31+00:00",
+ "date": "2026-12-19",
  "jobs": [
   {
-   "id": "man-group-69cafb9027b1",
-   "employer": "Man Group",
-   "employer_type": "asset_manager",
-   "platform": "greenhouse",
-   "title": "2027 Systematic Quant Researcher Internship (6-Month Off-Cycle)",
-   "location": "London",
-   "countries": [
-    "GB"
-   ],
-   "country_names": [
-    "United Kingdom"
-   ],
-   "region": "Europe (priority)",
-   "family": "Pricing / Quant",
-   "role_level": "high",
-   "score": 86,
-   "score_breakdown": {
-    "role": 50,
-    "geo": 20,
-    "city": 5,
-    "timing": 11
-   },
-   "timing": "off-cycle",
-   "start": "2027",
-   "deadline": "2027-04-30",
-   "deadline_source": "estimée",
-   "url": "https://job-boards.eu.greenhouse.io/mangroup/jobs/5082551101",
-   "posted_at": "2026-12-17",
-   "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
-   "active": true
-  },
-  {
-   "id": "schonfeld-70aec8ed0abf",
-   "employer": "Schonfeld",
-   "employer_type": "hedge_fund",
-   "platform": "greenhouse",
-   "title": "2027 Quantitative Research Intern",
-   "location": "Greenwich, Connecticut, United States; United States",
-   "countries": [
-    "US"
-   ],
-   "country_names": [
-    "United States"
-   ],
-   "region": "Rest of world",
-   "family": "Pricing / Quant",
-   "role_level": "high",
-   "score": 62,
-   "score_breakdown": {
-    "role": 50,
-    "geo": 0,
-    "city": 0,
-    "timing": 12
-   },
-   "timing": "summer",
-   "start": "2027",
-   "deadline": "",
-   "deadline_source": "",
-   "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8498386",
-   "posted_at": "2026-12-17",
-   "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
-   "active": true
-  },
-  {
-   "id": "nomura-97197c512624",
-   "employer": "Nomura",
-   "employer_type": "intl_bank",
-   "platform": "generic",
-   "title": "2027 - Global Markets Off Cycle Internship – Madrid",
-   "location": "",
-   "countries": [
-    "ES"
-   ],
-   "country_names": [
-    "Spain"
-   ],
-   "region": "Europe (priority)",
-   "family": "Markets (other)",
-   "role_level": "low",
-   "score": 36,
-   "score_breakdown": {
-    "role": 10,
-    "geo": 20,
-    "city": 0,
-    "timing": 6
-   },
-   "timing": "off-cycle",
-   "start": "2027",
-   "deadline": "2027-04-30",
-   "deadline_source": "estimée",
-   "url": "https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/1/opp/1587-2027-Global-Markets-Off-Cycle-Internship-Madrid/en-GB",
-   "posted_at": "",
-   "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
-   "active": true
-  },
-  {
-   "id": "schonfeld-b948aed875c0",
-   "employer": "Schonfeld",
-   "employer_type": "hedge_fund",
-   "platform": "greenhouse",
-   "title": "2027 Equity Middle Office Intern",
-   "location": "New York, New York, United States",
-   "countries": [
-    "US"
-   ],
-   "country_names": [
-    "United States"
-   ],
-   "region": "Rest of world",
-   "family": "Markets (other)",
-   "role_level": "low",
-   "score": 22,
-   "score_breakdown": {
-    "role": 10,
-    "geo": 0,
-    "city": 0,
-    "timing": 12
-   },
-   "timing": "summer",
-   "start": "2027",
-   "deadline": "",
-   "deadline_source": "",
-   "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8172068",
-   "posted_at": "2026-09-04",
-   "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
-   "active": true
-  },
-  {
-   "id": "schonfeld-9d173016144b",
-   "employer": "Schonfeld",
-   "employer_type": "hedge_fund",
-   "platform": "greenhouse",
-   "title": "2027 Equity Middle Office Operations Intern",
-   "location": "Greenwich, Connecticut, United States; United States",
-   "countries": [
-    "US"
-   ],
-   "country_names": [
-    "United States"
-   ],
-   "region": "Rest of world",
-   "family": "Markets (other)",
-   "role_level": "low",
-   "score": 22,
-   "score_breakdown": {
-    "role": 10,
-    "geo": 0,
-    "city": 0,
-    "timing": 12
-   },
-   "timing": "summer",
-   "start": "2027",
-   "deadline": "",
-   "deadline_source": "",
-   "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8498226",
-   "posted_at": "2026-12-17",
-   "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
-   "active": true
-  },
-  {
-   "id": "scotiabank-869e6a5d95c9",
-   "employer": "Scotiabank",
-   "employer_type": "intl_bank",
-   "platform": "successfactors",
-   "title": "2027 Mortgage Capital Markets Summer Analyst - Houston",
-   "location": "Houston, TX, US",
-   "countries": [
-    "US"
-   ],
-   "country_names": [
-    "United States"
-   ],
-   "region": "Rest of world",
-   "family": "Markets (other)",
-   "role_level": "low",
-   "score": 22,
-   "score_breakdown": {
-    "role": 10,
-    "geo": 0,
-    "city": 0,
-    "timing": 12
-   },
-   "timing": "summer",
-   "start": "2027",
-   "deadline": "",
-   "deadline_source": "",
-   "url": "https://jobs.scotiabank.com/job/Houston-2027-Mortgage-Capital-Markets-Summer-Analyst-Houston-TX-78234/609047117/",
-   "posted_at": "",
-   "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
-   "active": true
-  },
-  {
-   "id": "bloomberg-d07cbb5d6936",
-   "employer": "Bloomberg",
+   "id": "s-p-global-7f7e1af28d79",
+   "employer": "S&P Global",
    "employer_type": "software",
-   "platform": "generic",
-   "title": "2027 Bloomberg Intelligence Research Associate Internship - Hong Kong",
-   "location": "",
+   "platform": "workday",
+   "title": "Summer Intern, Americas Sales Strategy",
+   "location": "New York, NY",
    "countries": [
-    "HK"
+    "US"
    ],
    "country_names": [
-    "Hong Kong"
+    "United States"
+   ],
+   "region": "Rest of world",
+   "family": "Markets (other)",
+   "role_level": "low",
+   "score": 22,
+   "score_breakdown": {
+    "role": 10,
+    "geo": 0,
+    "city": 0,
+    "timing": 12
+   },
+   "timing": "summer",
+   "start": "",
+   "deadline": "2027-04-30",
+   "deadline_source": "estimée",
+   "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/New-York-NY/Americas-Sales-Strategy-Intern_332674-1",
+   "posted_at": "",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "active": true
+  },
+  {
+   "id": "s-p-global-b6433912d3ba",
+   "employer": "S&P Global",
+   "employer_type": "software",
+   "platform": "workday",
+   "title": "Summer intern, Inside Sales",
+   "location": "New York, NY",
+   "countries": [
+    "US"
+   ],
+   "country_names": [
+    "United States"
+   ],
+   "region": "Rest of world",
+   "family": "Markets (other)",
+   "role_level": "low",
+   "score": 22,
+   "score_breakdown": {
+    "role": 10,
+    "geo": 0,
+    "city": 0,
+    "timing": 12
+   },
+   "timing": "summer",
+   "start": "",
+   "deadline": "2027-04-30",
+   "deadline_source": "estimée",
+   "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/New-York-NY/Summer-intern--Inside-Sales_332676-1",
+   "posted_at": "2026-12-11",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "active": true
+  },
+  {
+   "id": "s-p-global-25d34fce844d",
+   "employer": "S&P Global",
+   "employer_type": "software",
+   "platform": "workday",
+   "title": "Agribusiness Intern - Economist/Agronomist",
+   "location": "Virtual, BR",
+   "countries": [
+    "BR"
+   ],
+   "country_names": [
+    "Brazil"
    ],
    "region": "Rest of world",
    "family": "Markets (other)",
@@ -224,13 +92,42 @@
     "timing": 0
    },
    "timing": "unknown",
-   "start": "2027",
+   "start": "",
    "deadline": "2027-04-30",
    "deadline_source": "estimée",
-   "url": "https://bloomberg.avature.net/careers/JobDetail/2027-Bloomberg-Intelligence-Research-Associate-Internship-Hong-Kong/46620",
+   "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Virtual-BR/Agribusiness-Intern---Economist-Agronomist_333202-2",
+   "posted_at": "2026-12-16",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "active": true
+  },
+  {
+   "id": "unicredit-ebfc4e014fff",
+   "employer": "UniCredit",
+   "employer_type": "european_bank",
+   "platform": "generic",
+   "title": "Internship - Equity & Brokerage Sales, Client Risk Management",
+   "location": "",
+   "countries": [],
+   "country_names": [],
+   "region": "Unknown",
+   "family": "Markets (other)",
+   "role_level": "low",
+   "score": 10,
+   "score_breakdown": {
+    "role": 10,
+    "geo": 0,
+    "city": 0,
+    "timing": 0
+   },
+   "timing": "unknown",
+   "start": "",
+   "deadline": "2027-04-30",
+   "deadline_source": "estimée",
+   "url": "https://careers.unicredit.eu/en_GB/jobsuche/JobDetail/Internship-Equity-Brokerage-Sales-Client-Risk-Management/124645",
    "posted_at": "",
-   "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
    "active": true
   }
  ]
