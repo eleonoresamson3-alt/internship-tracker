@@ -1,14 +1,146 @@
 {
- "generated_at": "2026-12-19T10:04:31+00:00",
- "date": "2026-12-19",
+ "generated_at": "2026-12-20T10:10:36+00:00",
+ "date": "2026-12-20",
  "jobs": [
   {
-   "id": "s-p-global-7f7e1af28d79",
-   "employer": "S&P Global",
-   "employer_type": "software",
+   "id": "edf-trading-5d9d7eca0ed3",
+   "employer": "EDF Trading",
+   "employer_type": "commodities",
    "platform": "workday",
-   "title": "Summer Intern, Americas Sales Strategy",
-   "location": "New York, NY",
+   "title": "Optimisation and Trading Analyst Intern (Long-Term Power)",
+   "location": "Paris",
+   "countries": [
+    "FR"
+   ],
+   "country_names": [
+    "France"
+   ],
+   "region": "France",
+   "family": "Trading",
+   "role_level": "medium",
+   "score": 76,
+   "score_breakdown": {
+    "role": 30,
+    "geo": 30,
+    "city": 5,
+    "timing": 11
+   },
+   "timing": "off-cycle",
+   "start": "",
+   "deadline": "",
+   "deadline_source": "",
+   "url": "https://edftrading.wd1.myworkdayjobs.com/EDFTrading/job/Paris/Optimisation-and-Trading-Analyst-Intern--Long-Term-Power-_JR1001555",
+   "posted_at": "2026-11-27",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "active": true
+  },
+  {
+   "id": "edf-trading-cd0b1ecb85f2",
+   "employer": "EDF Trading",
+   "employer_type": "commodities",
+   "platform": "workday",
+   "title": "Optimisation and Trading Analyst Intern (Short-Term Power Markets)",
+   "location": "Paris",
+   "countries": [
+    "FR"
+   ],
+   "country_names": [
+    "France"
+   ],
+   "region": "France",
+   "family": "Trading",
+   "role_level": "medium",
+   "score": 76,
+   "score_breakdown": {
+    "role": 30,
+    "geo": 30,
+    "city": 5,
+    "timing": 11
+   },
+   "timing": "off-cycle",
+   "start": "",
+   "deadline": "2027-04-30",
+   "deadline_source": "estimée",
+   "url": "https://edftrading.wd1.myworkdayjobs.com/EDFTrading/job/Paris/Optimisation-and-Trading-Analyst-Intern--Short-Term-Power-Markets-_JR1001554",
+   "posted_at": "2026-11-27",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "active": true
+  },
+  {
+   "id": "edf-trading-c9ee320be901",
+   "employer": "EDF Trading",
+   "employer_type": "commodities",
+   "platform": "workday",
+   "title": "Intraday Trading Intern, AI Integration",
+   "location": "Paris",
+   "countries": [
+    "FR"
+   ],
+   "country_names": [
+    "France"
+   ],
+   "region": "France",
+   "family": "Trading",
+   "role_level": "medium",
+   "score": 65,
+   "score_breakdown": {
+    "role": 30,
+    "geo": 30,
+    "city": 5,
+    "timing": 0
+   },
+   "timing": "unknown",
+   "start": "",
+   "deadline": "2027-04-30",
+   "deadline_source": "estimée",
+   "url": "https://edftrading.wd1.myworkdayjobs.com/EDFTrading/job/Paris/Intraday-Trading-Intern--AI-Integration_JR1001547",
+   "posted_at": "2026-11-27",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "active": true
+  },
+  {
+   "id": "edf-trading-e91ef3d508ab",
+   "employer": "EDF Trading",
+   "employer_type": "commodities",
+   "platform": "workday",
+   "title": "Intraday Trading Intern, European Power Market Research",
+   "location": "Paris",
+   "countries": [
+    "FR"
+   ],
+   "country_names": [
+    "France"
+   ],
+   "region": "France",
+   "family": "Trading",
+   "role_level": "medium",
+   "score": 65,
+   "score_breakdown": {
+    "role": 30,
+    "geo": 30,
+    "city": 5,
+    "timing": 0
+   },
+   "timing": "unknown",
+   "start": "",
+   "deadline": "2027-04-30",
+   "deadline_source": "estimée",
+   "url": "https://edftrading.wd1.myworkdayjobs.com/EDFTrading/job/Paris/Intraday-Trading-Intern--European-Power-Market-Research_JR1001546",
+   "posted_at": "2026-11-27",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "active": true
+  },
+  {
+   "id": "santander-cib-2f6d53535e71",
+   "employer": "Santander CIB",
+   "employer_type": "intl_bank",
+   "platform": "workday",
+   "title": "2027 Technology Risk Management Summer Intern",
+   "location": "Dallas",
    "countries": [
     "US"
    ],
@@ -16,7 +148,7 @@
     "United States"
    ],
    "region": "Rest of world",
-   "family": "Markets (other)",
+   "family": "Risk",
    "role_level": "low",
    "score": 22,
    "score_breakdown": {
@@ -26,108 +158,13 @@
     "timing": 12
    },
    "timing": "summer",
-   "start": "",
-   "deadline": "2027-04-30",
-   "deadline_source": "estimée",
-   "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/New-York-NY/Americas-Sales-Strategy-Intern_332674-1",
+   "start": "2027",
+   "deadline": "",
+   "deadline_source": "",
+   "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Dallas/XMLNAME-2027-Technology-Risk-Management-Summer-Intern_Req1642709",
    "posted_at": "",
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
-   "active": true
-  },
-  {
-   "id": "s-p-global-b6433912d3ba",
-   "employer": "S&P Global",
-   "employer_type": "software",
-   "platform": "workday",
-   "title": "Summer intern, Inside Sales",
-   "location": "New York, NY",
-   "countries": [
-    "US"
-   ],
-   "country_names": [
-    "United States"
-   ],
-   "region": "Rest of world",
-   "family": "Markets (other)",
-   "role_level": "low",
-   "score": 22,
-   "score_breakdown": {
-    "role": 10,
-    "geo": 0,
-    "city": 0,
-    "timing": 12
-   },
-   "timing": "summer",
-   "start": "",
-   "deadline": "2027-04-30",
-   "deadline_source": "estimée",
-   "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/New-York-NY/Summer-intern--Inside-Sales_332676-1",
-   "posted_at": "2026-12-11",
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
-   "active": true
-  },
-  {
-   "id": "s-p-global-25d34fce844d",
-   "employer": "S&P Global",
-   "employer_type": "software",
-   "platform": "workday",
-   "title": "Agribusiness Intern - Economist/Agronomist",
-   "location": "Virtual, BR",
-   "countries": [
-    "BR"
-   ],
-   "country_names": [
-    "Brazil"
-   ],
-   "region": "Rest of world",
-   "family": "Markets (other)",
-   "role_level": "low",
-   "score": 10,
-   "score_breakdown": {
-    "role": 10,
-    "geo": 0,
-    "city": 0,
-    "timing": 0
-   },
-   "timing": "unknown",
-   "start": "",
-   "deadline": "2027-04-30",
-   "deadline_source": "estimée",
-   "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Virtual-BR/Agribusiness-Intern---Economist-Agronomist_333202-2",
-   "posted_at": "2026-12-16",
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
-   "active": true
-  },
-  {
-   "id": "unicredit-ebfc4e014fff",
-   "employer": "UniCredit",
-   "employer_type": "european_bank",
-   "platform": "generic",
-   "title": "Internship - Equity & Brokerage Sales, Client Risk Management",
-   "location": "",
-   "countries": [],
-   "country_names": [],
-   "region": "Unknown",
-   "family": "Markets (other)",
-   "role_level": "low",
-   "score": 10,
-   "score_breakdown": {
-    "role": 10,
-    "geo": 0,
-    "city": 0,
-    "timing": 0
-   },
-   "timing": "unknown",
-   "start": "",
-   "deadline": "2027-04-30",
-   "deadline_source": "estimée",
-   "url": "https://careers.unicredit.eu/en_GB/jobsuche/JobDetail/Internship-Equity-Brokerage-Sales-Client-Risk-Management/124645",
-   "posted_at": "",
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
    "active": true
   }
  ]
