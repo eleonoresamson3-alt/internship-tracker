@@ -1,6 +1,174 @@
 {
  "days": [
   {
+   "date": "2026-12-22",
+   "generated_at": "2026-12-22T05:55:00+00:00",
+   "brief": [
+    "Données de marché : nos séries d'indices actions, du Brent et des taux américains sont indisponibles ce matin : aucun chiffre n'est donné pour elles. Disponibles : VIX à 20,38 au 17 décembre (-14,26 %), EUR/USD à 1,0704 (18 décembre), taux de dépôt de la BCE à 2,75 %, Bund 2 ans à 3,04 % et 10 ans à 3,28 % (21 décembre, +3 points de base), OAT 10 ans à 4,516 % (18 décembre).",
+    "Actions : Morgan Stanley juge que les trois obstacles aux actions sont levés, le marché obligataire ayant selon lui déjà conclu que la Fed a probablement assez resserré ; Goldman Sachs liste des forces qui pourraient soutenir un rallye de fin d'année, dont une moindre volatilité (MarketWatch) ; Citadel Securities redevient optimiste pour la première fois depuis l'été.",
+    "IA : le FT juge qu'il faut agir pour éviter un « arrêt brutal » de l'économie lié à l'IA, faute de « coupe-circuits » crédibles ; il évoque les difficultés de crédit d'OpenAI. Le Sénat américain adopte une loi de contrôle des exportations de puces d'IA vers la Chine, que la Chambre doit examiner lundi.",
+    "Énergie : L'Agefi indique que les marchés du pétrole et du gaz amorcent un retour à la normale, après une année de volatilité record liée à la guerre en Iran ; Anglo American ferme dix jours sa mine de cuivre Los Bronces au Chili, selon le FT.",
+    "Épargne : Bank of America avertit d'une « vague de retraites » de 1 600 milliards de dollars qui menacerait les fonds indiciels sur le S&P 500 ; Kering déprécie d'environ 1,2 milliard d'euros sa participation de 30 % dans Valentino."
+   ],
+   "articles": [
+    {
+     "title": "Morgan Stanley, Goldman : les raisons d'un possible rallye de fin d'année, sans garantie",
+     "theme": "vol_derivatives",
+     "lead": "Le marché obligataire aurait déjà intégré la fin du resserrement ; la volatilité recule.",
+     "what": "Selon MarketWatch, Morgan Stanley juge que les trois obstacles qui retenaient les actions sont levés : le marché obligataire a, selon la banque, conclu avant la Fed que le resserrement est probablement suffisant, et le décalage entre le sommet des rendements et le creux des actions serait exactement le même qu'en 2018. Goldman Sachs liste des facteurs qui pourraient soutenir un rallye jusqu'à la fin de l'année, de la baisse de la volatilité aux liquidités qui reviennent sur le marché. Citadel Securities, teneur de marché, se dit pour la première fois haussier depuis l'été, jugeant les fondamentaux plus solides et les valorisations plus favorables. Dans nos données, le VIX est à 20,38 au 17 décembre (-14,26 % sur la séance, -22,3 % sur une semaine) ; les indices actions ne sont pas disponibles ce matin. Le Bund 10 ans est à 3,28 % au 21 décembre (+10 points de base sur une semaine).",
+     "why": "Ces analyses reposent sur une analogie avec 2018 : après le sommet des rendements, les actions ont touché leur creux avec un décalage constant. Une analogie n'est pas une prévision : les conditions de 2026 diffèrent, notamment avec l'IA. Les opinions de banques d'investissement sont fréquemment optimistes en fin d'année.",
+     "impact": "Un VIX qui baisse réduit le coût des options et donc les coupons proposés pour de nouveaux autocalls à même niveau de taux ; pour les produits déjà émis, un rebond des indices éloigne les barrières. Des liquidités qui reviennent sur le marché peuvent soutenir les cours. Si le scénario ne se réalise pas, la volatilité peut remonter rapidement. Nos données du week-end ne permettent pas de vérifier l'évolution des indices.",
+     "interview": {
+      "question": "Que signifie le décalage entre sommet des rendements et creux des actions, et comment la baisse du VIX influe-t-elle sur le prix et le coupon d'un autocall ?",
+      "hints": [
+       "Analogie historique et limites.",
+       "Taux, valorisation et actions de croissance.",
+       "Volatilité implicite et coupon.",
+       "Distance à la barrière."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Teneur de marché",
+       "definition": "Intermédiaire qui affiche en permanence des prix d'achat et de vente pour assurer la liquidité d'un titre."
+      }
+     ],
+     "sources": [
+      {
+       "title": "The three hurdles holding back stocks are gone, says Morgan Stanley. Here's where to put your money next.",
+       "url": "https://www.marketwatch.com/story/the-three-hurdles-holding-back-stocks-are-gone-says-morgan-stanley-heres-where-to-put-your-money-next-c109fccc?mod=mw_rss_topstories",
+       "source": "MarketWatch"
+      },
+      {
+       "title": "Is Santa real? Goldman Sachs says these forces could drive a stock-market rally into the end of the year.",
+       "url": "https://www.marketwatch.com/story/is-santa-real-goldman-sachs-says-market-forces-could-drive-a-stock-market-rally-into-the-end-of-the-year-732dfeb5?mod=mw_rss_topstories",
+       "source": "MarketWatch"
+      },
+      {
+       "title": "Citadel Securities dodged the AI stock slump. Now a sudden shift in how companies use the service has it turning bullish.",
+       "url": "https://www.marketwatch.com/story/is-the-ai-slump-over-citadel-securities-just-turned-bullish-for-the-first-time-since-summer-3196d095?mod=mw_rss_topstories",
+       "source": "MarketWatch"
+      }
+     ]
+    },
+    {
+     "title": "IA : absence de « coupe-circuits », difficultés de crédit d'OpenAI et contrôle des puces",
+     "theme": "credit_sovereign",
+     "lead": "Le FT appelle à anticiper un arrêt brutal ; le Sénat américain durcit les exportations de puces.",
+     "what": "Selon le FT, il faut agir pour éviter un « arrêt brutal » de l'économie lié à l'IA : il n'existe pas encore de « coupe-circuits » crédibles prêts à être déployés si une gestion de crise devenait nécessaire. Le FT titre sa lettre du matin sur les difficultés de crédit d'OpenAI (le résumé ne les détaille pas). L'Agefi rapporte que le Sénat américain a adopté une loi de contrôle des exportations de puces d'IA, visant à freiner l'accès de la Chine aux puces avancées et aux équipements pour les fabriquer ; la Chambre doit l'examiner lundi. L'Agefi rapportait aussi que les géants du cloud prévoient près de 6 000 milliards de dollars d'investissement d'ici 2030. Nos séries de spreads et d'indices ne sont pas disponibles ce week-end.",
+     "why": "Un « arrêt brutal » désignerait une interruption rapide des flux de financement ou d'investissement qui soutiennent la croissance : sans mécanismes de limitation (coupe-circuits, lignes de liquidité), un choc se propagerait. Le contrôle des exportations ajoute un risque politique pour les fournisseurs de puces. Ces positions sont des opinions du FT et un état de la législation américaine, non des prévisions de marché.",
+     "impact": "Pour les investisseurs, un durcissement des contrôles pèse sur les revenus des fabricants de puces exposés à la Chine ; des difficultés de crédit chez de gros acteurs de l'IA affecteraient leurs fournisseurs et prêteurs. Pour les produits structurés sur la technologie, la volatilité implicite et le risque de gap restent élevés. Les banques exposées aux financements d'infrastructures d'IA pourraient être touchées, ce que nos données ne mesurent pas.",
+     "interview": {
+      "question": "Qu'entend-on par « coupe-circuit » en finance, et pourquoi leur absence est-elle un enjeu face à un financement massif de l'IA ?",
+      "hints": [
+       "Mécanismes de limitation des chocs.",
+       "Liquidité et prêteur en dernier ressort.",
+       "Contrôle des exportations et revenus.",
+       "Exposition des banques."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Coupe-circuit (circuit breaker)",
+       "definition": "Mécanisme qui suspend ou limite une activité (négociation, flux) lors d'un mouvement extrême pour éviter une spirale."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Act now to avoid an AI sudden stop to the economy",
+       "url": "https://www.ft.com/content/9a13f226-2d90-4e5c-88bf-c7ed5d59f8e9?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      },
+      {
+       "title": "FirstFT: OpenAI's credit challenges",
+       "url": "https://www.ft.com/content/eca8131b-dd44-40d0-ab55-0aacf6393432?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Le Sénat américain adopte une loi sur le contrôle des exportations des puces IA",
+       "url": "https://www.agefi.fr/news/economie-marches/le-senat-americain-adopte-une-loi-sur-le-controle-des-exportations-des-puces-ia",
+       "source": "L'Agefi"
+      }
+     ]
+    },
+    {
+     "title": "Bank of America : une « vague de retraites » de 1 600 milliards de dollars menace les fonds indiciels S&P 500",
+     "theme": "equities",
+     "lead": "Démographie et IA pèsent sur l'épargne qui alimente l'indexation, selon une étude.",
+     "what": "Selon MarketWatch, Bank of America prévient qu'une vague de retraites de 1 600 milliards de dollars s'apprête à frapper les fonds indiciels sur le S&P 500, car le ralentissement de la croissance de la population américaine, la hausse des départs à la retraite et les licenciements liés à l'IA mettent en péril une stratégie d'investissement durable et simple. Le résumé ne détaille ni l'horizon ni la méthode. L'Agefi rapporte par ailleurs que le prime brokerage attire les grandes banques : la Royal Bank of Canada vise un marché estimé à 48 milliards de dollars, dont dix grandes banques se partagent le gâteau. Nos indices ne sont pas disponibles ce matin.",
+     "why": "Les fonds indiciels reçoivent des flux réguliers de cotisations de salariés ; quand davantage d'investisseurs partent à la retraite, ils retirent du capital au lieu d'en apporter, ce qui peut peser sur la demande d'actions. Le prime brokerage est l'ensemble des services (financement, prêt de titres, compensation) fournis aux hedge funds : la croissance de ces fonds attise les convoitises. La conclusion de BofA est une projection, non un fait.",
+     "impact": "Des sorties nettes des fonds indiciels réduiraient un soutien structurel aux indices dominés par quelques valeurs. Pour les gérants, cela favoriserait des stratégies actives ou à plus faible corrélation. Pour les banques, l'activité de prime brokerage génère des revenus mais expose au risque de levier des hedge funds, thème de supervision du FSB. Pour les produits structurés, la concentration des indices accroît la corrélation.",
+     "interview": {
+      "question": "Comment la démographie influence-t-elle les flux vers les fonds indiciels, et qu'est-ce que le prime brokerage pour une banque ?",
+      "hints": [
+       "Cotisations et décaissements.",
+       "Concentration de l'indice.",
+       "Services aux hedge funds.",
+       "Risque de levier."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Prime brokerage",
+       "definition": "Ensemble de services fournis par une banque aux hedge funds : financement, prêt de titres, exécution et compensation."
+      }
+     ],
+     "sources": [
+      {
+       "title": "A $1.6 trillion retirement wave is coming for your S&P 500 index fund, Bank of America warns",
+       "url": "https://www.marketwatch.com/story/a-1-6-trillion-retirement-wave-is-coming-for-your-s-p-500-index-fund-bank-of-america-warns-a89f812f?mod=mw_rss_topstories",
+       "source": "MarketWatch"
+      },
+      {
+       "title": "Le prime brokerage aiguise l'appétit des grandes banques",
+       "url": "https://www.agefi.fr/asset-management/actualites/le-prime-brokerage-aiguise-lappetit-des-grandes-banques",
+       "source": "L'Agefi"
+      }
+     ]
+    },
+    {
+     "title": "Pétrole et gaz : retour à la normale attendu en 2027 ; cuivre : Los Bronces fermée",
+     "theme": "fx_commodities",
+     "lead": "Après une année de volatilité record, les experts attendent une forme de normalisation des prix de l'énergie.",
+     "what": "Selon L'Agefi, après une année 2026 marquée par une volatilité record à cause de la guerre en Iran, les experts attendent une forme de normalisation des prix des énergies fossiles en 2027 ; le résumé ne donne ni fourchette de prix ni scénario. Le FT rapporte qu'Anglo American ferme pendant dix jours sa mine de cuivre chilienne Los Bronces, après l'intervention d'un régulateur de l'environnement, alors qu'une crise de pollution s'aggrave. Le FT publie aussi une lettre sur la couverture du dollar fort, avec un titre : « on ne peut pas le battre, alors il vaut mieux se couvrir ». Dans nos données, l'EUR/USD est à 1,0704 au 18 décembre ; le Brent n'est pas disponible ce matin.",
+     "why": "Une normalisation des prix de l'énergie réduirait la volatilité qui a affecté l'inflation, les marges et la politique monétaire en 2026. Pour le cuivre, une fermeture temporaire réduit l'offre à court terme, ce qui peut soutenir les prix, mais dix jours constituent une perturbation limitée. La couverture de change protège un investisseur ou une entreprise contre les variations du dollar au prix d'un coût lié à l'écart de taux.",
+     "impact": "Des prix d'énergie plus stables aident les banques centrales à lire l'inflation sous-jacente et soutiennent les marges des industriels. Pour les producteurs de cuivre, le risque opérationnel et réglementaire est un facteur de valorisation. Pour les produits structurés sur matières premières, une volatilité en baisse réduit les coupons mais aussi le risque de barrière. Nos données ne permettent pas de mesurer l'effet sur les cours.",
+     "interview": {
+      "question": "Pourquoi un retour à la normale des prix de l'énergie compte-t-il pour l'inflation et la politique monétaire, et comment une entreprise doit-elle se couvrir contre un dollar fort ?",
+      "hints": [
+       "Volatilité et anticipations d'inflation.",
+       "Offre de cuivre et perturbations locales.",
+       "Couverture : forwards, options.",
+       "Coût de la couverture et écart de taux."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Contrat à terme de change (forward)",
+       "definition": "Engagement d'acheter ou de vendre une devise à une date future à un cours fixé aujourd'hui, utilisé pour se couvrir."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Les marchés du pétrole et du gaz amorcent un retour à la normale",
+       "url": "https://www.agefi.fr/news/economie-marches/les-marches-du-petrole-et-du-gaz-amorcent-un-retour-a-la-normale",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "Anglo American shuts Chilean copper mine as pollution crisis deepens",
+       "url": "https://www.ft.com/content/621d9e30-1398-4878-bb28-896f7359279a?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Dealing with the stronger dollar",
+       "url": "https://www.ft.com/content/0f6086bf-9eaf-485a-9f51-38ca17e00553?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-21",
    "generated_at": "2026-12-21T05:55:00+00:00",
    "brief": [
@@ -4459,175 +4627,7 @@
      ]
     }
    ]
-  },
-  {
-   "date": "2026-11-21",
-   "generated_at": "2026-11-21T05:55:00+00:00",
-   "brief": [
-    "Marchés : les quatre grands indices américains sont sur la pire semaine depuis le « Liberation Day » d'avril 2025 selon MarketWatch ; le Nasdaq a perdu 2,25 % le 19 novembre (23 879,20 points) et le Dow Jones 2,19 % (49 097,06) ; le Nikkei chute de 5,06 % le 20 novembre (56 436,65).",
-    "Volatilité : L'Agefi parle d'un Vix « au plus haut » et d'investisseurs qui se tournent vers les emprunts d'État ; dans nos données, le VIX est à 24,56 le 18 novembre, avant la séance du 19.",
-    "Taux : le 10 ans français (TEC 10) est à 4,874 % le 20 novembre (-1,0 point de base) contre 3,39 % pour le Bund (-6), soit environ 148 points de base d'écart ; le 10 ans américain était à 5,07 % le 18 novembre.",
-    "Fed : le président Kevin Warsh a lancé cinq groupes de travail (communication, objectif d'inflation, usage des données, bilan, productivité), dont les conclusions sont attendues cet hiver ; il veut réduire la taille du bilan (L'Agefi).",
-    "Entreprises et régulation : Worldline chute de 15 % après un rapport du FT sur ses pratiques de trésorerie ; l'Europe conclut un accord provisoire sur le nouveau cadre SFDR."
-   ],
-   "articles": [
-    {
-     "title": "La pire semaine de Wall Street depuis avril 2025 : les actions corrigent à l'unisson",
-     "theme": "vol_derivatives",
-     "lead": "Les inquiétudes autour de l'IA, mais aussi d'autres secteurs, entraînent une chute mondiale, malgré le succès de l'introduction en Bourse d'Anthropic.",
-     "what": "Selon MarketWatch, les quatre grands indices américains sont en passe de connaître leur pire semaine depuis les droits de douane du « Liberation Day » d'avril 2025, alors même que l'action Anthropic bondit à ses débuts en Bourse. L'Agefi indique qu'après Wall Street jeudi, l'Asie et l'Europe reculent nettement vendredi, la correction touchant aussi d'autres secteurs que l'IA ; certains évoquent des cessions pour dégager des liquidités en vue de cette introduction, le Vix serait au plus haut et les investisseurs se tournent vers les emprunts d'État. Nos données donnent le Nasdaq à 23 879,20 le 19 novembre (-2,25 %, -5,86 % sur une semaine, -9,63 % sur un mois), le Dow Jones à 49 097,06 (-2,19 %) et le Nikkei à 56 436,65 le 20 novembre (-5,06 %). Le VIX de nos données (24,56) date du 18 novembre.",
-     "why": "Quand tous les grands marchés baissent ensemble, la baisse est systémique plutôt que sectorielle : les investisseurs vendent des actifs liquides pour réduire leur risque ou lever du cash, y compris des valeurs qui ne sont pas liées à l'IA. L'idée que certains vendent pour financer une introduction en Bourse est une hypothèse rapportée par L'Agefi, non démontrée. La fuite vers les emprunts d'État correspond au réflexe de refuge, mais elle contraste avec la hausse des rendements des semaines précédentes, ce qui montre que les marchés lisent tour à tour l'inflation et le risque. Ces explications sont celles de la presse.",
-     "impact": "Une volatilité implicite au plus haut renchérit les options et enrichit le coupon proposé sur les autocalls neufs, mais les barrières de protection sont bien plus proches du cours : le Nasdaq a perdu près de 10 % en un mois. Les autocalls émis avant la baisse ont perdu de la valeur de marché, et la probabilité de rappel anticipé a chuté. Les teneurs de marché doivent rééquilibrer leurs couvertures en delta et vega, ce qui peut amplifier les mouvements. Les produits à capital protégé restent protégés à l'échéance, sous réserve du risque de l'émetteur.",
-     "interview": {
-      "question": "Les actions chutent ensemble, la volatilité monte et les investisseurs se tournent vers les emprunts d'État : comment un structureur ajuste-t-il le prix et la couverture d'un autocall dans un tel environnement ?",
-      "hints": [
-       "Volatilité implicite et skew : prix des puts de protection.",
-       "Delta et vega hedging : effet des couvertures sur les mouvements.",
-       "Distance à la barrière et probabilité de rappel anticipé.",
-       "Distinguer valeur de marché et remboursement à l'échéance."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "Skew",
-       "definition": "Écart de volatilité implicite entre des options de prix d'exercice différents ; un skew prononcé signifie que la protection à la baisse coûte cher."
-      }
-     ],
-     "sources": [
-      {
-       "title": "Les places boursières corrigent à l'unisson",
-       "url": "https://www.agefi.fr/news/economie-marches/les-places-boursieres-corrigent-a-lunisson",
-       "source": "L'Agefi"
-      },
-      {
-       "title": "Anthropic's stock surges in its debut — and the rest of the market dives anyway",
-       "url": "https://www.marketwatch.com/story/anthropics-stock-surges-in-its-debut-and-the-rest-of-the-market-dives-anyway-19671218?mod=mw_rss_topstories",
-       "source": "MarketWatch"
-      },
-      {
-       "title": "Citi warns a key stock-market signal is close to flashing red",
-       "url": "https://www.marketwatch.com/story/citi-warns-a-key-stock-market-signal-is-close-to-flashing-red-5cbee1c3?mod=mw_rss_topstories",
-       "source": "MarketWatch"
-      },
-      {
-       "title": "Bank of America strategist warns doom loop could hit stocks with Wall Street underpricing hard-landing risks",
-       "url": "https://www.marketwatch.com/story/bank-of-america-strategist-warns-doom-loop-could-hit-stocks-with-wall-street-underpricing-hard-landing-risks-c3181e57?mod=mw_rss_topstories",
-       "source": "MarketWatch"
-      }
-     ]
-    },
-    {
-     "title": "Fed : sous Kevin Warsh, cinq chantiers stratégiques et un bilan à réduire",
-     "theme": "central_banks",
-     "lead": "Le nouveau président de la Fed a lancé des groupes de travail sur la communication, l'objectif d'inflation, l'usage des données, le bilan et la productivité, avec des conclusions attendues cet hiver.",
-     "what": "Selon L'Agefi, Kevin Warsh, président de la Fed, a nommé le 10 juillet les responsables de groupes de travail sur cinq aspects de sa stratégie monétaire : la communication, l'objectif d'inflation, l'usage des données, la politique de bilan et la productivité ; les conclusions sont attendues pour cet hiver. Le groupe « productivité et emploi », destiné à mesurer les effets de l'IA sur l'inflation et l'emploi, a tenu sa première conférence le 16 novembre à la Fed de San Francisco. Un autre groupe examine le bilan de la Fed, avec l'idée d'en limiter la taille à terme tout en conservant des capacités d'intervention. Nos données donnent le 10 ans américain à 5,07 % et le 2 ans à 4,80 % le 18 novembre.",
-     "why": "Le bilan d'une banque centrale regroupe les titres qu'elle a achetés (assouplissement quantitatif) : le réduire retire de la liquidité du système et peut faire monter les taux longs. La productivité compte parce que si l'IA augmente la production par travailleur, l'économie peut croître sans créer d'inflation, ce qui changerait le niveau de taux jugé neutre ; le débat décrit par L'Agefi est ouvert. Ces travaux ne constituent pas des décisions : les conclusions sont attendues cet hiver, et rien n'indique qu'elles modifieront la décision de décembre sur les taux (réunion les 8-9 décembre selon notre calendrier).",
-     "impact": "Un bilan plus petit à long terme signifie moins d'achats de titres par la Fed, donc une pression haussière potentielle sur les rendements longs et sur le coût de financement de l'État, des banques et des ménages. Pour les produits structurés, des taux longs plus élevés réduisent le prix du zéro-coupon : cela libère du budget d'option pour les notes à capital protégé. Une réflexion sur la communication peut changer la façon dont la Fed oriente les marchés, donc la volatilité des taux. Un objectif d'inflation modifié aurait des effets de grande ampleur sur les anticipations, mais rien ne le suggère à ce stade.",
-     "interview": {
-      "question": "Pourquoi la taille du bilan de la banque centrale influence-t-elle les taux longs, et en quoi des gains de productivité liés à l'IA pourraient-ils modifier la politique monétaire ?",
-      "hints": [
-       "Assouplissement quantitatif et resserrement quantitatif.",
-       "Taux neutre, productivité et inflation.",
-       "Communication et guidance : effet sur les anticipations.",
-       "Conséquences sur la courbe et sur les produits à capital protégé."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "Bilan de la banque centrale",
-       "definition": "Ensemble des actifs (titres achetés) et passifs (monnaie en circulation, réserves bancaires) détenus par la banque centrale ; sa taille influence la liquidité du système."
-      }
-     ],
-     "sources": [
-      {
-       "title": "Kevin Warsh prône une stratégie plus agile pour la Fed",
-       "url": "https://www.agefi.fr/news/economie-marches/kevin-warsh-prone-une-strategie-plus-agile-pour-la-fed",
-       "source": "L'Agefi"
-      },
-      {
-       "title": "Kevin Warsh veut réduire le bilan mais pas les interventions",
-       "url": "https://www.agefi.fr/news/economie-marches/kevin-warsh-veut-reduire-le-bilan-mais-pas-les-interventions",
-       "source": "L'Agefi"
-      },
-      {
-       "title": "La Fed face au défi des gains de productivité de l'IA",
-       "url": "https://www.agefi.fr/news/economie-marches/la-fed-face-au-defi-des-gains-de-productivite-de-lia",
-       "source": "L'Agefi"
-      }
-     ]
-    },
-    {
-     "title": "Worldline chute de 15 % après un rapport du FT sur ses pratiques de trésorerie",
-     "theme": "credit_sovereign",
-     "lead": "Selon le FT, la fintech française aurait retardé des paiements à ses fournisseurs et sollicité des avances de clients avant ses résultats, dans les années précédant l'alerte de 2023.",
-     "what": "Selon Investing.com, l'action Worldline chute de 15 % après un rapport du FT. Le FT indique que la fintech française a retenu à plusieurs reprises des paiements à ses fournisseurs et demandé des avances à ses clients avant la publication de ses résultats, dans les années ayant précédé son avertissement sur résultats de 2023, ce qui a soutenu sa trésorerie selon le FT. Ces éléments sont des informations de presse ; nos sources ne donnent ni la réponse de la société ni d'éventuelles suites réglementaires. Dans nos données, le 10 ans français est à 4,874 % le 20 novembre.",
-     "why": "La trésorerie d'une entreprise dépend en partie du besoin en fonds de roulement : retarder le paiement des fournisseurs ou encaisser des avances de clients augmente temporairement le cash disponible, sans améliorer la rentabilité. Si cette pratique est utilisée avant des dates de publication, elle peut donner une image plus favorable que la réalité, ce qui pose une question de transparence. Les investisseurs et les créanciers s'intéressent à la qualité du flux de trésorerie, et pas seulement à son niveau. Il ne s'agit pas d'une décision d'un régulateur ni d'une conclusion juridique : seulement d'un rapport journalistique.",
-     "impact": "Pour les créanciers de l'entreprise, un doute sur la qualité de la trésorerie peut élargir le spread de ses obligations et renchérir la protection (CDS) : les agences de notation peuvent aussi réexaminer leur jugement. Pour les produits structurés sur le titre, une chute de 15 % en une séance peut franchir des barrières de protection ; la volatilité implicite bondit, les options étant chères. Cela rappelle l'importance de l'analyse du bilan et des flux de trésorerie, et pas seulement du compte de résultat. Les auditeurs et les régulateurs de marché peuvent être sollicités si des irrégularités sont avérées.",
-     "interview": {
-      "question": "Comment une entreprise peut-elle améliorer sa trésorerie sans améliorer sa rentabilité, et quels indicateurs un analyste de crédit regarde-t-il pour le détecter ?",
-      "hints": [
-       "Besoin en fonds de roulement : délais clients et fournisseurs.",
-       "Flux de trésorerie opérationnel contre résultat net.",
-       "Affacturage, avances clients et dette déguisée.",
-       "Effets sur le spread de crédit et la notation."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "Besoin en fonds de roulement",
-       "definition": "Montant nécessaire pour financer le cycle d'exploitation (stocks et créances clients moins dettes fournisseurs) ; le modifier change la trésorerie à court terme sans changer le résultat."
-      }
-     ],
-     "sources": [
-      {
-       "title": "Worldline bolstered cash flow through delayed payments and early receipts",
-       "url": "https://www.ft.com/content/81d9e216-c04f-43f2-a221-d1da2a53ee50?syn-25a6b1a6=1",
-       "source": "Financial Times"
-      },
-      {
-       "title": "Les actions Worldline chutent de 15% après un rapport du FT",
-       "url": "https://fr.investing.com/news/stock-market-news/les-actions-worldline-chutent-de-15-apres-un-rapport-du-ft-3706792",
-       "source": "Investing.com France"
-      }
-     ]
-    },
-    {
-     "title": "Régulation : accord provisoire sur le nouveau cadre SFDR, et les petits découverts deviennent des crédits à la consommation",
-     "theme": "regulation",
-     "lead": "L'Europe simplifie son cadre de finance durable, tandis que la France encadre davantage les découverts de moins de 200 euros.",
-     "what": "Selon L'Agefi, l'Europe a signé un accord provisoire sur le nouveau cadre SFDR (règlement sur la publication d'informations en matière de finance durable) : une fois confirmées par les deux colégislateurs, les règles mises à jour seront publiées au Journal officiel de l'UE et commenceront à s'appliquer deux ans plus tard. Selon Le Monde, à partir du 20 novembre, les découverts bancaires de moins de 200 euros sont considérés comme des crédits à la consommation : les banques doivent examiner la solvabilité du client avant d'accorder une autorisation de découvert. Le contenu détaillé du nouveau cadre SFDR ne figure pas dans le résumé disponible.",
-     "why": "Le SFDR impose aux gestionnaires de fonds de classer et de décrire leurs produits selon leur caractère durable, pour limiter le « greenwashing » ; un nouveau cadre vise à le rendre plus lisible et plus fiable, selon l'esprit général des révisions en cours. Pour les découverts, l'application des règles du crédit à la consommation oblige la banque à évaluer le risque de défaut avant d'accorder une facilité, ce qui protège le client mais ajoute des contraintes. Ces deux textes illustrent la tendance à encadrer la distribution de produits financiers aux particuliers, un thème proche des produits structurés vendus au grand public.",
-     "impact": "Pour les gestionnaires et les émetteurs de produits structurés, un cadre SFDR révisé peut modifier les catégories de produits « durables » et les informations à fournir, avec des coûts de mise en conformité mais plus de clarté pour les clients. Pour les banques de détail, l'examen de solvabilité pour de petits découverts réduit le risque de crédit mais augmente la charge opérationnelle et peut réduire l'offre pour certains clients. Les règles de protection des consommateurs touchent directement la vente de produits structurés par les réseaux bancaires, où le conseil et l'adéquation du produit au profil du client sont centraux.",
-     "interview": {
-      "question": "Pourquoi les régulateurs européens encadrent-ils la communication sur la durabilité des fonds, et quels effets pour les produits structurés vendus au public ?",
-      "hints": [
-       "Lutte contre le greenwashing et classification des produits.",
-       "Information précontractuelle et adéquation au profil du client.",
-       "Coûts de conformité et effets sur l'offre.",
-       "Parallèle avec la protection du consommateur dans le crédit."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "SFDR",
-       "definition": "Règlement européen sur la publication d'informations en matière de durabilité dans le secteur des services financiers, qui classe les fonds selon leur degré de prise en compte de critères durables."
-      }
-     ],
-     "sources": [
-      {
-       "title": "L'Europe signe un accord provisoire sur le nouveau cadre SFDR",
-       "url": "https://www.agefi.fr/asset-management/actualites/leurope-signe-un-accord-provisoire-sur-le-nouveau-cadre-sfdr",
-       "source": "L'Agefi"
-      },
-      {
-       "title": "Les découverts bancaires de moins de 200 euros désormais considérés comme des crédits à la consommation",
-       "url": "https://www.lemonde.fr/argent/article/2026/11/20/les-decouverts-bancaires-de-moins-de-200-euros-desormais-consideres-comme-des-credits-a-la-consommation_6813600_1657007.html",
-       "source": "Le Monde"
-      }
-     ]
-    }
-   ]
   }
  ],
- "updated_at": "2026-12-21T05:55:00+00:00"
+ "updated_at": "2026-12-22T05:55:00+00:00"
 }
