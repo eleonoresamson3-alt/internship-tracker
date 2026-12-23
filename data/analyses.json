@@ -1,6 +1,189 @@
 {
  "days": [
   {
+   "date": "2026-12-23",
+   "generated_at": "2026-12-23T05:55:00+00:00",
+   "brief": [
+    "Puces : le Congrès américain a adopté lundi 21 décembre une loi limitant les exportations de semi-conducteurs, qui impose aussi des restrictions similaires aux alliés des États-Unis ; Nvidia et ASML reculent en pré-ouverture mardi (MarketWatch), la Chine convoque CXMT et YMTC (FT) et l'Europe dénonce une « atteinte massive » à sa souveraineté (Le Monde).",
+    "Marchés : au 18 décembre, le S&P 500 gagne 1,46 % à 7 301,33 (+3,33 % sur la semaine) ; au 21 décembre, le Nasdaq progresse de 0,52 % à 25 017,28 (+10,61 % sur un mois) et le Dow Jones de 0,45 % à 49 799,83 ; le Nikkei de 1,58 % à 61 438,76. VIX à 17,39 au 18 décembre (-14,67 %). Les réactions de mardi ne figurent pas dans nos données.",
+    "Banques : les actions bancaires européennes se dirigent vers leur pire année depuis 2022, sur des craintes liées à la dette publique et au risque cyber de l'IA (FT) ; quatre membres du directoire de Commerzbank, dont la directrice générale, démissionnent (L'Agefi).",
+    "Change et énergie : l'euro est en passe de connaître sa plus forte baisse annuelle depuis plus d'une décennie (FT) ; EUR/USD à 1,0707 au 21 décembre ; les prix du gaz européen ont baissé d'un tiers depuis fin octobre (FT).",
+    "Taux : OAT 10 ans à 4,539 % (21 décembre) et Bund à 3,31 % (22 décembre), soit environ 123 points de base d'écart ; 2 ans américain à 4,81 % et 10 ans à 4,98 % au 18 décembre."
+   ],
+   "articles": [
+    {
+     "title": "Contrôles américains sur les puces : Nvidia et ASML reculent, Pékin convoque ses fabricants",
+     "theme": "regulation",
+     "lead": "Une loi bipartisane qui touche aussi les alliés des États-Unis, au risque de relancer les tensions commerciales.",
+     "what": "Selon Le Monde, le Congrès américain a adopté lundi 21 décembre un projet de loi visant à limiter les exportations de semi-conducteurs pour freiner la Chine dans la course à l'IA, le texte imposant des restrictions similaires aux alliés des États-Unis ; l'Europe dénonce une « atteinte massive » à sa « souveraineté politique et économique ». Le FT indique que le vote est un désaveu bipartisan de la gestion du scandale Nvidia par l'administration Trump, que les valeurs de puces reculent, et que la Chine convoque ses fabricants CXMT et YMTC pour faire le point sur leurs stocks d'équipements ciblés. MarketWatch rapporte que Nvidia et ASML baissent en pré-ouverture mardi, des analystes jugeant que Pékin pourrait attendre avant de riposter. Le FT note que la loi pourrait déstabiliser des alliés comme les Pays-Bas, le Japon et la Corée du Sud. Dans nos données, le Nasdaq est à 25 017,28 au 21 décembre (+0,52 %), avant ces baisses.",
+     "why": "Restreindre l'exportation de puces et d'équipements limite l'accès de la Chine aux capacités de calcul avancées mais prive les fournisseurs d'une partie de leurs débouchés et crée des représailles possibles. Appliquer des règles similaires aux alliés est une extraterritorialité qui suscite l'opposition de l'Europe. Les effets exacts dépendent du texte et de son application, que les résumés ne détaillent pas.",
+     "impact": "Pour Nvidia et ASML, des ventes à la Chine potentiellement réduites pèsent sur les résultats futurs ; la volatilité implicite des titres de puces monte en cas d'escalade. Pour les produits structurés indexés sur le secteur ou sur le Nasdaq-100, le risque de gap lié aux annonces politiques augmente, tandis que les coupons restent attractifs. Pour les pays alliés, des conflits de juridiction pourraient surgir. Nos données de mardi ne sont pas disponibles.",
+     "interview": {
+      "question": "Comment une loi de contrôle des exportations de puces se transmet-elle aux résultats des fabricants, aux valorisations et aux relations commerciales ?",
+      "hints": [
+       "Part de chiffre d'affaires exposé à la Chine.",
+       "Extraterritorialité et alliés.",
+       "Représailles et chaînes d'approvisionnement.",
+       "Volatilité et produits structurés."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Extraterritorialité",
+       "definition": "Application d'une loi nationale au-delà des frontières du pays qui l'a adoptée, par exemple aux entreprises ou aux alliés."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Les Etats-Unis veulent restreindre les exportations de puces informatiques, l'Europe dénonce une « atteinte massive » à sa « souveraineté politique et économique »",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/22/les-etats-unis-veulent-restreindre-les-exportations-de-puces-informatiques-l-europe-denonce-une-atteinte-massive-a-sa-souverainete-politique-et-economique_6824499_3234.html",
+       "source": "Le Monde"
+      },
+      {
+       "title": "Nvidia and ASML stock fall after Congress passes the Match Act. Why Beijing may hold its fire.",
+       "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+       "source": "MarketWatch"
+      },
+      {
+       "title": "China summons its chipmakers over threat from new US controls",
+       "url": "https://www.ft.com/content/c1b84838-575f-4ec2-a9f6-05d81f144bb2?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      },
+      {
+       "title": "What US chip export controls will mean for Nvidia and the world",
+       "url": "https://www.ft.com/content/3b0a28cf-fb16-4eca-b7cc-ad0a500ea35e?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      }
+     ]
+    },
+    {
+     "title": "Rallye de fin d'année : le VIX à 17, Tom Lee vise 8 500 et Citi note l'essoufflement des révisions",
+     "theme": "vol_derivatives",
+     "lead": "Les indices américains rebondissent fortement ; les prévisions restent contrastées.",
+     "what": "Dans nos données, le S&P 500 gagne 1,46 % à 7 301,33 le 18 décembre (+3,33 % sur une semaine), le Nasdaq 0,52 % à 25 017,28 le 21 décembre (+7,33 % sur une semaine, +10,61 % sur un mois) et le Dow Jones 0,45 % à 49 799,83 ; le VIX est à 17,39 au 18 décembre (-14,67 % sur la séance, -29,19 % sur un mois). MarketWatch rapporte que Tom Lee juge que le S&P 500 peut atteindre 8 500 d'ici mai et que Citi voit de la marge pour les actions mais un manque d'étincelle : les révisions de bénéfices ont nettement ralenti au quatrième trimestre, et de bons chiffres en janvier pourraient alimenter d'autres gains. L'Agefi écrit que le secteur technologique alimente le « Santa Rally » : les valeurs défensives plafonnent et celles de l'énergie suivent le pétrole. Le FT mentionne que les actions indiennes effacent leurs pertes de l'année grâce à un « anti-AI trade ».",
+     "why": "Un VIX qui passe de plus de 25 à 17 en quelques jours traduit un recul de la demande de protection : les options deviennent moins chères. Les révisions de bénéfices sont un moteur de cours : si elles ralentissent, la hausse manque d'impulsion. Les prévisions d'un indice à 8 500 sont des opinions, non des faits.",
+     "impact": "Un VIX plus bas réduit les coupons des nouveaux autocalls à même niveau de taux, mais éloigne les barrières pour les produits déjà émis. Un Nasdaq à +10,6 % sur un mois rapproche les produits à capital conditionnel d'un rappel anticipé. Le choc des puces du 22 décembre pourrait inverser une partie du mouvement : nos données ne le montrent pas.",
+     "interview": {
+      "question": "Le VIX baisse de 30 % en un mois alors que l'indice rebondit : quelles conséquences sur les coupons, le risque de barrière et la probabilité de rappel d'un autocall ?",
+      "hints": [
+       "Volatilité implicite et prix des options.",
+       "Distance à la barrière et seuil de rappel.",
+       "Révisions de bénéfices.",
+       "Risques politiques de court terme."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Rappel anticipé",
+       "definition": "Remboursement avant l'échéance d'un produit structuré lorsque le sous-jacent est supérieur à un seuil à une date d'observation."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Why history suggests the S&P 500 can reach 8,500 by May, according to Tom Lee",
+       "url": "https://www.marketwatch.com/story/why-history-suggests-the-s-p-500-can-reach-8-500-by-may-according-to-tom-lee-8bc9ed12?mod=mw_rss_topstories",
+       "source": "MarketWatch"
+      },
+      {
+       "title": "Why Citi says stocks have room to breathe right now, yet are missing a crucial spark",
+       "url": "https://www.marketwatch.com/story/why-citi-says-stocks-have-room-to-breathe-right-now-yet-are-missing-a-crucial-spark-9c095461?mod=mw_rss_topstories",
+       "source": "MarketWatch"
+      },
+      {
+       "title": "Le secteur technologique alimente le «Santa Rally»",
+       "url": "https://www.agefi.fr/news/economie-marches/le-secteur-technologique-alimente-le-santa-rally",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "Indian stocks reverse all of year's losses on 'anti-AI trade'",
+       "url": "https://www.ft.com/content/eeeb63b5-ffcd-4fb1-9e59-ab2dc2bca602?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      }
+     ]
+    },
+    {
+     "title": "Banques européennes : pire année depuis 2022 ; Commerzbank perd sa direction ; la Fed fige un surcroît de capital",
+     "theme": "banks",
+     "lead": "Dette publique, risque cyber lié à l'IA et recomposition du capital pèsent sur le secteur.",
+     "what": "Selon le FT, les actions bancaires européennes se dirigent vers leur pire année depuis 2022, pénalisées par les inquiétudes sur la dette publique en hausse et sur le risque cyber lié à l'IA ; le FT rapporte aussi que les cyberattaques contre la finance britannique ont atteint un record en novembre, avec des incidents importants à plus de cinq fois la moyenne mensuelle. L'Agefi indique que quatre membres du directoire de Commerzbank, dont la directrice générale Bettina Orlopp, ont remis leur démission, laissant la main au PDG d'UniCredit Andrea Orcel, qui voulait leur départ. La Fed annonce que l'exigence de capital supplémentaire des plus grandes banques sera maintenue à ses niveaux de 2026 jusqu'au 31 décembre 2027, en attendant l'entrée en vigueur de la règle finale. Nos données ne contiennent pas de série des banques européennes (CAC 40 et Euro Stoxx 50 indisponibles).",
+     "why": "Une dette publique qui augmente peut peser sur les banques, qui détiennent de la dette souveraine de leur pays. Le risque cyber est un risque opérationnel que l'IA peut aggraver. Un changement de direction chez Commerzbank traduit la prise de contrôle par UniCredit. Le maintien d'une exigence de capital signale la prudence du superviseur américain pendant la transition réglementaire.",
+     "impact": "Pour les banques, un coût du risque et un risque opérationnel plus élevés pourraient réduire leur rentabilité ; la baisse de l'action augmente leur coût de capital. Pour UniCredit, le contrôle de Commerzbank progresse. Pour les produits structurés émis par des banques, un spread émetteur plus large peut relever le coupon mais accroît le risque. Les liens exacts avec la dette publique ne sont pas détaillés dans nos sources.",
+     "interview": {
+      "question": "Pourquoi les banques sont-elles sensibles à la dette publique de leur pays et au risque cyber, et que signifie un changement de direction après une prise de contrôle ?",
+      "hints": [
+       "Détention de titres souverains.",
+       "Risque opérationnel.",
+       "Prise de contrôle et gouvernance.",
+       "Exigences de capital."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Risque opérationnel",
+       "definition": "Risque de pertes dues à des processus, des systèmes, des personnes ou des événements externes défaillants, y compris les cyberattaques."
+      }
+     ],
+     "sources": [
+      {
+       "title": "European bank stocks set for worst year since 2022",
+       "url": "https://www.ft.com/content/7151c063-5106-466a-b450-fb6e15bdf00f?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Les dirigeants de Commerzbank quittent le navire",
+       "url": "https://www.agefi.fr/news/banque-assurance/les-dirigeants-de-commerzbank-quittent-le-navire",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "Cyber attacks in UK finance hit record as AI fuels 'relentless' hacks",
+       "url": "https://www.ft.com/content/b4f0ece7-1fa9-44a6-8714-b6f81f147769?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks",
+       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+       "source": "Fed"
+      }
+     ]
+    },
+    {
+     "title": "L'euro vers sa plus forte baisse annuelle en plus de dix ans ; le gaz européen recule d'un tiers",
+     "theme": "fx_commodities",
+     "lead": "Le sell-off obligataire français et l'énergie chère ont effacé l'essentiel des gains de 2025, selon le FT.",
+     "what": "Selon le FT, l'euro est en passe de connaître sa plus forte baisse annuelle en plus d'une décennie : le sell-off du marché obligataire français et les prix élevés de l'énergie ont effacé l'essentiel des gains de l'an dernier. Dans nos données, l'EUR/USD est à 1,0707 au 21 décembre (+0,03 %, -2,58 % sur un mois). Le FT rapporte aussi que les prix du gaz naturel européen ont baissé d'un tiers depuis fin octobre grâce à une météo douce qui apaise les craintes de pénurie. Dans nos données, l'OAT 10 ans est à 4,539 % (21 décembre, -33,5 points de base sur un mois) et le Bund à 3,31 % (22 décembre) ; l'écart est d'environ 123 points de base. Le Brent n'est disponible qu'au 15 décembre (83,33 dollars).",
+     "why": "Une monnaie baisse quand les investisseurs exigent une prime de risque sur ses actifs ou quand la balance des paiements se détériore : un sell-off obligataire en France et une énergie chère pour l'importateur net qu'est la zone euro ont pu peser sur la monnaie, selon le FT. L'énergie qui recule (gaz -33 %) retire un facteur de pression.",
+     "impact": "Un euro faible renchérit les importations (énergie, matières premières) mais soutient les exportateurs européens et les résultats traduits en euros des entreprises exposées au dollar. Pour un investisseur européen, un dollar fort augmente le rendement en euros des actifs américains non couverts. Pour les produits structurés multi-devises, la volatilité de change entre dans le prix. La baisse du gaz soulage l'inflation importée.",
+     "interview": {
+      "question": "Quels facteurs expliquent un recul annuel de l'euro et comment l'énergie intervient-elle dans la balance des paiements de la zone euro ?",
+      "hints": [
+       "Prime de risque et spreads souverains.",
+       "Balance commerciale et énergie.",
+       "Différentiels de taux avec les États-Unis.",
+       "Effet sur exportateurs et investisseurs."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Balance des paiements",
+       "definition": "Enregistrement des flux économiques entre un pays ou une zone et le reste du monde, y compris le commerce et les capitaux."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Euro set for biggest yearly drop in more than a decade",
+       "url": "https://www.ft.com/content/48c52399-8d00-40d8-a6a9-28c56d3ad602?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      },
+      {
+       "title": "European gas prices tumble as mild weather eases fears of supply crunch",
+       "url": "https://www.ft.com/content/95b375bd-b6f1-4fcb-be4f-50483e6d0e2f?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-22",
    "generated_at": "2026-12-22T05:55:00+00:00",
    "brief": [
@@ -4629,5 +4812,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-22T05:55:00+00:00"
+ "updated_at": "2026-12-23T05:55:00+00:00"
 }
