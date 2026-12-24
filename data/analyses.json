@@ -1,6 +1,179 @@
 {
  "days": [
   {
+   "date": "2026-12-24",
+   "generated_at": "2026-12-24T05:55:00+00:00",
+   "brief": [
+    "France : l'Agence France Trésor confirme une émission de 340 milliards d'euros de dette en 2027, conformément à la loi de finances adoptée le 18 décembre (L'Agefi). L'OAT 10 ans est à 4,607 % au 22 décembre (+6,8 points de base sur la séance, +21,1 sur une semaine), le Bund à 3,32 % au 23 décembre, soit environ 129 points de base d'écart (dates différentes d'un jour).",
+    "Banques centrales : le FT publie le scénario de décembre de son Monetary Policy Radar : « davantage de resserrement de la Fed au premier semestre 2027 » ; L'Agefi chiffre à 600 points de base la hausse cumulée des principales banques centrales en 2026, dans le sillage de la flambée de l'énergie. 2 ans américain à 4,86 % et 10 ans à 5,02 % au 21 décembre.",
+    "Actions : au 22 décembre, le S&P 500 perd 0,42 % à 7 318,07 (+6,16 % sur la semaine), le Nasdaq 1,08 % à 24 745,98 et le Dow Jones 0,04 % à 49 781,23 ; le Nikkei recule de 0,69 % à 61 013,6 ; VIX à 17,0 au 21 décembre. Le FT avertit que le ralentissement attendu des investissements est un signal d'alerte pour les bénéfices ; Goldman Sachs calcule que, sans les jours de décision de la Fed, le S&P 500 serait 55 % plus bas.",
+    "Chine et puces : Trump avertit qu'une loi sur les exportations de puces adoptée à l'unanimité pourrait déclencher une « guerre commerciale à grande échelle » (MarketWatch) ; les investisseurs chinois reviennent sur les actions américaines alors que les avoirs chinois en Treasuries tombent à leur plus bas depuis 2008 (FT).",
+    "Énergie : l'AIE avertit que le choc d'offre énergétique lié à la guerre en Iran jettera une « ombre longue et sombre ». EUR/USD à 1,069 au 22 décembre ; Brent disponible seulement au 15 décembre (83,33 dollars)."
+   ],
+   "articles": [
+    {
+     "title": "La France émettra 340 milliards d'euros de dette en 2027 ; l'OAT remonte à 4,6 %",
+     "theme": "credit_sovereign",
+     "lead": "Le programme d'émission est confirmé, alors que les rendements français se tendent à nouveau en fin d'année.",
+     "what": "Selon L'Agefi, l'Agence France Trésor a dévoilé son programme d'émission pour 2027, en conformité avec la loi de finances adoptée le 18 décembre : 340 milliards d'euros de dette, avec quelques évolutions mineures. Dans nos données, l'OAT 10 ans est à 4,607 % au 22 décembre (+6,8 points de base sur la séance, +21,1 sur une semaine, -26,7 sur un mois) et le 2 ans à 3,515 % (+9,4 points de base) ; le Bund 10 ans est à 3,32 % au 23 décembre : l'écart est d'environ 129 points de base, contre environ 123 la semaine précédente (dates différentes d'un jour). L'Agefi rapporte aussi qu'Eurazeo anticipe une baisse de 7 à 9 % de la valeur de son portefeuille en 2026, face à la hausse des taux et à la baisse des multiples dans certains segments du private equity. Les raisons de la hausse des rendements français du 22 décembre ne figurent pas dans nos sources.",
+     "why": "Un programme d'émission de 340 milliards d'euros mesure le volume que l'État doit placer sur le marché : plus il est élevé, plus la demande doit suivre pour éviter une hausse des rendements. La loi de finances adoptée fixe le cadre budgétaire sur lequel les investisseurs ont fondé leur confiance. Des taux plus élevés réduisent aussi la valeur des actifs non cotés, comme le montre Eurazeo.",
+     "impact": "Une remontée de l'OAT renchérit le financement de l'État et des banques françaises. Pour les produits structurés émis par des banques françaises, un spread émetteur plus élevé réduit la valeur de la jambe obligataire et peut relever le coupon proposé. Pour les gestionnaires de capital-investissement, la hausse des taux pèse sur les valorisations et les levées de fonds. La baisse de 26,7 points de base sur un mois montre que la tension est récente.",
+     "interview": {
+      "question": "Comment le volume d'émissions de l'État et la demande des investisseurs influencent-ils le rendement de l'OAT, et que dit l'écart OAT-Bund ?",
+      "hints": [
+       "Offre de dette et demande.",
+       "Crédibilité budgétaire.",
+       "Spread souverain.",
+       "Effet sur banques et private equity."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Agence France Trésor",
+       "definition": "Organisme de l'État français chargé de gérer la dette publique et d'émettre les titres d'État."
+      }
+     ],
+     "sources": [
+      {
+       "title": "La France confirme l'émission de 340 milliards d'euros de dette en 2027",
+       "url": "https://www.agefi.fr/news/economie-marches/la-france-confirme-lemission-de-340-milliards-deuros-de-dette-en-2027",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "Eurazeo anticipe une baisse de la valeur de son portefeuille au bilan",
+       "url": "https://www.agefi.fr/private-equity/actualites/eurazeo-anticipe-une-baisse-de-la-valeur-de-son-portefeuille-au-bilan-de-7-a-9-sur-lannee-2026",
+       "source": "L'Agefi"
+      }
+     ]
+    },
+    {
+     "title": "Fed : « davantage de resserrement au premier semestre 2027 » ; 600 points de base de hausses en 2026",
+     "theme": "central_banks",
+     "lead": "Le FT et L'Agefi dressent le bilan d'une année de resserrement monétaire généralisé.",
+     "what": "Selon le FT, son équipe Monetary Policy Radar prévoit, dans son scénario de décembre, davantage de resserrement de la Fed au premier semestre 2027 ; le FT publie aussi un article sur « trois leçons de trois réunions de banques centrales » en fin d'année. L'Agefi écrit que les investisseurs ont été surpris par le revirement des politiques monétaires, avec 600 points de base de hausse cumulée par les principales banques centrales cette année, dans le sillage de la flambée des prix de l'énergie ; L'Agefi note aussi que les marchés émergents entament 2027 en meilleure posture, avec un premier semestre qui risque d'être volatil à cause de la politique de la Fed. Dans nos données, le taux de dépôt de la BCE est à 2,75 %, le 2 ans américain à 4,86 % et le 10 ans à 5,02 % au 21 décembre (+14 et +16 points de base sur une semaine), le Bund 2 ans à 3,07 % et le 10 ans à 3,32 % au 23 décembre.",
+     "why": "Une hausse cumulée de 600 points de base répartie entre plusieurs banques centrales est un resserrement massif, motivé par l'inflation importée de l'énergie. Un scénario de resserrement supplémentaire de la Fed en 2027 signifie que les taux courts resteraient élevés plus longtemps, ce qui pèse sur les actifs risqués et sur les pays émergents endettés en dollars. Un scénario est une projection d'analystes, pas une décision.",
+     "impact": "Des taux américains plus élevés soutiennent le dollar et pèsent sur les actions de croissance. Pour les produits structurés, des taux élevés rendent la protection du capital moins chère. Les marchés émergents sont sensibles au calendrier de la Fed, d'où la volatilité attendue au premier semestre. La remontée des rendements de 14 à 16 points de base en une semaine aux États-Unis montre cette sensibilité.",
+     "interview": {
+      "question": "Que signifie un cumul de 600 points de base de hausses en 2026 et comment une Fed plus restrictive en 2027 se transmet-elle aux marchés émergents ?",
+      "hints": [
+       "Inflation importée et énergie.",
+       "Taux courts, courbe et dollar.",
+       "Dette en dollars des émergents.",
+       "Scénario versus décision."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Point de base",
+       "definition": "Un centième de point de pourcentage ; 600 points de base équivalent à 6 points de pourcentage."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Fed to deliver more tightening in first half of 2027",
+       "url": "https://www.ft.com/content/3ec697e2-95c8-4016-a637-7d7dc902af47",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Le virage des banques centrales a façonné la trajectoire des marchés en 2026",
+       "url": "https://www.agefi.fr/news/economie-marches/le-virage-des-banques-centrales-a-faconne-la-trajectoire-des-marches-en-2026",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "When markets complicate life for policymakers",
+       "url": "https://www.ft.com/content/03316b8a-8f30-417f-ad5f-610ff50f210f?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Les marchés émergents entament 2027 en meilleure posture",
+       "url": "https://www.agefi.fr/news/economie-marches/les-marches-emergents-entament-2027-en-meilleure-posture",
+       "source": "L'Agefi"
+      }
+     ]
+    },
+    {
+     "title": "Bénéfices et investissements : le FT alerte, Goldman note le poids des jours de Fed, le S&P 500 recule",
+     "theme": "vol_derivatives",
+     "lead": "Après un rebond de 6 % en une semaine, des signaux contrastés sur la solidité de la hausse.",
+     "what": "Dans nos données, le S&P 500 perd 0,42 % à 7 318,07 le 22 décembre (+6,16 % sur une semaine, +5,9 % sur un mois), le Nasdaq 1,08 % à 24 745,98 (+7,1 % sur une semaine) et le Dow Jones 0,04 % ; le VIX est à 17,0 au 21 décembre (-2,24 %, -52,63 % sur un mois). Le FT avertit que le ralentissement attendu des dépenses d'investissement est un signal d'alerte pour les bénéfices, car il est en décalage avec des estimations de profits plus optimistes, en particulier aux États-Unis. MarketWatch rapporte une statistique de Goldman Sachs : sans les rendements des jours de décision de la Fed et de la veille, le S&P 500 serait à 3 290, soit 55 % sous son niveau actuel. Le FT passe en revue les gagnants et perdants de 2026 : les valeurs de mémoire, les raffineurs américains et Moderna ont prospéré, tandis que le luxe et l'automobile européens ont souffert.",
+     "why": "Les investissements des entreprises (capex) alimentent le chiffre d'affaires de leurs fournisseurs : si les budgets ralentissent alors que les analystes prévoient des bénéfices en hausse, l'écart peut se résorber par des révisions à la baisse. La statistique de Goldman est un calcul rétrospectif qui illustre la concentration des gains sur certains jours, sans valeur prédictive.",
+     "impact": "Un VIX à 17 réduit le coût des options : les coupons des nouveaux autocalls sont moins élevés qu'au début du mois, mais les barrières des produits déjà émis s'éloignent. Si les révisions de bénéfices sont négatives, la volatilité peut remonter vite. Les gagnants de 2026 (mémoire, raffineurs) et les perdants (luxe, automobile) montrent l'importance de la sélection sectorielle dans les paniers.",
+     "interview": {
+      "question": "Pourquoi un ralentissement des investissements des entreprises est-il un risque pour les bénéfices attendus, et que signifie la statistique de Goldman sur les jours de décision de la Fed ?",
+      "hints": [
+       "Capex et revenus des fournisseurs.",
+       "Révisions de bénéfices.",
+       "Concentration des performances.",
+       "Volatilité et coupons d'autocalls."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Capex",
+       "definition": "Dépenses d'investissement d'une entreprise en équipements, bâtiments ou technologies."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Capex is set to slow. That is a potential warning sign for earnings",
+       "url": "https://www.ft.com/content/631497f4-456b-4479-86b8-61c887aaebe4",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Without Fed decision days, the S&P 500 would be 55% lower — and that's just one of Goldman Sachs's wildest market stats",
+       "url": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories",
+       "source": "MarketWatch"
+      },
+      {
+       "title": "The stock market winners and losers of 2026",
+       "url": "https://www.ft.com/content/9c5caedc-cac6-44b8-bd66-176f82ecbafd?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      }
+     ]
+    },
+    {
+     "title": "Puces, Chine et énergie : Trump craint une guerre commerciale, Pékin réduit ses Treasuries, l'AIE parle d'une « ombre longue »",
+     "theme": "fx_commodities",
+     "lead": "Les tensions commerciales et énergétiques redessinent les flux de capitaux.",
+     "what": "Selon MarketWatch, Donald Trump avertit qu'une loi sur les exportations de puces, adoptée à l'unanimité, pourrait déclencher une « guerre commerciale à grande échelle » ; le journal explique comment il pourrait encore la bloquer. Le FT rapporte que les investisseurs chinois reviennent sur les actions américaines alors que les avoirs chinois en Treasuries sont tombés à leur plus bas niveau depuis 2008. Le FT indique aussi que l'AIE avertit que le choc d'offre énergétique lié à la guerre en Iran jettera une « ombre longue et sombre » : un « nouveau monde » où les pays priorisent la sécurité d'approvisionnement, quitte à payer une prime. Dans nos données, l'EUR/USD est à 1,069 au 22 décembre (-0,16 %) et le 10 ans américain à 5,02 % au 21 décembre ; le Brent n'est disponible qu'au 15 décembre (83,33 dollars).",
+     "why": "Une baisse des détentions de Treasuries par la Chine réduit un acheteur historique de dette américaine, ce qui peut peser sur les rendements, tandis qu'un retour vers les actions américaines montre des allocations différentes. La priorité à la sécurité d'approvisionnement implique des coûts énergétiques plus élevés de façon durable, selon l'AIE. Les liens entre ces trois informations ne sont pas établis par nos sources.",
+     "impact": "Une escalade commerciale pèserait sur les valeurs de puces et sur le dollar selon les anticipations ; une réduction des avoirs chinois en Treasuries pourrait peser sur la demande de dette américaine, hypothèse non vérifiée. Pour l'énergie, une prime de sécurité durable soutiendrait les prix et l'inflation. Pour les produits structurés, la volatilité de change et d'énergie entre dans le coût des options.",
+     "interview": {
+      "question": "Pourquoi la baisse des avoirs chinois en Treasuries est-elle suivie par les marchés, et comment la sécurité d'approvisionnement énergétique change-t-elle les prix ?",
+      "hints": [
+       "Demande de dette américaine.",
+       "Diversification des réserves.",
+       "Prime de sécurité énergétique.",
+       "Inflation et banques centrales."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Avoirs en Treasuries",
+       "definition": "Montant de titres du Trésor américain détenus par un investisseur ou un pays, souvent dans ses réserves de change."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Trump warns a unanimous chip-export bill could spark a 'large-scale trade war.' Here's how he could still derail it.",
+       "url": "https://www.marketwatch.com/story/trump-warns-a-unanimous-chip-export-bill-could-spark-a-large-scale-trade-war-heres-how-he-could-still-derail-it-a6cd43d8?mod=mw_rss_topstories",
+       "source": "MarketWatch"
+      },
+      {
+       "title": "Chinese investors pile back into US stocks",
+       "url": "https://www.ft.com/content/dfa70a36-81a8-4cef-8e94-4e3626e817fb?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Energy supply shock from Iran war will cast 'dark and long shadow', warns IEA",
+       "url": "https://www.ft.com/content/26a14a5e-391c-460f-9630-49f12b07bd8d?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-23",
    "generated_at": "2026-12-23T05:55:00+00:00",
    "brief": [
@@ -4812,5 +4985,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-23T05:55:00+00:00"
+ "updated_at": "2026-12-24T05:55:00+00:00"
 }
