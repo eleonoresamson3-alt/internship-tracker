@@ -1,71 +1,67 @@
 {
- "generated_at": "2026-12-22T11:39:49+00:00",
- "date": "2026-12-22",
+ "generated_at": "2026-12-23T11:30:26+00:00",
+ "date": "2026-12-23",
  "jobs": [
   {
-   "id": "jpmorgan-a9a5f3a8dae5",
-   "employer": "JPMorgan",
-   "employer_type": "intl_bank",
-   "platform": "oracle",
-   "title": "2027 Applied Research Internship - Associate Program",
-   "location": "LONDON, United Kingdom",
+   "id": "edf-trading-b86cbc7c2974",
+   "employer": "EDF Trading",
+   "employer_type": "commodities",
+   "platform": "workday",
+   "title": "Quantitative Analyst Intern",
+   "location": "Paris",
    "countries": [
-    "GB"
+    "FR"
    ],
    "country_names": [
-    "United Kingdom"
+    "France"
    ],
-   "region": "Europe (priority)",
-   "family": "Markets (other)",
-   "role_level": "low",
-   "score": 52,
+   "region": "France",
+   "family": "Pricing / Quant",
+   "role_level": "high",
+   "score": 85,
    "score_breakdown": {
-    "role": 10,
-    "geo": 20,
+    "role": 50,
+    "geo": 30,
     "city": 5,
-    "timing": 17
+    "timing": 0
    },
-   "timing": "summer",
-   "start": "2027",
-   "deadline": "",
-   "deadline_source": "",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817824",
-   "posted_at": "2026-12-21",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "timing": "unknown",
+   "start": "",
+   "deadline": "2027-04-30",
+   "deadline_source": "estimée",
+   "url": "https://edftrading.wd1.myworkdayjobs.com/EDFTrading/job/Paris/Quantitative-Analyst-Intern_JR1001542",
+   "posted_at": "",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
    "active": true
   },
   {
-   "id": "m-g-df17c3e75d9e",
-   "employer": "M&G",
-   "employer_type": "asset_manager",
-   "platform": "workday",
-   "title": "Life Investment Office Internship (London)",
-   "location": "London",
-   "countries": [
-    "GB"
-   ],
-   "country_names": [
-    "United Kingdom"
-   ],
-   "region": "Europe (priority)",
+   "id": "unicredit-f58be65ff66e",
+   "employer": "UniCredit",
+   "employer_type": "european_bank",
+   "platform": "generic",
+   "title": "Intern Private Investor and Internal Network Sales (f/m/d)",
+   "location": "",
+   "countries": [],
+   "country_names": [],
+   "region": "Unknown",
    "family": "Markets (other)",
    "role_level": "low",
-   "score": 41,
+   "score": 10,
    "score_breakdown": {
     "role": 10,
-    "geo": 20,
-    "city": 5,
-    "timing": 6
+    "geo": 0,
+    "city": 0,
+    "timing": 0
    },
-   "timing": "off-cycle",
-   "start": "2028-09",
-   "deadline": "2026-12-31",
-   "deadline_source": "annonce",
-   "url": "https://mgpru.wd3.myworkdayjobs.com/mandgprudential/job/London/Life-Investment-Office-Internship--London-_R21007",
-   "posted_at": "2026-11-25",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "timing": "unknown",
+   "start": "",
+   "deadline": "2027-04-30",
+   "deadline_source": "estimée",
+   "url": "https://careers.unicredit.eu/en_GB/jobsuche/JobDetail/Intern-Private-Investor-and-Internal-Network-Sales-f-m-d/118016",
+   "posted_at": "",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
    "active": true
   }
  ]
