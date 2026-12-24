@@ -1,13 +1,46 @@
 {
- "generated_at": "2026-12-23T11:30:26+00:00",
- "date": "2026-12-23",
+ "generated_at": "2026-12-24T11:30:37+00:00",
+ "date": "2026-12-24",
  "jobs": [
   {
-   "id": "edf-trading-b86cbc7c2974",
-   "employer": "EDF Trading",
-   "employer_type": "commodities",
+   "id": "qube-research-technologies-484f160666fe",
+   "employer": "Qube Research & Technologies",
+   "employer_type": "hedge_fund",
+   "platform": "greenhouse",
+   "title": "2027 - Internship, Quantitative Research",
+   "location": "Houston",
+   "countries": [
+    "US"
+   ],
+   "country_names": [
+    "United States"
+   ],
+   "region": "Rest of world",
+   "family": "Pricing / Quant",
+   "role_level": "high",
+   "score": 50,
+   "score_breakdown": {
+    "role": 50,
+    "geo": 0,
+    "city": 0,
+    "timing": 0
+   },
+   "timing": "unknown",
+   "start": "2027",
+   "deadline": "",
+   "deadline_source": "",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8998828002",
+   "posted_at": "2026-12-23",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "active": true
+  },
+  {
+   "id": "euronext-40e72101b539",
+   "employer": "Euronext",
+   "employer_type": "infrastructure",
    "platform": "workday",
-   "title": "Quantitative Analyst Intern",
+   "title": "Risk and Compliance Transformation - intern",
    "location": "Paris",
    "countries": [
     "FR"
@@ -16,52 +49,23 @@
     "France"
    ],
    "region": "France",
-   "family": "Pricing / Quant",
-   "role_level": "high",
-   "score": 85,
+   "family": "Risk",
+   "role_level": "low",
+   "score": 45,
    "score_breakdown": {
-    "role": 50,
+    "role": 10,
     "geo": 30,
     "city": 5,
     "timing": 0
    },
    "timing": "unknown",
    "start": "",
-   "deadline": "2027-04-30",
-   "deadline_source": "estimée",
-   "url": "https://edftrading.wd1.myworkdayjobs.com/EDFTrading/job/Paris/Quantitative-Analyst-Intern_JR1001542",
+   "deadline": "",
+   "deadline_source": "",
+   "url": "https://hrhub.wd3.myworkdayjobs.com/Euronext_Career_Page/job/Paris/Risk-and-Compliance-Transformation---intern_R30200",
    "posted_at": "",
-   "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
-   "active": true
-  },
-  {
-   "id": "unicredit-f58be65ff66e",
-   "employer": "UniCredit",
-   "employer_type": "european_bank",
-   "platform": "generic",
-   "title": "Intern Private Investor and Internal Network Sales (f/m/d)",
-   "location": "",
-   "countries": [],
-   "country_names": [],
-   "region": "Unknown",
-   "family": "Markets (other)",
-   "role_level": "low",
-   "score": 10,
-   "score_breakdown": {
-    "role": 10,
-    "geo": 0,
-    "city": 0,
-    "timing": 0
-   },
-   "timing": "unknown",
-   "start": "",
-   "deadline": "2027-04-30",
-   "deadline_source": "estimée",
-   "url": "https://careers.unicredit.eu/en_GB/jobsuche/JobDetail/Intern-Private-Investor-and-Internal-Network-Sales-f-m-d/118016",
-   "posted_at": "",
-   "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
    "active": true
   }
  ]
