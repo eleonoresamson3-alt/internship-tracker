@@ -1,6 +1,184 @@
 {
  "days": [
   {
+   "date": "2026-12-25",
+   "generated_at": "2026-12-25T05:55:00+00:00",
+   "brief": [
+    "Commerce : les États-Unis et la Chine ont prolongé de six mois, jusqu'au 10 juillet 2027, l'accord commercial de Busan qui plafonne les droits de douane réciproques (L'Agefi, Le Monde) ; MarketWatch rapporte que Pékin menacerait de limiter ses ventes de terres rares en réponse à la loi américaine sur les exportations de puces.",
+    "Pétrole : le Brent rebondit à 93,05 dollars au 22 décembre (+1,13 % sur la séance, +11,66 % sur une semaine) contre 83,33 le 15 ; L'Agefi attribue les fluctuations à la crainte d'une attaque américaine sur l'Iran, tandis que le FT rapporte que des banques de Wall Street prévoient une baisse des prix en 2027 avec le retour des exportations du Moyen-Orient.",
+    "Actions : au 23 décembre, le S&P 500 gagne 0,82 % à 7 378,44 (+5,8 % sur la semaine), le Nasdaq 1,14 % à 25 028,96 et le Dow Jones 0,65 % à 50 106,46 ; le Nikkei recule de 1,34 % à 60 196,63 ; VIX à 17,35 au 22 décembre. Les rachats d'actions de Wall Street atteignent un record de 1 200 milliards de dollars en 2026 (FT).",
+    "Taux : OAT 10 ans à 4,656 % (+4,9 points de base sur la séance, +24,8 sur une semaine) et Bund à 3,32 % au 23 décembre, soit environ 134 points de base d'écart ; le €STR remonte à 2,697 % (+25,1 points de base) après la hausse de la BCE ; 2 ans américain à 4,85 % et 10 ans à 5,02 % au 22 décembre.",
+    "Risques : L'Agefi note que le risque cyber est devenu aux yeux des gérants plus important que tous les autres risques du marché ; la concurrence entre émetteurs obligataires sera plus rude en 2027, avec des volumes records portés par l'IA, selon Goldman Sachs."
+   ],
+   "articles": [
+    {
+     "title": "Trêve commerciale États-Unis–Chine prolongée jusqu'au 10 juillet 2027, malgré les menaces sur les terres rares",
+     "theme": "fx_commodities",
+     "lead": "Un répit tarifaire, mais la loi sur les puces et d'éventuelles restrictions chinoises restent des sources de tension.",
+     "what": "Selon L'Agefi et Le Monde, les États-Unis et la Chine ont prolongé mercredi soir de six mois, jusqu'au 10 juillet 2027, l'accord commercial conclu à Busan en octobre 2025 qui maintient un plafonnement des droits de douane réciproques ; le secrétaire au Trésor Scott Bessent justifie la décision par la volonté d'éviter des interruptions évitables à l'économie alors que les États-Unis cherchent à rebâtir leurs industries critiques. MarketWatch rapporte que la Chine menacerait de limiter ses ventes de terres rares après la décision de Washington de restreindre les exportations de puces, et que Donald Trump a averti que la loi sur les puces pourrait déclencher une « guerre commerciale à grande échelle ». Le FT se demande si c'est la fin de Nvidia en Chine. Dans nos données, le Nasdaq est à 25 028,96 au 23 décembre (+1,14 %) et l'EUR/USD à 1,0678.",
+     "why": "Une trêve tarifaire plafonne les droits de douane tant qu'elle est en vigueur : elle donne de la visibilité aux entreprises, mais elle est temporaire et peut être rompue si d'autres leviers (terres rares, puces) sont utilisés. Les terres rares sont des intrants critiques pour de nombreux produits technologiques : une limitation chinoise serait un levier de représailles. Les menaces rapportées par MarketWatch ne sont pas des décisions.",
+     "impact": "Pour les valeurs de puces et de technologie, une escalade rajouterait de la volatilité ; pour les exportateurs, la prolongation réduit le risque de hausse brutale des droits. Pour les produits structurés sur le Nasdaq-100 ou sur les semi-conducteurs, le risque de gap lié à l'actualité commerciale reste présent. Les producteurs de terres rares pourraient bénéficier de tensions, hypothèse non vérifiée par nos données.",
+     "interview": {
+      "question": "Que protège une trêve tarifaire de six mois et quels leviers restent disponibles pour une escalade entre les États-Unis et la Chine ?",
+      "hints": [
+       "Droits de douane réciproques.",
+       "Terres rares et intrants critiques.",
+       "Contrôles à l'exportation de puces.",
+       "Risque de gap et volatilité."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Terres rares",
+       "definition": "Groupe de métaux utilisés dans les aimants, l'électronique et la défense, dont la Chine domine la production."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Les Etats-Unis et la Chine prolongent leur trêve commerciale de six mois",
+       "url": "https://www.agefi.fr/news/economie-marches/les-etats-unis-et-la-chine-prolongent-leur-treve-commerciale-de-six-mois",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "Les Etats-Unis et la Chine prolongent la trêve sur les droits de douane jusqu'en juillet",
+       "url": "https://www.lemonde.fr/international/article/2026/12/23/les-etats-unis-et-la-chine-prolongent-la-treve-sur-les-droits-de-douane-jusqu-en-juillet_6824925_3210.html",
+       "source": "Le Monde"
+      },
+      {
+       "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
+       "url": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+       "source": "MarketWatch"
+      },
+      {
+       "title": "Is this the end for Nvidia in China?",
+       "url": "https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      }
+     ]
+    },
+    {
+     "title": "Pétrole à 93 dollars : un rebond de 12 % en une semaine, entre menaces sur l'Iran et prévisions de baisse en 2027",
+     "theme": "fx_commodities",
+     "lead": "Le marché oscille entre risque géopolitique immédiat et attente d'une offre abondante.",
+     "what": "Dans nos données, le Brent est à 93,05 dollars au 22 décembre (+1,13 % sur la séance, +11,66 % sur une semaine, +0,31 % sur un mois), contre 83,33 dollars le 15 décembre. Selon L'Agefi, les cours du pétrole et du gaz naturel européen ont fluctué ces deux dernières séances dans la crainte d'une attaque américaine sur l'Iran, et ont nettement rebondi depuis leur point bas de mi-décembre. Le FT rapporte que des banques de Wall Street prévoient une baisse des prix du pétrole en 2027 avec le retour des exportations du Moyen-Orient, tout en continuant de voir une pénurie de capacités de raffinage. L'Agefi parlait aussi, avant les fêtes, d'un retour à la normale attendu en 2027. Le FT cite par ailleurs l'AIE sur une « ombre longue » du choc d'offre.",
+     "why": "Un prix de baril dépend de l'offre physique et d'une prime de risque : une menace d'attaque renforce la prime, alors que le retour des exportations la réduit à moyen terme. Les prévisions de banques portent sur 2027 et ne contredisent pas un rebond de court terme. La pénurie de capacités de raffinage peut soutenir les marges de raffinage même si le brut baisse.",
+     "impact": "Un pétrole plus cher alimente l'inflation importée et la politique monétaire restrictive ; un pétrole plus bas la soulage. Pour les produits structurés indexés sur l'énergie, la volatilité élevée finance des coupons mais accroît le risque de barrière. Pour les actions, les groupes pétroliers et les raffineurs suivent le baril et les marges. Le gaz européen réagit aux mêmes craintes.",
+     "interview": {
+      "question": "Comment distinguer, dans le prix du pétrole, la prime de risque géopolitique de l'équilibre offre-demande, et que disent les prévisions bancaires pour 2027 ?",
+      "hints": [
+       "Prime de risque et menace d'attaque.",
+       "Retour des exportations.",
+       "Capacités de raffinage.",
+       "Transmission à l'inflation."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Marge de raffinage",
+       "definition": "Écart entre le prix des produits raffinés (essence, diesel) et celui du pétrole brut utilisé."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Le marché pétrolier reste suspendu aux menaces américaines",
+       "url": "https://www.agefi.fr/news/economie-marches/le-marche-petrolier-reste-suspendu-aux-menaces-americaines",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast",
+       "url": "https://www.ft.com/content/a7d09468-8f83-47f5-993c-4f0d947a2294?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Energy supply shock from Iran war will cast 'dark and long shadow', warns IEA",
+       "url": "https://www.ft.com/content/26a14a5e-391c-460f-9630-49f12b07bd8d?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      }
+     ]
+    },
+    {
+     "title": "Taux : le €STR remonte à 2,70 % après la BCE, l'OAT à 4,66 % ; l'aplatissement attendu en 2027",
+     "theme": "credit_sovereign",
+     "lead": "La hausse de la BCE se transmet aux taux courts ; l'écart OAT-Bund se creuse à environ 134 points de base.",
+     "what": "Dans nos données, le €STR est à 2,697 % au 23 décembre (+25,1 points de base), soit l'effet de la hausse du taux de dépôt à 2,75 % ; l'OAT 10 ans est à 4,656 % (+4,9 points de base sur la séance, +24,8 sur une semaine) et le Bund 10 ans à 3,32 % : l'écart est d'environ 134 points de base, contre environ 123 le 22 décembre. Le Bund 2 ans est à 3,07 %, l'OAT 2 ans à 3,515 %. Aux États-Unis, le 2 ans est à 4,85 % et le 10 ans à 5,02 % au 22 décembre. L'Agefi écrit que les courbes de taux devraient continuer à s'aplatir en 2027 si les hausses prévues sont confirmées, après une année de volatilité record et de piètre performance, et que la concurrence entre émetteurs obligataires sera plus rude, avec des volumes records portés par l'IA selon Goldman Sachs. Le FT interroge Ray Dalio sur la manière dont les pays « font faillite ».",
+     "why": "Le €STR est le taux de référence au jour le jour de la zone euro : il suit le taux de dépôt de la BCE, d'où le bond de 25 points de base. Une courbe qui s'aplatit signifie que les taux courts montent plus vite que les taux longs, ce qui est cohérent avec un resserrement de la politique monétaire. L'élargissement de l'écart OAT-Bund de 123 (22 décembre) à 134 points de base (23 décembre) montre la sensibilité du spread aux nouvelles, sans que nos sources en donnent la cause.",
+     "impact": "Un offre record d'obligations d'entreprises pourrait élargir les spreads de crédit et renchérir les financements ; l'aplatissement de la courbe comprime la marge d'intermédiation des banques. Pour les produits structurés en euros, des taux courts plus élevés rendent la protection du capital moins chère. Pour les banques françaises, un écart plus large renchérit leur financement.",
+     "interview": {
+      "question": "Qu'est-ce que le €STR, pourquoi suit-il le taux de dépôt de la BCE, et que signifie un aplatissement de la courbe pour les banques et les émetteurs ?",
+      "hints": [
+       "Taux de référence au jour le jour.",
+       "Pente de la courbe.",
+       "Marge d'intermédiation.",
+       "Offre d'obligations et spreads."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "€STR",
+       "definition": "Taux court en euro, mesuré par la BCE à partir des prêts interbancaires au jour le jour non garantis ; il sert de référence de marché."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Les courbes de taux devraient continuer à s'aplatir en 2027",
+       "url": "https://www.agefi.fr/news/economie-marches/les-courbes-de-taux-devraient-continuer-a-saplatir-en-2027",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "La concurrence entre émetteurs obligataires sera plus rude encore en 2027",
+       "url": "https://www.agefi.fr/cash-risk/actualites/la-concurrence-entre-emetteurs-obligataires-sera-plus-rude-encore-en-2027",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "Is the world heading for a debt crisis?",
+       "url": "https://www.ft.com/content/e4eafd46-f367-4f7a-a854-5c14efe076b7?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      }
+     ]
+    },
+    {
+     "title": "Rachats d'actions record de 1 200 milliards de dollars, cyber-risque et crypto de la famille Trump",
+     "theme": "equities",
+     "lead": "Les entreprises américaines rachètent leurs actions malgré l'IA ; les gérants redoutent un « cygne noir » cyber.",
+     "what": "Selon le FT, les rachats d'actions des sociétés de Wall Street atteignent un record de 1 200 milliards de dollars en 2026 malgré le boom des dépenses d'IA : les fabricants de puces et de matériel ont remplacé le recul des rachats des hyperscalers. Le FT rapporte aussi que les projets crypto où le président Trump ou sa famille détiennent des participations ont perdu environ 8,5 milliards de dollars de valeur dans la baisse des actifs numériques. L'Agefi écrit qu'en quelques semaines le risque cyber a pris plus d'importance que tous les autres risques de marché aux yeux des gérants : un accident systémique est jugé extrême mais difficile à évaluer. Dans nos données, le S&P 500 est à 7 378,44 au 23 décembre (+0,82 %), le Nasdaq à 25 028,96, le VIX à 17,35 au 22 décembre.",
+     "why": "Un rachat d'actions réduit le nombre de titres en circulation et soutient le bénéfice par action ; il distribue du capital aux actionnaires. Un montant record montre la capacité de trésorerie des entreprises, mais peut aussi signaler un manque d'investissements alternatifs. Un risque cyber systémique, par exemple une attaque contre une infrastructure financière, est un événement rare à fort impact : difficile à couvrir.",
+     "impact": "Les rachats soutiennent les cours des titres concernés et donc l'indice. Pour les produits structurés, ils influencent le rendement de dividende implicite et le prix des options. Un choc cyber ferait monter la volatilité et pourrait entraîner des franchissements de barrière. Pour les cryptoactifs, la baisse touche les valeurs liées ; nos données n'ont pas de cours crypto.",
+     "interview": {
+      "question": "Pourquoi les rachats d'actions soutiennent-ils les cours et le bénéfice par action, et comment évaluer un risque cyber systémique « cygne noir » ?",
+      "hints": [
+       "Distribution du capital.",
+       "Bénéfice par action.",
+       "Événements rares à fort impact.",
+       "Couverture et assurance cyber."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Cygne noir",
+       "definition": "Événement rare et imprévisible aux conséquences très importantes, difficile à intégrer dans les modèles de risque."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Wall Street buybacks hit record $1.2tn despite AI spending boom",
+       "url": "https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Trump family crypto ventures hard hit in digital assets slump",
+       "url": "https://www.ft.com/content/a9ea9800-4b1d-4699-aa2f-f788aea577a4?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      },
+      {
+       "title": "Les investisseurs redoutent le cygne noir cyber",
+       "url": "https://www.agefi.fr/news/economie-marches/les-investisseurs-redoutent-le-cygne-noir-cyber",
+       "source": "L'Agefi"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-24",
    "generated_at": "2026-12-24T05:55:00+00:00",
    "brief": [
@@ -4820,170 +4998,7 @@
      ]
     }
    ]
-  },
-  {
-   "date": "2026-11-24",
-   "generated_at": "2026-11-24T05:55:00+00:00",
-   "brief": [
-    "Nvidia : le FT annonce que le titre bondit de 30 % après le retour de Jensen Huang décidé par le conseil d'administration, le Nasdaq gagnant 7 % et le S&P 500 5 % en séance lundi 23 novembre ; MarketWatch rapporte que Donald Trump faisait partie de ceux qui poussaient ce retour.",
-    "Volatilité : le VIX est à 35,89 le 20 novembre (+26,2 % sur la journée, +86 % sur une semaine) ; le S&P 500 était à 7 175,83 le 19 novembre (-2,02 %) et le Dow Jones à 48 147,33 le 20 (-1,93 %).",
-    "Asie : Le Monde parle d'un krach plutôt que d'une correction, la Bourse de Corée du Sud ayant perdu près de 50 % depuis juin et celle de Taïwan 30 %, avec des interventions des autorités samedi et dimanche ; la pression sur l'Indonésie diminue (L'Agefi).",
-    "Europe : l'indice PMI français tombe à 46,2 en novembre, un plus bas de six mois, alors que l'Allemagne monte à 55 ; le 10 ans français est à 4,831 % le 23 novembre contre 3,37 % pour le Bund, soit environ 146 points de base d'écart.",
-    "Fed : Bill Ackman juge que les conditions financières se sont déjà considérablement durcies et qu'une hausse de taux pourrait provoquer une récession américaine ; la BCE élargit les actifs fondés sur la DLT acceptés en collatéral."
-   ],
-   "articles": [
-    {
-     "title": "Nvidia bondit de 30 % après le retour de Jensen Huang, et Wall Street rebondit violemment",
-     "theme": "equities",
-     "lead": "Le conseil d'administration réintègre le cofondateur à la tête du groupe, et un rebond spectaculaire de l'IA suit la pire semaine boursière depuis avril 2025.",
-     "what": "Selon le FT, Nvidia gagne 30 % après que son conseil d'administration a réintégré Jensen Huang ; le Nasdaq progresse de 7 % et le S&P 500 de 5 % en séance, le thème de l'IA repartant à Wall Street. MarketWatch précise que Donald Trump faisait partie des voix qui poussaient pour le retour du cofondateur évincé. La semaine précédente, ce dernier avait été remplacé, avant les résultats trimestriels d'un bénéfice net supérieur à 65 milliards de dollars rapportés par L'Agefi. Nos données s'arrêtent avant ce rebond : le Nasdaq est à 23 879,20 le 19 novembre, le S&P 500 à 7 175,83, et le VIX à 35,89 le 20 novembre. Les chiffres de séance viennent de la presse, non de nos séries.",
-     "why": "Un mouvement de 30 % sur une valeur de cette taille reflète moins un changement de bénéfices qu'un changement de risque perçu : la crainte d'une direction incertaine disparaît, d'où le rebond. Il montre aussi à quel point le marché de l'IA dépend de quelques personnes et de la politique : l'implication d'un dirigeant politique dans une décision de gouvernance est un élément notable, que les sources rapportent sans l'évaluer. Un rebond d'une séance après une chute brutale ressemble à un « short squeeze », où des investisseurs vendeurs à découvert rachètent en urgence, mais nos sources ne le disent pas.",
-     "impact": "Un rebond de 7 % du Nasdaq en une séance fait baisser vite la volatilité implicite, ce qui rend les options moins chères et réduit le coupon des autocalls nouvellement émis ; les produits qui étaient près de leurs barrières retrouvent de la marge, ce qui peut aussi déclencher des rappels anticipés. Un mouvement aussi violent complique la couverture en delta et gamma des teneurs de marché : les ajustements peuvent amplifier les mouvements. Pour les investisseurs, la difficulté est de distinguer un rebond technique d'un retournement durable, ce que nos données ne permettent pas de trancher.",
-     "interview": {
-      "question": "Un titre gagne 30 % en une séance après le retour de son dirigeant, et l'indice monte de 7 % : comment cela change-t-il la volatilité implicite, la valeur d'un autocall et la couverture d'un teneur de marché ?",
-      "hints": [
-       "Volatilité implicite : baisse après un événement résolu.",
-       "Probabilité de rappel et distance à la barrière.",
-       "Gamma, delta-hedging et amplification des mouvements.",
-       "Short squeeze et positionnement."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "Short squeeze",
-       "definition": "Hausse rapide d'un titre provoquée par le rachat forcé de positions vendeuses à découvert, qui amplifie la hausse."
-      }
-     ],
-     "sources": [
-      {
-       "title": "Nvidia shares soar 30% after board reinstates Jensen Huang",
-       "url": "https://www.ft.com/content/0f5a7285-fbf1-4120-86df-c9cca29644fc?syn-25a6b1a6=1",
-       "source": "Financial Times"
-      },
-      {
-       "title": "Nvidia's stock soars 30%-plus as Jensen Huang returns as CEO",
-       "url": "https://www.marketwatch.com/story/nvidia-stock-bounces-as-trump-administration-pushes-for-rehiring-of-jensen-huang-08057c29?mod=mw_rss_topstories",
-       "source": "MarketWatch"
-      },
-      {
-       "title": "FirstFT: Wall Street set to rebound after AI stock sell-off",
-       "url": "https://www.ft.com/content/67014244-a737-4be5-ac81-97b77a6912ff?syn-25a6b1a6=1",
-       "source": "Financial Times"
-      }
-     ]
-    },
-    {
-     "title": "Asie : une chute boursière qui ressemble à un krach, et des interventions des autorités",
-     "theme": "vol_derivatives",
-     "lead": "La Bourse sud-coréenne a perdu près de la moitié de sa valeur depuis juin, et les autorités financières asiatiques sont intervenues pendant le week-end.",
-     "what": "Selon Le Monde, la Bourse de Corée du Sud a chuté de près de 50 % depuis juin et celle de Taïwan de 30 % ; les autorités financières asiatiques sont intervenues samedi et dimanche pour tenter d'enrayer le déclin, après la lourde chute de Wall Street vendredi. L'Agefi indique que la pression diminue sur les marchés indonésiens, après des discussions entre le patron de MSCI et le président indonésien, la Bourse de Jakarta et la roupie se stabilisant lundi, tout en restant parmi les pires performances de l'année. Nos données donnent le Nikkei à 56 436,65 le 20 novembre (-5,06 %, -12,67 % sur un mois) et le VIX à 35,89 (+115 % sur un mois).",
-     "why": "Une correction est une baisse de 10 à 20 % ; une baisse de 50 % depuis un sommet s'apparente à un krach. Les marchés asiatiques sont souvent plus sensibles aux flux de capitaux étrangers et au dollar, d'où l'ampleur de la baisse. Une intervention de l'État peut prendre la forme de rachats d'actions ou de restrictions sur les ventes à découvert, mais l'article ne précise pas les mesures prises. Le rôle d'un fournisseur d'indices comme MSCI est important : l'inclusion ou le déclassement d'une Bourse dans un indice mondial entraîne des flux de fonds, d'où l'attention portée aux discussions avec l'Indonésie.",
-     "impact": "Pour les produits structurés sur des indices asiatiques (Kospi, Taiex), de telles baisses ont pu franchir des barrières de protection, ce qui expose les clients à des pertes en capital selon les termes. La volatilité implicite sur ces marchés est très élevée, les options sont chères. Le risque de change (won, dollar taïwanais, roupie) s'ajoute à celui de marché pour les investisseurs étrangers. Pour les banques, les pertes sur les dérivés exotiques asiatiques et les appels de marge sont des sujets de surveillance. Les fonds exposés aux marchés émergents peuvent subir des rachats.",
-     "interview": {
-      "question": "Une Bourse perd près de 50 % en cinq mois et les autorités interviennent : quels mécanismes de contagion et quels effets sur les produits structurés indexés sur cet indice ?",
-      "hints": [
-       "Flux de capitaux étrangers, dollar et risque de change.",
-       "Interventions publiques : rachats, restrictions de ventes à découvert.",
-       "Barrières franchies et pertes en capital sur les notes.",
-       "Rôle des fournisseurs d'indices (MSCI) dans les flux."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "Vente à découvert",
-       "definition": "Vente d'un titre emprunté, dans l'espoir de le racheter moins cher plus tard ; les autorités peuvent la restreindre en période de stress."
-      }
-     ],
-     "sources": [
-      {
-       "title": "« La chute des Bourses asiatiques ressemble plus à un krach qu'à une simple correction »",
-       "url": "https://www.lemonde.fr/economie/article/2026/11/23/la-chute-des-bourses-asiatiques-ressemble-plus-a-un-krach-qu-a-une-simple-correction_6814369_3234.html",
-       "source": "Le Monde"
-      },
-      {
-       "title": "La pression diminue sur les marchés indonésiens",
-       "url": "https://www.agefi.fr/news/economie-marches/la-pression-diminue-sur-les-marches-indonesiens",
-       "source": "L'Agefi"
-      },
-      {
-       "title": "Les marchés américains vont tenter de rebondir après leur plongeon de vendredi",
-       "url": "https://www.agefi.fr/news/economie-marches/les-marches-americains-vont-tenter-de-rebondir-apres-leur-plongeon-de-vendredi",
-       "source": "L'Agefi"
-      }
-     ]
-    },
-    {
-     "title": "PMI de novembre : la France se dégrade, l'Allemagne accélère, et le 10 ans français recule à 4,83 %",
-     "theme": "macro_inflation",
-     "lead": "L'écart d'activité entre les deux premières économies de la zone euro se creuse, alors que les fonds de dette sous tension cherchent leurs repères face à l'OAT.",
-     "what": "Selon L'Agefi, l'indice PMI français diminue encore à 46,2 en novembre, un plus bas de six mois, tandis que l'indice allemand grimpe à 55 et que celui de la zone euro progresse aussi. Dans nos données, le TEC 10 est à 4,831 % le 23 novembre (-4,3 points de base sur la journée, -21,7 sur un mois), le Bund 10 ans à 3,37 % (-2) : l'écart OAT-Bund est d'environ 146 points de base. L'Agefi ajoute que la hausse du rendement de l'OAT à 10 ans, qui a franchi 5 % en octobre, bouleverse le positionnement des fonds spécialisés dans la dette en difficulté (distressed). Le taux de dépôt de la BCE est à 2,5 %.",
-     "why": "Un indice PMI mesure l'activité à partir d'enquêtes auprès de directeurs d'achats : au-dessus de 50, l'activité progresse, au-dessous elle recule. Un PMI français à 46,2 indique une contraction, alors que l'Allemagne est en expansion à 55 : cette divergence nourrit l'écart de taux entre les deux pays. Les fonds de dette en difficulté profitent en principe des taux élevés et des tensions de crédit, mais un rendement souverain plus haut change le coût de financement de référence et la valorisation des actifs qu'ils achètent ; L'Agefi n'en détaille pas les conséquences chiffrées.",
-     "impact": "Un écart d'activité qui se creuse peut maintenir la prime de risque France sur la dette souveraine, donc le coût de financement des banques et des entreprises françaises et le prix des produits structurés émis par des banques françaises. La détente du TEC 10 sur un mois (-21,7 points de base) est un soulagement partiel, sans changer le diagnostic d'une activité faible. Pour les produits à capital protégé en euros, des taux plus bas réduisent légèrement le budget d'option. Pour les actions, une zone euro tirée par l'Allemagne est plus favorable aux valeurs cycliques allemandes qu'aux françaises.",
-     "interview": {
-      "question": "Le PMI français tombe à 46,2 quand l'allemand monte à 55 : que vous disent ces indicateurs sur l'évolution du spread OAT-Bund et sur les risques pour les banques françaises ?",
-      "hints": [
-       "Lecture d'un PMI : seuil de 50, composantes, limites.",
-       "Lien entre croissance, déficit et prime de risque souveraine.",
-       "Transmission aux banques et aux émetteurs de produits structurés.",
-       "Rôle des fonds distressed dans un marché de crédit tendu."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "PMI",
-       "definition": "Indice d'enquête auprès des directeurs d'achats ; au-dessus de 50, il signale une expansion de l'activité, au-dessous une contraction."
-      }
-     ],
-     "sources": [
-      {
-       "title": "L'activité continue à se dégrader en France, elle s'améliore en Allemagne",
-       "url": "https://www.agefi.fr/news/economie-marches/lactivite-continue-a-se-degrader-en-france-elle-sameliore-en-allemagne",
-       "source": "L'Agefi"
-      },
-      {
-       "title": "Les fonds de dettes et de retournement à l'épreuve de la hausse du rendement de l'OAT",
-       "url": "https://www.agefi.fr/cash-risk/actualites/les-fonds-de-dettes-et-de-retournement-a-lepreuve-de-la-hausse-du-rendement-de-loat",
-       "source": "L'Agefi"
-      }
-     ]
-    },
-    {
-     "title": "Fed : Ackman craint une récession en cas de hausse de taux, la BCE élargit son collatéral aux actifs tokenisés",
-     "theme": "central_banks",
-     "lead": "Un gérant de hedge fund juge que les conditions financières se sont déjà considérablement durcies, tandis que la BCE ouvre son cadre de garanties aux actifs fondés sur la DLT.",
-     "what": "Selon MarketWatch, Bill Ackman, PDG de Pershing Square, écrit sur X que les États-Unis pourraient entrer en récession si la Fed relève ses taux, estimant que les conditions financières se sont déjà considérablement durcies. Par ailleurs, la BCE annonce, dans un communiqué officiel, qu'elle élargit l'acceptation des actifs fondés sur la technologie des registres distribués (DLT) comme collatéral éligible de l'Eurosystème ; le détail des conditions ne figure pas dans notre source. Dans nos données, le VIX est à 35,89 le 20 novembre, le 10 ans américain à 5,04 % et le 2 ans à 4,76 % le 19 novembre ; le prochain rendez-vous de la Fed est les 8-9 décembre.",
-     "why": "Les conditions financières désignent l'ensemble des taux, des spreads de crédit, du dollar et des cours boursiers : quand elles se durcissent, elles freinent l'économie comme une hausse de taux directeur. L'argument d'Ackman est que la baisse des actions et la hausse des rendements ont déjà fait une partie du travail de la Fed : c'est une opinion de gestionnaire, non une prévision de la banque centrale. Côté BCE, un collatéral est un actif remis en garantie pour obtenir du financement auprès de la banque centrale : en accepter de nouveaux types, comme des actifs tokenisés, modernise le cadre sans changer la politique monétaire.",
-     "impact": "Si les marchés anticipent une Fed moins agressive, les rendements courts baissent et la pente de la courbe se redresse, ce qui détend les valorisations de croissance. Pour les notes à capital protégé, des taux plus bas réduisent le budget d'option. Une volatilité élevée (VIX proche de 36) rend les options chères et soutient les coupons des produits nouveaux. L'acceptation des actifs tokenisés comme collatéral peut faciliter à terme le financement de banques qui détiennent ces actifs, mais l'effet est lent et dépend de la décote appliquée, qui n'est pas précisée ici.",
-     "interview": {
-      "question": "Que signifie « conditions financières » et pourquoi un durcissement de celles-ci peut-il se substituer à une hausse de taux de la banque centrale ?",
-      "hints": [
-       "Composantes : taux, spreads, dollar, actions.",
-       "Transmission à l'économie réelle.",
-       "Rôle de la communication de la banque centrale.",
-       "Collatéral éligible : décote et rôle dans le refinancement des banques."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "Collatéral",
-       "definition": "Actif remis en garantie pour obtenir un prêt ou un financement, par exemple auprès d'une banque centrale."
-      }
-     ],
-     "sources": [
-      {
-       "title": "The U.S. may enter a recession if the Fed raises rates, hedge-fund manager Bill Ackman says",
-       "url": "https://www.marketwatch.com/story/the-u-s-may-enter-a-recession-if-the-fed-raises-rates-hedge-fund-manager-bill-ackman-says-16738971?mod=mw_rss_topstories",
-       "source": "MarketWatch"
-      },
-      {
-       "title": "ECB expands acceptance of DLT-based assets as eligible Eurosystem collateral",
-       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html",
-       "source": "BCE"
-      }
-     ]
-    }
-   ]
   }
  ],
- "updated_at": "2026-12-24T05:55:00+00:00"
+ "updated_at": "2026-12-25T05:55:00+00:00"
 }
