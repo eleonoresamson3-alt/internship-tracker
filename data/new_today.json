@@ -1,71 +1,75 @@
 {
- "generated_at": "2026-12-24T11:30:37+00:00",
- "date": "2026-12-24",
+ "generated_at": "2026-12-25T11:33:49+00:00",
+ "date": "2026-12-25",
  "jobs": [
   {
-   "id": "qube-research-technologies-484f160666fe",
-   "employer": "Qube Research & Technologies",
+   "id": "point72-a4b7b1be2097",
+   "employer": "Point72",
    "employer_type": "hedge_fund",
    "platform": "greenhouse",
-   "title": "2027 - Internship, Quantitative Research",
-   "location": "Houston",
+   "title": "Quantitative Researcher Intern",
+   "location": "London, Paris, Hong Kong; Paris, Paris, France; Hong Kong; England, United Kingdom",
    "countries": [
-    "US"
+    "GB",
+    "HK",
+    "FR"
    ],
    "country_names": [
-    "United States"
+    "United Kingdom",
+    "Hong Kong",
+    "France"
+   ],
+   "region": "France",
+   "family": "Pricing / Quant",
+   "role_level": "high",
+   "score": 97,
+   "score_breakdown": {
+    "role": 50,
+    "geo": 30,
+    "city": 5,
+    "timing": 12
+   },
+   "timing": "summer",
+   "start": "",
+   "deadline": "",
+   "deadline_source": "",
+   "url": "https://boards.greenhouse.io/point72/jobs/8999284002?gh_jid=8999284002",
+   "posted_at": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "active": true
+  },
+  {
+   "id": "point72-81bc34b19d79",
+   "employer": "Point72",
+   "employer_type": "hedge_fund",
+   "platform": "greenhouse",
+   "title": "Quantitative Researcher Intern",
+   "location": "Singapore; Singapore, Central, Singapore",
+   "countries": [
+    "SG"
+   ],
+   "country_names": [
+    "Singapore"
    ],
    "region": "Rest of world",
    "family": "Pricing / Quant",
    "role_level": "high",
-   "score": 50,
+   "score": 62,
    "score_breakdown": {
     "role": 50,
     "geo": 0,
     "city": 0,
-    "timing": 0
+    "timing": 12
    },
-   "timing": "unknown",
-   "start": "2027",
-   "deadline": "",
-   "deadline_source": "",
-   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8998828002",
-   "posted_at": "2026-12-23",
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
-   "active": true
-  },
-  {
-   "id": "euronext-40e72101b539",
-   "employer": "Euronext",
-   "employer_type": "infrastructure",
-   "platform": "workday",
-   "title": "Risk and Compliance Transformation - intern",
-   "location": "Paris",
-   "countries": [
-    "FR"
-   ],
-   "country_names": [
-    "France"
-   ],
-   "region": "France",
-   "family": "Risk",
-   "role_level": "low",
-   "score": 45,
-   "score_breakdown": {
-    "role": 10,
-    "geo": 30,
-    "city": 5,
-    "timing": 0
-   },
-   "timing": "unknown",
+   "timing": "summer",
    "start": "",
    "deadline": "",
    "deadline_source": "",
-   "url": "https://hrhub.wd3.myworkdayjobs.com/Euronext_Career_Page/job/Paris/Risk-and-Compliance-Transformation---intern_R30200",
-   "posted_at": "",
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "url": "https://boards.greenhouse.io/point72/jobs/8486835002?gh_jid=8486835002",
+   "posted_at": "2026-03-31",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
    "active": true
   }
  ]
