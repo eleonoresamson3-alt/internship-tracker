@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T11:42:06+00:00",
+ "generated_at": "2026-12-26T11:08:04+00:00",
  "errors": [
   {
    "source": "AMF",
@@ -41,38 +41,38 @@
   {
    "source": "L'Agefi",
    "items": 250,
-   "newest": "2026-12-24T14:00+00:00",
-   "oldest": "2026-12-15T07:45+00:00"
+   "newest": "2026-12-26T10:01+00:00",
+   "oldest": "2026-12-15T08:00+00:00"
   },
   {
    "source": "Financial Times – Markets",
    "items": 25,
-   "newest": "2026-12-25T05:00+00:00",
-   "oldest": "2026-12-22T06:30+00:00"
+   "newest": "2026-12-26T05:00+00:00",
+   "oldest": "2026-12-22T22:22+00:00"
   },
   {
    "source": "Financial Times – Global economy",
    "items": 25,
-   "newest": "2026-12-25T05:00+00:00",
-   "oldest": "2026-12-22T00:55+00:00"
+   "newest": "2026-12-26T05:00+00:00",
+   "oldest": "2026-12-22T05:00+00:00"
   },
   {
    "source": "MarketWatch",
    "items": 10,
-   "newest": "2026-12-25T11:30+00:00",
-   "oldest": "2026-12-24T18:33+00:00"
+   "newest": "2026-12-25T20:30+00:00",
+   "oldest": "2026-12-24T20:30+00:00"
   },
   {
    "source": "Investing.com France",
    "items": 10,
-   "newest": "2026-12-25T11:10+00:00",
-   "oldest": "2026-12-25T05:31+00:00"
+   "newest": "2026-12-26T10:26+00:00",
+   "oldest": "2026-12-25T23:09+00:00"
   },
   {
    "source": "Le Monde – Économie",
    "items": 20,
-   "newest": "2026-12-25T07:00+00:00",
-   "oldest": "2026-12-23T18:00+00:00"
+   "newest": "2026-12-26T09:30+00:00",
+   "oldest": "2026-12-24T13:00+00:00"
   }
  ]
 }
