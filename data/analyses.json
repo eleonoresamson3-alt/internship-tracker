@@ -1,6 +1,116 @@
 {
  "days": [
   {
+   "date": "2026-12-28",
+   "generated_at": "2026-12-28T06:10:00Z",
+   "brief": [
+    "Lundi de fin d'année : les séries de marché n'ont pas été mises à jour depuis le week-end, leurs dates sont donc précisées.",
+    "Actions : selon le FT, les valeurs « value » devancent la croissance de la plus large marge depuis des décennies, après le reflux du rallye de l'IA ; S&P 500 à 7 378 au 23 décembre.",
+    "Immobilier : les prix réels mondiaux subissent leur plus longue série de baisse depuis 2008 (FT) ; BNP Paribas Real Estate a été recapitalisée (L'Agefi).",
+    "Moyen-Orient : la crise d'Ormuz a plongé la plupart des pays de la région en récession (L'Agefi) ; Brent à 93,05 $ au 22 décembre, donnée ancienne.",
+    "Indisponibles, donc non chiffrés : CAC 40, EuroStoxx 50, VSTOXX."
+   ],
+   "articles": [
+    {
+     "title": "Wall Street : les valeurs « value » devancent la croissance de la plus large marge depuis des décennies",
+     "theme": "equities",
+     "lead": "Les titres défensifs ont fortement progressé tandis que le rallye de l'IA a reflué.",
+     "what": "Le Financial Times rapporte que les actions « value », perçues comme une protection en cas de ralentissement, devancent les actions de croissance de la plus large marge depuis des décennies à Wall Street, alors que le rallye de l'intelligence artificielle s'est inversé. Le résumé disponible ne fournit ni les indices utilisés pour la comparaison ni l'ampleur chiffrée de l'écart, et nous ne les inventons pas.",
+     "why": "Une telle rotation reflète un changement de leadership du marché : les investisseurs favorisent des entreprises aux flux de trésorerie actuels plutôt que des valeurs dont la valorisation repose sur des profits lointains. C'est aussi un signal de sensibilité aux taux, puisque les actions de croissance, dont la valeur dépend des flux futurs, réagissent davantage à la hausse du taux d'actualisation. Les rendements longs restent élevés, avec un 10 ans américain à 5,02 % au 22 décembre. Cette lecture est générale : la source ne détaille pas les causes de la rotation.",
+     "impact": "Actions : S&P 500 à 7 378,44 au 23 décembre (+5,8 % sur une semaine) et Nasdaq à 25 187 au 24 décembre ; ces données ne permettent pas de mesurer la rotation. Taux : US 10 ans à 5,02 % et 2 ans à 4,85 % au 22 décembre. Volatilité : VIX à 15,68 au 23 décembre, bas, donc les options de protection sont peu chères, ce qui facilite les produits à capital protégé. Autocalls : les sous-jacents value, moins volatils, offrent des coupons plus faibles que les valeurs technologiques. Banques : les valeurs financières font partie des titres value, sans chiffre dans la source. FX et crédit : pas d'effet direct identifiable.",
+     "interview": {
+      "question": "Pourquoi une hausse des taux pénalise-t-elle davantage les actions de croissance que les actions value ?",
+      "hints": [
+       "Rappeler la logique d'actualisation des flux futurs et la notion de duration d'une action.",
+       "Distinguer valorisation et fondamentaux.",
+       "Évoquer l'effet sur les coupons des produits structurés indexés sur chaque style."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Action value",
+       "definition": "Action décotée par rapport à ses fondamentaux (bénéfices, actifs), par opposition à une action de croissance valorisée sur ses profits futurs."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Wall Street's value stocks beat growth by widest margin in decades",
+       "url": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      }
+     ]
+    },
+    {
+     "title": "Immobilier : la plus longue série de baisse des prix réels mondiaux depuis 2008, et BNP Paribas Real Estate recapitalisée",
+     "theme": "banks",
+     "lead": "Hausse des taux et budgets des ménages sous tension pèsent sur les marchés immobiliers.",
+     "what": "Selon le Financial Times, les prix réels de l'immobilier dans le monde subissent leur plus longue série de baisses depuis 2008, sous l'effet de la hausse des taux d'intérêt et de la pression sur les budgets des ménages. L'Agefi indique de son côté que BNP Paribas Real Estate, filiale immobilière de BNP Paribas, a été recapitalisée et a lancé un plan de départs volontaires en 2026 pour tourner la page de la crise.",
+     "why": "Le lien entre taux et immobilier passe par le coût du crédit et la valorisation des actifs : quand les taux montent, les mensualités augmentent et les valeurs baissent. Cela pèse sur les acteurs de services immobiliers, dont l'activité dépend du volume de transactions, comme le montre le cas de BNP Paribas Real Estate. Pour un candidat, c'est un exemple concret de transmission de la politique monétaire à l'économie réelle et de ses effets sur les résultats d'un groupe bancaire. Les sources ne chiffrent pas le montant de la recapitalisation.",
+     "impact": "Taux : OAT 10 ans à 4,656 % et Bund à 3,32 % au 23 décembre, niveaux qui maintiennent le coût du financement immobilier élevé ; €STR à 2,70 % à cette date. Crédit : les prêts hypothécaires et l'immobilier commercial peuvent subir plus de défauts et de provisions, sans chiffre dans nos sources. Banques : la recapitalisation d'une filiale montre que le coût du risque immobilier peut remonter jusqu'au groupe. Actions : les foncières et services immobiliers sont les plus exposés. Structurés : des taux élevés rendent les notes à capital protégé moins chères à construire. FX et volatilité : effet limité.",
+     "interview": {
+      "question": "Comment la hausse des taux se transmet-elle aux prix de l'immobilier et aux bilans bancaires ?",
+      "hints": [
+       "Parler du taux de capitalisation et de la valorisation des actifs.",
+       "Évoquer le coût du crédit et la solvabilité des ménages.",
+       "Mentionner les provisions et le coût du risque."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Prix réels",
+       "definition": "Prix corrigés de l'inflation, qui mesurent l'évolution du pouvoir d'achat immobilier."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Global real house prices suffer longest losing streak since 2008",
+       "url": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      },
+      {
+       "title": "BNP Paribas Real Estate déploie sa stratégie de sortie de crise",
+       "url": "https://www.agefi.fr/news/banque-assurance/bnp-paribas-real-estate-deploie-sa-strategie-de-sortie-de-crise",
+       "source": "L'Agefi"
+      }
+     ]
+    },
+    {
+     "title": "Moyen-Orient : la crise d'Ormuz a plongé la plupart des pays en récession, avec un rebond espéré en 2027",
+     "theme": "macro_inflation",
+     "lead": "Selon L'Agefi, les économies de la région ont fait preuve de résilience et repris leurs exportations.",
+     "what": "L'Agefi indique que la crise d'Ormuz a frappé de plein fouet les économies du Moyen-Orient et conduit la plupart d'entre elles à la récession. Les pays ont toutefois fait preuve de résilience et trouvé des moyens de reprendre leurs exportations, ce qui prépare un rebond en 2027. Le Financial Times évoque par ailleurs des attaques à Hormuz qui causent des marées noires jugées « catastrophiques ». Aucun chiffre de PIB n'est donné dans les résumés.",
+     "why": "Cette récession régionale montre que les perturbations du détroit pénalisent aussi les producteurs, pas seulement les importateurs : un blocage des routes d'exportation prive ces économies de revenus, même quand les prix montent. Pour les marchés, la question est celle de la durée de la crise et de la capacité à rouvrir des voies d'exportation alternatives. Le rebond annoncé pour 2027 reste une prévision, donc incertaine, qui dépend de l'évolution de la situation sécuritaire.",
+     "impact": "Matières premières : Brent à 93,05 dollars au 22 décembre (+11,7 % sur une semaine), donnée ancienne ; le marché pourrait avoir bougé depuis. Taux : un pétrole cher entretient l'inflation, ce qui limite la marge des banques centrales ; €STR à 2,70 % au 23 décembre. FX : les devises de la région et le dollar sont des canaux possibles, sans donnée ici. Crédit : le risque souverain des pays exposés pourrait augmenter. Banques : les financements de négoce et d'énergie sont concernés. Actions et volatilité : VIX à 15,68 au 23 décembre. Structurés : les sous-jacents énergie offrent des coupons élevés avec un risque de barrière accru.",
+     "interview": {
+      "question": "Pourquoi une crise d'approvisionnement pétrolier peut-elle plonger des pays producteurs en récession ?",
+      "hints": [
+       "Distinguer effet prix et effet volume sur les exportations.",
+       "Évoquer les finances publiques dépendantes des revenus pétroliers.",
+       "Parler des routes alternatives et de leurs coûts."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Détroit d'Ormuz",
+       "definition": "Passage maritime étroit par lequel transite une part importante du pétrole transporté par mer."
+      }
+     ],
+     "sources": [
+      {
+       "title": "La récession atteint la plupart des pays du Moyen-Orient",
+       "url": "https://www.agefi.fr/news/economie-marches/la-recession-atteint-la-plupart-des-pays-du-moyen-orient",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "Hormuz attacks cause 'catastrophic' oil spills",
+       "url": "https://www.ft.com/content/ffeec70b-fe7a-4521-8ae0-766c4924646f",
+       "source": "Financial Times"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-27",
    "generated_at": "2026-12-27T06:10:00Z",
    "brief": [
@@ -4738,175 +4848,7 @@
      ]
     }
    ]
-  },
-  {
-   "date": "2026-11-27",
-   "generated_at": "2026-11-27T05:55:00+00:00",
-   "brief": [
-    "BCE : selon le FT, l'économiste espagnol Pablo Hernández de Cos remporte la course à la présidence de la BCE pour succéder à Christine Lagarde, après que le gouvernement néerlandais a retiré son soutien à Klaas Knot.",
-    "Actions : un rebond après les plus bas de mercredi calme les Bourses après la purge de l'IA, et les contrats à terme pointent vers une hausse pour le « Black Friday » (MarketWatch) ; nos séries donnent le S&P 500 à 7 201,09 le 24 novembre (-0,5 %), le Nasdaq à 23 585,80 le 25 (-0,62 %) et le Nikkei à 57 499,16 le 26 (+0,86 %).",
-    "Taux : le 10 ans français est à 4,745 % le 26 novembre (+1,4 point de base) contre 3,32 % pour le Bund, soit environ 142 points de base d'écart ; le VIX est à 26,36 le 24 novembre.",
-    "Hedge funds : Goldman Sachs s'attend à ce que les gérants privilégient la préservation du capital ; Citadel va redistribuer environ 3,5 milliards de dollars à ses clients, soit la moitié des profits nets de l'année (L'Agefi, citant Bloomberg).",
-    "Banques : UniCredit a obtenu toutes les autorisations pour monter à près de 50 % du capital de Commerzbank ; le FT estime que les banques britanniques et européennes ont pris beaucoup de risque sur la France."
-   ],
-   "articles": [
-    {
-     "title": "Pablo Hernández de Cos remporte la course à la présidence de la BCE",
-     "theme": "central_banks",
-     "lead": "Le gouverneur de la Banque d'Espagne est en passe de succéder à Christine Lagarde après le retrait du soutien néerlandais à son rival.",
-     "what": "Selon le FT, Pablo Hernández de Cos, économiste espagnol, a remporté la course à la présidence de la BCE et doit succéder à Christine Lagarde, après que le gouvernement néerlandais a mis fin à son soutien à son rival Klaas Knot. Le FT avait indiqué que Berlin avait choisi Markus Brunnermeier comme candidat au directoire, ce qui ouvrait la voie à une présidence espagnole, dans un accord avec la France. Dans nos données, le taux de dépôt de la BCE est à 2,5 % et l'€STR à 2,444 % le 25 novembre, le Bund 10 ans à 3,32 % et le 10 ans français à 4,745 % le 26 novembre. La date de prise de fonction n'est pas précisée dans nos sources.",
-     "why": "Le président de la BCE préside le Conseil des gouverneurs et incarne l'orientation de la politique monétaire de la zone euro. Les candidatures se jouent entre États membres, et le choix du FT d'un accord entre grands pays montre le poids politique de la nomination. Pour les marchés, ce qui compte est la continuité de la stratégie : la banque centrale doit gérer une inflation qui reste élevée et des écarts de taux entre pays. Nos sources ne donnent ni l'orientation attendue du futur président ni la date de la décision formelle.",
-     "impact": "Une nomination clarifiée réduit l'incertitude sur la succession, ce qui peut diminuer légèrement la prime de risque sur les spreads de la zone euro, mais cet effet n'est pas démontré par nos données. Les produits structurés à coupons indexés sur des taux de swap en euros dépendent de la trajectoire de politique monétaire, qui reste le sujet principal. La volatilité des taux autour des réunions de la BCE est surveillée par les teneurs de marché. Le profil du nouveau président, plus ou moins favorable à des taux bas, pèsera sur les anticipations à moyen terme, ce qui reste une inconnue.",
-     "interview": {
-      "question": "Pourquoi la nomination du président de la BCE a-t-elle un enjeu pour les marchés de taux et pour les spreads souverains, et que regarde-t-on pour juger de la continuité de la politique monétaire ?",
-      "hints": [
-       "Rôle du président et du Conseil des gouverneurs.",
-       "Communication, guidance et réaction aux écarts de taux.",
-       "Effet sur la volatilité des taux et le spread OAT-Bund.",
-       "Calendrier de transition."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "Conseil des gouverneurs",
-       "definition": "Organe de décision de la BCE, composé du directoire et des gouverneurs des banques centrales nationales de la zone euro, qui fixe les taux directeurs."
-      }
-     ],
-     "sources": [
-      {
-       "title": "Pablo Hernández de Cos wins race for ECB presidency",
-       "url": "https://www.ft.com/content/88a0691a-6ce8-4c97-abf4-7aee0351fd51?syn-25a6b1a6=1",
-       "source": "Financial Times"
-      },
-      {
-       "title": "Berlin picks ECB board nominee, paving way for Spanish presidency",
-       "url": "https://www.ft.com/content/10fd3d24-04b1-40a2-93d3-8b64023cc869?syn-25a6b1a6=1",
-       "source": "Financial Times"
-      }
-     ]
-    },
-    {
-     "title": "Rebond après la purge de l'IA : ce que disent Deutsche Bank, le FT et MarketWatch",
-     "theme": "equities",
-     "lead": "Les Bourses mondiales rebondissent après des séances volatiles, tandis que des stratèges évoquent un point bas proche et que le FT parle d'une bulle de bénéfices plutôt que de valorisation.",
-     "what": "Selon le FT, les actions mondiales progressent après des séances volatiles liées aux risques de l'IA. MarketWatch indique que les contrats à terme pointent vers des gains le « Black Friday », après un rebond du S&P 500 depuis ses plus bas mercredi. Deutsche Bank estime que la correction de la tech devrait bientôt toucher le fond, avec un S&P 500 qui atteindrait 9 000 points fin 2027 (+25 %), l'attention passant des dépenses d'investissement à la monétisation de l'IA ; le FT titre « c'est une bulle de bénéfices, pas de valorisation ». Nos données donnent le S&P 500 à 7 201,09 le 24 novembre (-0,5 %, -5,54 % sur un mois) et le VIX à 26,36. Wall Street était fermée jeudi pour Thanksgiving.",
-     "why": "Une bulle de valorisation signifie que les prix sont trop élevés par rapport aux bénéfices ; une bulle de bénéfices signifie que les bénéfices eux-mêmes sont temporairement gonflés par une demande qui pourrait ne pas durer, ce qui est l'argument du FT, dont le résumé ne détaille pas la démonstration. Les prévisions d'une banque comme Deutsche Bank à fin 2027 sont des scénarios, avec une large incertitude. Les contrats à terme ouvrent une indication, qui ne garantit pas la clôture ; la séance du « Black Friday » est en général écourtée.",
-     "impact": "Un rebond avec une volatilité qui reste élevée (VIX proche de 26) maintient des options chères : les coupons des autocalls nouvellement émis restent plus généreux qu'avant la correction, tandis que les barrières sont plus proches du cours. Une remontée rapide pourrait déclencher des rappels anticipés sur les produits proches de leurs seuils. Les stratégies de valeur relative ou de spreads d'options limitent le risque en cas de nouvelle baisse. Les teneurs de marché surveillent la liquidité réduite des séances écourtées.",
-     "interview": {
-      "question": "Quelle différence entre bulle de valorisation et bulle de bénéfices, et comment un structureur se protège-t-il contre un retournement après un rebond ?",
-      "hints": [
-       "Ratio cours/bénéfices et soutenabilité des bénéfices.",
-       "Scénarios de banques et incertitude des prévisions.",
-       "Volatilité implicite après un rebond.",
-       "Barrières, rappels anticipés et couverture."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "Monétisation",
-       "definition": "Capacité à transformer un investissement ou une technologie en revenus et en bénéfices."
-      }
-     ],
-     "sources": [
-      {
-       "title": "Global stocks climb after volatile US trading over AI risks",
-       "url": "https://www.ft.com/content/6e217409-9fbb-456c-b405-2eb15bb69679?syn-25a6b1a6=1",
-       "source": "Financial Times"
-      },
-      {
-       "title": "Futures point to Black Friday gains for Wall Street as global markets welcome U.S. resilience.",
-       "url": "https://www.marketwatch.com/story/futures-point-to-black-friday-gains-for-wall-street-as-global-markets-welcome-u-s-resilience-ad6bcef2?mod=mw_rss_topstories",
-       "source": "MarketWatch"
-      },
-      {
-       "title": "The tech rout should bottom soon, with a 25% rally for the S&P 500 to follow, says Deutsche Bank",
-       "url": "https://www.marketwatch.com/story/the-tech-rout-should-bottom-soon-with-a-25-rally-for-the-s-p-500-to-follow-says-deutsche-bank-c9070bf6?mod=mw_rss_topstories",
-       "source": "MarketWatch"
-      },
-      {
-       "title": "It's an earnings bubble, not a valuation bubble",
-       "url": "https://www.ft.com/content/511cf4f3-36ea-47a8-9c0b-96e0f8137a9f?syn-25a6b1a6=1",
-       "source": "Financial Times"
-      }
-     ]
-    },
-    {
-     "title": "Hedge funds : préserver le capital, et Citadel redistribue 3,5 milliards de dollars",
-     "theme": "banks",
-     "lead": "Après un premier semestre fort, les gérants alternatifs se concentrent sur la préservation de leurs gains, tandis que Citadel rend du capital à ses clients.",
-     "what": "Selon MarketWatch, après un bon premier semestre, la performance du secteur des hedge funds a fléchi au second semestre, et Goldman Sachs s'attend à ce que les gérants cherchent à préserver ce qu'ils ont plutôt qu'à courir après le marché. L'Agefi, citant Bloomberg et des sources anonymes, rapporte que Citadel va redistribuer à ses clients près de 3,5 milliards de dollars, voire davantage, soit la moitié des profits nets de l'année. L'Agefi avait aussi rapporté que les hedge funds avaient connu du 16 au 20 novembre leur pire semaine depuis avril 2025, selon une note de JPMorgan. Nos données donnent le VIX à 26,36 le 24 novembre.",
-     "why": "Un hedge fund qui redistribue des profits réduit la quantité de capital qu'il gère, ce qui limite l'effet de levier et les risques de rendement décroissant : certaines stratégies ne supportent pas une taille trop élevée. Préserver le capital signifie réduire le risque quand le marché est volatil : cela se traduit par moins de positions directionnelles et plus de couvertures. Ces éléments sont des informations de presse reposant en partie sur des sources anonymes.",
-     "impact": "Des hedge funds plus prudents réduisent leurs achats d'actions et leur demande d'options de vente, ce qui peut limiter l'amplification des mouvements, mais aussi la liquidité des marchés. La redistribution de capital peut libérer des liquidités pour les investisseurs, qui chercheront d'autres placements. Pour les produits structurés, une moindre prise de risque des fonds peut réduire la volatilité réalisée, tout en laissant la volatilité implicite élevée à court terme. Les prime brokers surveillent l'effet de levier.",
-     "interview": {
-      "question": "Pourquoi un hedge fund redistribue-t-il une partie de ses profits à ses clients, et que signifie la préservation du capital dans une période de volatilité ?",
-      "hints": [
-       "Capacité de la stratégie et taille du fonds.",
-       "Réduction du risque, du levier et des positions directionnelles.",
-       "Effet sur la liquidité et la volatilité réalisée.",
-       "Rôle des prime brokers."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "Capacité d'une stratégie",
-       "definition": "Montant maximal de capital qu'une stratégie peut gérer sans que sa rentabilité se dégrade."
-      }
-     ],
-     "sources": [
-      {
-       "title": "Capital preservation rather than chasing the market higher is how hedge funds are negotiating market volatility",
-       "url": "https://www.marketwatch.com/story/capital-preservation-rather-than-chasing-the-market-higher-is-how-hedge-funds-are-negotiating-market-volatility-f4288b71?mod=mw_rss_topstories",
-       "source": "MarketWatch"
-      },
-      {
-       "title": "Citadel va redistribuer 3,5 milliards de dollars à ses clients",
-       "url": "https://www.agefi.fr/asset-management/actualites/citadel-va-redistribuer-3-5-milliards-de-dollars-a-ses-clients",
-       "source": "L'Agefi"
-      },
-      {
-       "title": "Les hedge funds ont vécu leur pire semaine depuis avril 2025",
-       "url": "https://www.agefi.fr/asset-management/actualites/les-hedge-funds-ont-vecu-leur-pire-semaine-depuis-avril-2025",
-       "source": "L'Agefi"
-      }
-     ]
-    },
-    {
-     "title": "Banques : UniCredit peut boucler son offre sur Commerzbank, et le risque France des banques européennes",
-     "theme": "banks",
-     "lead": "L'opération donnerait à UniCredit le contrôle de fait de Commerzbank, tandis que le FT s'intéresse à l'exposition des banques britanniques et européennes à la France.",
-     "what": "Selon L'Agefi, UniCredit a obtenu toutes les autorisations nécessaires pour monter à près de 50 % du capital de Commerzbank, ce qui lui confère le contrôle de fait ; une assemblée générale devrait être organisée prochainement. Le FT titre que les banques britanniques et européennes ont pris beaucoup de risque sur la France, sans que le résumé en donne les montants. Dans nos données, le 10 ans français est à 4,745 % le 26 novembre et le Bund à 3,32 % : l'écart est d'environ 142 points de base. L'Agefi rapportait aussi que le Crédit Agricole propose de fusionner son entité italienne avec Banco BPM.",
-     "why": "Détenir près de 50 % du capital d'une banque donne un contrôle de fait même sans majorité absolue, car les autres actionnaires sont dispersés. Les rapprochements bancaires transfrontaliers visent à gagner en taille et à diversifier les risques, mais exposent aussi à des risques politiques et réglementaires. L'exposition des banques à un pays, ici la France, se mesure à travers leurs portefeuilles d'obligations souveraines, leurs prêts et leurs filiales ; le FT l'associe au débat sur les tensions de la dette française, que ses extraits ne détaillent pas.",
-     "impact": "Si les banques étrangères sont fortement exposées au risque France, un élargissement du spread OAT-Bund se transmettrait à leurs bilans via la valeur de marché des titres détenus. Pour les produits structurés émis par ces banques, le risque de crédit de l'émetteur est un facteur de prix, et sa diversification géographique est un point d'attention. Un rapprochement UniCredit-Commerzbank crée un groupe plus gros, avec des conséquences sur la concurrence et la notation, dont les effets restent à mesurer.",
-     "interview": {
-      "question": "Comment l'exposition d'une banque à la dette souveraine d'un pays se transmet-elle à son risque de crédit, et que change une acquisition transfrontalière pour ses créanciers ?",
-      "hints": [
-       "Portefeuille d'obligations d'État et valeur de marché.",
-       "Lien banque-souverain et notation.",
-       "Contrôle de fait et seuils de capital.",
-       "Effet sur le spread de l'émetteur de produits structurés."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "Contrôle de fait",
-       "definition": "Situation où un actionnaire détenant moins de 50 % du capital dispose d'une influence décisive en raison de la dispersion des autres actionnaires."
-      }
-     ],
-     "sources": [
-      {
-       "title": "UniCredit peut boucler son offre sur Commerzbank",
-       "url": "https://www.agefi.fr/news/banque-assurance/unicredit-peut-boucler-son-offre-sur-commerzbank",
-       "source": "L'Agefi"
-      },
-      {
-       "title": "British and European banks have taken on a lot of France risk",
-       "url": "https://www.ft.com/content/022fcf0c-9a7a-4bf0-b853-4de8b2ba88b9",
-       "source": "Financial Times"
-      }
-     ]
-    }
-   ]
   }
  ],
- "updated_at": "2026-12-27T06:10:00Z"
+ "updated_at": "2026-12-28T06:10:00Z"
 }
