@@ -1,12 +1,6 @@
 {
- "generated_at": "2026-12-27T11:19:51+00:00",
- "errors": [
-  {
-   "source": "AMF",
-   "url": "https://www.amf-france.org/fr/flux-rss/display/23",
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.amf-france.org/fr/flux-rss/display/23"
-  }
- ],
+ "generated_at": "2026-12-28T13:19:41+00:00",
+ "errors": [],
  "stats": [
   {
    "source": "BCE",
@@ -39,40 +33,46 @@
    "oldest": "2026-11-10T00:00+00:00"
   },
   {
+   "source": "AMF",
+   "items": 0,
+   "newest": "",
+   "oldest": ""
+  },
+  {
    "source": "L'Agefi",
    "items": 250,
-   "newest": "2026-12-27T10:36+00:00",
-   "oldest": "2026-12-15T09:20+00:00"
+   "newest": "2026-12-28T12:39+00:00",
+   "oldest": "2026-12-15T15:52+00:00"
   },
   {
    "source": "Financial Times – Markets",
    "items": 25,
-   "newest": "2026-12-27T05:00+00:00",
-   "oldest": "2026-12-23T05:00+00:00"
+   "newest": "2026-12-28T05:46+00:00",
+   "oldest": "2026-12-24T05:00+00:00"
   },
   {
    "source": "Financial Times – Global economy",
    "items": 25,
-   "newest": "2026-12-27T05:00+00:00",
-   "oldest": "2026-12-22T08:14+00:00"
+   "newest": "2026-12-28T05:00+00:00",
+   "oldest": "2026-12-22T16:20+00:00"
   },
   {
    "source": "MarketWatch",
    "items": 10,
-   "newest": "2026-12-27T06:27+00:00",
-   "oldest": "2026-12-26T18:00+00:00"
+   "newest": "2026-12-28T13:15+00:00",
+   "oldest": "2026-12-27T22:56+00:00"
   },
   {
    "source": "Investing.com France",
    "items": 10,
-   "newest": "2026-12-27T11:03+00:00",
-   "oldest": "2026-12-26T19:23+00:00"
+   "newest": "2026-12-28T12:56+00:00",
+   "oldest": "2026-12-28T12:24+00:00"
   },
   {
    "source": "Le Monde – Économie",
    "items": 20,
-   "newest": "2026-12-27T10:42+00:00",
-   "oldest": "2026-12-24T18:00+00:00"
+   "newest": "2026-12-28T12:38+00:00",
+   "oldest": "2026-12-26T09:30+00:00"
   }
  ]
 }
