@@ -1,6 +1,140 @@
 {
  "days": [
   {
+   "date": "2026-12-29",
+   "generated_at": "2026-12-29T06:10:00Z",
+   "brief": [
+    "Dernière semaine de cotation de 2026 : les indices et le VIX datent du 23–24 décembre, les rendements européens du 28 décembre.",
+    "Géopolitique : les États-Unis frappent des cibles militaires à Cuba ; selon L'Agefi et MarketWatch, les marchés ne réagissent pas vraiment, et les valeurs technologiques reculaient déjà.",
+    "Taux : OAT 10 ans à 4,711 % (+5,5 pb) et Bund à 3,36 % au 28 décembre, soit environ 135 pb d'écart ; €STR à 2,707 % au 24 décembre.",
+    "Industrie : en 2026, l'Allemagne devrait importer plus de machines de Chine qu'elle n'en exporte (Le Monde).",
+    "Émergents : le FMI débloque 2,3 milliards de dollars pour l'Égypte, dernier prêt du programme de 2022 ; CAC 40, EuroStoxx 50 et VSTOXX indisponibles."
+   ],
+   "articles": [
+    {
+     "title": "Frappes américaines à Cuba : des marchés peu réactifs, des valeurs technologiques déjà en repli",
+     "theme": "equities",
+     "lead": "La semaine de clôture de 2026 s'ouvre sur un épisode géopolitique que les marchés semblent peu sanctionner.",
+     "what": "Selon L'Agefi, le président américain a indiqué que des installations militaires, dont un chantier naval, ont été frappées à Cuba pour « éliminer le programme offensif de drones et de missiles » du pays ; l'article précise que les marchés ne réagissent pas à l'offensive. MarketWatch note que les valeurs technologiques reculaient déjà, la question étant de savoir qui recevra des puces maintenant que les restrictions américaines semblent durables. Les sources ne détaillent pas l'ampleur des baisses.",
+     "why": "Les marchés intègrent vite le risque géopolitique quand il menace l'énergie ou la croissance, ce qui ne semble pas le cas ici d'après L'Agefi. La faiblesse de la tech vient plutôt, selon MarketWatch, de la politique commerciale sur les puces, déjà abordée avec la loi sur les exportations vers la Chine. Pour un candidat, c'est un rappel qu'il faut distinguer le facteur déclencheur apparent et le moteur réel d'un mouvement de marché, qu'il faut valider par les chiffres plutôt que par la chronologie.",
+     "impact": "Actions : S&P 500 à 7 378,44 au 23 décembre et Nasdaq à 25 187,15 au 24 décembre ; ces niveaux sont antérieurs aux frappes et ne mesurent pas la baisse évoquée, Nikkei à 59 947 au 28 décembre (−0,5 %). Volatilité : VIX à 15,68 au 23 décembre, donc la protection reste peu chère, mais la donnée est datée. Taux : pas de signal de fuite vers la qualité dans nos données, US 10 ans à 5,02 % au 22 décembre. FX et crédit : aucune information. Banques : effet direct limité. Structurés : une volatilité basse réduit les coupons d'autocalls et rend la barrière plus sensible à un choc soudain.",
+     "interview": {
+      "question": "Pourquoi un événement géopolitique grave peut-il laisser les marchés indifférents ?",
+      "hints": [
+       "Distinguer risque pour l'offre d'énergie et risque localisé.",
+       "Parler de ce qui est déjà intégré dans les prix.",
+       "Mentionner le niveau de volatilité implicite comme mesure de la peur."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Volatilité implicite",
+       "definition": "Volatilité future anticipée par le marché, déduite des prix des options."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Les Etats-Unis attaquent des cibles militaires à Cuba",
+       "url": "https://www.agefi.fr/news/economie-marches/les-etats-unis-attaquent-des-cibles-militaires-a-cuba",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "U.S. strikes Cuba. Why tech stocks were already falling.",
+       "url": "https://www.marketwatch.com/story/u-s-strikes-cuba-why-tech-stocks-were-already-falling-04261818?mod=mw_rss_topstories",
+       "source": "MarketWatch"
+      }
+     ]
+    },
+    {
+     "title": "Allemagne : les robots chinois à l'assaut de la construction mécanique, et des taux en hausse",
+     "theme": "macro_inflation",
+     "lead": "Pour la première fois, l'Allemagne devrait importer plus de machines de Chine qu'elle n'en exporte.",
+     "what": "Le Monde raconte qu'en Bade-Wurtemberg, le chinois Estun s'est installé dans les locaux laissés vacants par Bosch à Schwäbisch Gmünd. L'article y voit le reflet d'un renversement : en 2026, pour la première fois, l'Allemagne devrait importer plus de machines industrielles de Chine qu'elle n'en a exportées. Les chiffres détaillés de ce solde ne sont pas dans le résumé.",
+     "why": "La construction mécanique est un pilier du modèle exportateur allemand. Un solde commercial inversé dans ce secteur pose la question de la compétitivité industrielle de la première économie de la zone euro, donc de la croissance européenne et de la politique de la BCE. Cela nourrit aussi le débat sur la concurrence chinoise et sur les mesures commerciales. Ces liens économiques sont une lecture générale ; la source se concentre sur le cas industriel.",
+     "impact": "Taux : Bund 10 ans à 3,36 % au 28 décembre (+4 pb, +8 pb sur la semaine), 2 ans à 3,07 %, donc pente 10 ans–2 ans d'environ 29 pb ; €STR à 2,707 % au 24 décembre. FX : EUR/USD à 1,0695 au 24 décembre ; une industrie allemande affaiblie pourrait peser sur l'euro, sans donnée pour l'affirmer. Actions : CAC 40 et EuroStoxx 50 indisponibles, donc sans chiffre ; les industrielles européennes sont les plus exposées. Crédit : les spreads corporate du secteur pourraient s'écarter. Banques : le financement des PME industrielles est concerné. Structurés : les taux élevés avantagent les notes à capital protégé.",
+     "interview": {
+      "question": "Que signifie le basculement du solde allemand en machines-outils pour la zone euro ?",
+      "hints": [
+       "Relier balance commerciale, croissance et taux de change.",
+       "Parler de l'effet sur la politique de la BCE.",
+       "Distinguer facteur cyclique et déclin structurel."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Solde commercial",
+       "definition": "Différence entre exportations et importations de biens d'un pays."
+      }
+     ],
+     "sources": [
+      {
+       "title": "En Bade-Wurtemberg, les robots chinois à l'assaut de la construction mécanique allemande",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/28/en-bade-wurtemberg-les-robots-chinois-a-l-assaut-de-la-construction-mecanique-allemande_6826056_3234.html",
+       "source": "Le Monde"
+      }
+     ]
+    },
+    {
+     "title": "FMI–Égypte : dernier prêt de 2,3 milliards de dollars et progrès « satisfaisants » mais « inégaux »",
+     "theme": "credit_sovereign",
+     "lead": "Le programme de prêts entamé en 2022 se termine sur un jugement nuancé du Fonds.",
+     "what": "Selon Le Monde, le FMI solde son programme de prêts à l'Égypte en débloquant un dernier prêt de 2,3 milliards de dollars dans le cadre d'un programme entamé en 2022. L'institution salue des progrès « satisfaisants » mais « inégaux ». Si la croissance est solide, les vulnérabilités structurelles de l'économie égyptienne demeurent, ajoute le journal.",
+     "why": "La fin d'un programme du FMI est un moment sensible pour un souverain émergent : le soutien officiel s'arrête, et le pays doit financer ses besoins sur les marchés ou auprès d'autres bailleurs. Pour un candidat, c'est un cas d'école de risque souverain, entre solidité de la croissance et fragilités structurelles. Le résumé ne donne pas le niveau de dette ni les spreads de l'Égypte, que nous n'inventons pas. Il faut aussi se demander ce que le marché attend après le programme.",
+     "impact": "Crédit : les spreads des obligations égyptiennes dépendront de la perception de la soutenabilité, sans chiffre dans nos sources. Taux : un US 10 ans à 5,02 % au 22 décembre renchérit le refinancement des émergents en dollars. FX : un dollar fort pèse sur la dette externe. Actions et volatilité : VIX à 15,68 au 23 décembre. Banques : les banques exposées aux obligations souveraines émergentes sont concernées. Matières premières : le Brent à 93,05 $ au 22 décembre affecte les comptes extérieurs d'un importateur net d'énergie, ce qui reste une hypothèse générale. Structurés : produits sur émergents avec coupons élevés mais risque de crédit.",
+     "interview": {
+      "question": "Que change la fin d'un programme du FMI pour le risque de crédit d'un souverain émergent ?",
+      "hints": [
+       "Distinguer soutien officiel et financement de marché.",
+       "Parler de la dette externe et du taux de change.",
+       "Évoquer les conditionnalités et la crédibilité des réformes."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Programme du FMI",
+       "definition": "Prêts accordés par le Fonds monétaire international en échange de réformes économiques convenues."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Le FMI solde son programme de prêts à l'Egypte et salue des progrès « satisfaisants » mais « inégaux »",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/28/le-fmi-solde-son-programme-de-prets-a-l-egypte-et-salue-des-progres-satisfaisants-mais-inegaux_6826040_3234.html",
+       "source": "Le Monde"
+      }
+     ]
+    },
+    {
+     "title": "Épargne retraite britannique : le private equity lorgne les régimes à cotisations définies",
+     "theme": "regulation",
+     "lead": "Le FT décrit l'idée de diriger davantage d'épargne retraite vers les actifs privés.",
+     "what": "Le Financial Times écrit que l'idée d'orienter davantage de régimes britanniques à cotisations définies vers les actifs privés séduit de nombreux acteurs. Le résumé ne précise ni les montants, ni le cadre réglementaire, ni les risques mentionnés, et nous ne les complétons pas. Il s'agit du seul élément de la source.",
+     "why": "Les régimes à cotisations définies reportent le risque d'investissement sur l'épargnant. Y introduire des actifs privés pose des questions de liquidité, de frais et de valorisation, car ces actifs sont moins fréquemment cotés. Pour les gestionnaires, c'est un relais de collecte potentiel ; pour les régulateurs, un sujet de protection des épargnants. Ces enjeux sont une lecture générale, non détaillée par la source, qui indique seulement que l'idée plaît à diverses parties prenantes.",
+     "impact": "Actions : les sociétés de private equity et de gestion pourraient bénéficier d'une collecte accrue, sans chiffre. Taux : des taux élevés, avec un Bund à 3,36 % au 28 décembre, pèsent sur les valorisations et le financement LBO. Crédit : la dette privée est liée à ces flux. Banques : les banques de financement d'acquisition sont concernées. Volatilité : VIX à 15,68 au 23 décembre. Structurés : les produits à capital protégé sont une alternative pour des épargnants prudents. FX : aucun effet direct identifiable.",
+     "interview": {
+      "question": "Quels sont les risques d'investir des fonds de retraite dans des actifs non cotés ?",
+      "hints": [
+       "Parler de liquidité et de valorisation par évaluation.",
+       "Mentionner les frais et la dispersion des performances.",
+       "Évoquer l'adéquation avec l'horizon des épargnants."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Cotisations définies",
+       "definition": "Régime de retraite où le capital final dépend des versements et des performances, et non d'une rente garantie."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Private equity is coming for your pension pot",
+       "url": "https://www.ft.com/content/fa6123b4-1ecc-4906-a0f5-cc9a379b6c8a?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-28",
    "generated_at": "2026-12-28T06:10:00Z",
    "brief": [
@@ -4725,130 +4859,7 @@
      ]
     }
    ]
-  },
-  {
-   "date": "2026-11-28",
-   "generated_at": "2026-11-28T05:55:00+00:00",
-   "brief": [
-    "France : l'Insee révise le PIB du troisième trimestre à -0,2 % (contre -0,1 % initialement) et fait aussi apparaître un léger recul au deuxième trimestre, au lieu d'une stagnation : deux trimestres négatifs consécutifs, soit une récession technique (Le Monde).",
-    "Taux : le 10 ans français est à 4,741 % le 27 novembre (-0,4 point de base, -13,3 sur une semaine) contre 3,36 % pour le Bund (+4), soit environ 138 points de base d'écart ; le Nikkei gagne 2,11 % à 58 711,11.",
-    "Crédit à la consommation : Donald Trump se dit prêt à plafonner à 10 % les taux d'intérêt des cartes de crédit, mais MarketWatch juge que les consommateurs ne doivent pas y compter pour l'instant.",
-    "Émergents : l'Indonésie arrête trois personnes pour une manipulation de marché présumée après la menace de MSCI de rétrograder le pays au statut de marché « standalone » (FT) ; les fonds d'obligations émergentes affichent +5,32 % en moyenne sur douze mois (L'Agefi).",
-    "BCE : la présidence changera début 2027 ; l'enquête sur les attentes des consommateurs d'octobre est publiée, sans résumé détaillé dans nos données."
-   ],
-   "articles": [
-    {
-     "title": "La France entre officiellement en récession : deux trimestres consécutifs de recul du PIB",
-     "theme": "macro_inflation",
-     "lead": "L'Insee révise à la baisse la croissance du troisième trimestre et fait apparaître un recul, non une stagnation, au deuxième.",
-     "what": "Selon Le Monde, le produit intérieur brut a reculé de 0,2 % au troisième trimestre 2026 selon l'Insee, alors qu'il avait été initialement estimé en baisse de 0,1 %. Avec l'annonce d'un léger recul d'activité au deuxième trimestre, et non d'une stagnation, la France affiche deux trimestres négatifs consécutifs : le journal titre qu'elle entre officiellement en récession. Dans nos données, le TEC 10 est à 4,741 % le 27 novembre (-13,3 points de base sur une semaine, -19,5 sur un mois), le TEC 2 ans à 3,525 % et le Bund 10 ans à 3,36 % : l'écart OAT-Bund est d'environ 138 points de base. L'Agefi ajoute que l'inflation française a nettement ralenti en novembre, les prix ayant même reculé sur un mois grâce au repli de l'énergie.",
-     "why": "Deux trimestres consécutifs de recul du PIB constituent la définition conventionnelle d'une récession technique, utilisée dans la presse, même si les instituts parlent plutôt d'un retournement durable de l'activité. Les révisions successives rappellent que les premières estimations sont provisoires. Une récession réduit les recettes fiscales et augmente les dépenses sociales, ce qui pèse sur le déficit et sur la dette en pourcentage du PIB ; elle explique en partie l'attention portée aux comptes publics par les investisseurs. Le marché obligataire a toutefois détendu les taux sur un mois : la baisse peut refléter des anticipations de politique monétaire plus souple, sans que nos sources le tranchent.",
-     "impact": "Une économie en récession pèse sur les résultats des banques françaises via le risque de crédit et la demande de prêts, et sur les entreprises très liées à la demande intérieure. La baisse des rendements souverains réduit le coût de financement de l'État mais, pour les notes à capital protégé en euros, diminue le budget disponible pour l'option. Le spread OAT-Bund reste élevé, ce qui continue de peser sur le coût de la jambe obligataire des produits émis par des banques françaises. Les agences de notation et les investisseurs surveilleront la trajectoire budgétaire, ce que nos données ne permettent pas d'anticiper.",
-     "interview": {
-      "question": "La France connaît deux trimestres consécutifs de recul du PIB : quelle est la définition d'une récession technique, et comment cela se transmet-il au spread souverain, aux banques et aux produits structurés ?",
-      "hints": [
-       "Définition d'une récession technique et limites.",
-       "Lien PIB, recettes publiques, déficit et dette.",
-       "Transmission au spread OAT-Bund et aux banques.",
-       "Effet sur le prix de la jambe obligataire d'une note structurée."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "Récession technique",
-       "definition": "Situation de deux trimestres consécutifs de baisse du PIB, critère simple utilisé pour dater une récession."
-      }
-     ],
-     "sources": [
-      {
-       "title": "La France entre officiellement en récession",
-       "url": "https://www.lemonde.fr/economie/article/2026/11/27/la-france-entre-en-recession-apres-deux-trimestres-de-recul-du-pib_6815824_3234.html",
-       "source": "Le Monde"
-      },
-      {
-       "title": "L'inflation française freine nettement en novembre mais le pays tombe en récession",
-       "url": "https://www.agefi.fr/news/economie-marches/linflation-francaise-freine-nettement-en-novembre-mais-le-pib-decoit",
-       "source": "L'Agefi"
-      }
-     ]
-    },
-    {
-     "title": "Cartes de crédit : Trump ouvert à un plafond de 10 % des taux d'intérêt",
-     "theme": "banks",
-     "lead": "Une idée de plafonnement des taux pourrait toucher les banques émettrices, mais rien ne garantit qu'elle se concrétise.",
-     "what": "Selon MarketWatch, alors que les Américains s'apprêtent à utiliser leurs cartes de crédit pour les achats de fin d'année, Donald Trump se dit prêt à plafonner les taux d'intérêt qu'ils paient sur leurs cartes, à 10 %, mais les consommateurs ne devraient pas y compter à ce stade. Le résumé de l'article ne donne ni le niveau actuel des taux, ni le calendrier, ni les modalités juridiques. MarketWatch publie par ailleurs que les consommateurs adaptent leurs projets de dépenses de fin d'année face à un marché actions fragile. Dans nos données, le 10 ans américain est à 4,91 % le 24 novembre.",
-     "why": "Le taux d'une carte de crédit comprend le coût de financement de la banque, une prime pour le risque de défaut et une marge. Un plafond de 10 % réduirait la rémunération de cette activité, surtout pour les emprunteurs les plus risqués, que les banques pourraient alors refuser ou facturer autrement (frais, limites de crédit réduites). Le texte indique que le plafonnement n'est pas acquis : une annonce politique n'est pas une loi, et son effet dépend de sa mise en œuvre. Nos sources ne précisent pas les taux actuellement pratiqués.",
-     "impact": "Si un plafond était instauré, les banques et sociétés de cartes verraient leurs marges de crédit à la consommation comprimées, avec un effet possible sur leur valorisation et sur le prix de leurs obligations ; les titrisations de créances de cartes (ABS) seraient aussi touchées par la baisse des revenus d'intérêts, ce qui peut élargir leurs spreads. Pour les produits structurés sur le secteur bancaire américain, la volatilité implicite pourrait monter à l'annonce. Pour les consommateurs, une moindre offre de crédit pourrait réduire la consommation. Tout cela reste conditionnel.",
-     "interview": {
-      "question": "Quels sont les effets d'un plafonnement légal des taux d'intérêt d'un crédit à la consommation sur les banques, les emprunteurs et les titrisations adossées à ces créances ?",
-      "hints": [
-       "Décomposition du taux : coût de financement, risque, marge.",
-       "Rationnement du crédit pour les emprunteurs risqués.",
-       "Effet sur les ABS de cartes de crédit et leurs spreads.",
-       "Risque de contournement par des frais."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "ABS",
-       "definition": "Titre adossé à un portefeuille de créances (cartes de crédit, prêts auto) dont les flux servent à rémunérer les investisseurs."
-      }
-     ],
-     "sources": [
-      {
-       "title": "A 10% cap on credit-card interest rates? Holiday shoppers shouldn't bank on it.",
-       "url": "https://www.marketwatch.com/story/trump-is-open-to-capping-credit-card-interest-rates-but-holiday-shoppers-shouldnt-bank-on-it-yet-34260705?mod=mw_rss_topstories",
-       "source": "MarketWatch"
-      },
-      {
-       "title": "'My life is in the stock market': Recent volatility is shaking up holiday spending plans for these shoppers",
-       "url": "https://www.marketwatch.com/story/my-life-is-in-the-stock-market-recent-volatility-is-shaking-up-holiday-spending-plans-for-these-shoppers-bd9485b3?mod=mw_rss_topstories",
-       "source": "MarketWatch"
-      }
-     ]
-    },
-    {
-     "title": "Indonésie : arrestations pour manipulation de marché après la menace de MSCI",
-     "theme": "equities",
-     "lead": "Les autorités répondent à la menace de déclassement de l'indice MSCI, alors que les fonds obligataires émergents résistent.",
-     "what": "Selon le FT, l'Indonésie a arrêté trois personnes pour une manipulation de marché présumée, après la menace de MSCI de rétrograder le pays au statut de marché « standalone ». L'Agefi relève par ailleurs que les fonds d'obligations des pays émergents résistent, avec une performance moyenne de +5,32 % sur douze mois, même si leur sensibilité aux taux et aux devises appelle à la vigilance. Les détails de l'affaire de manipulation ne figurent pas dans le résumé du FT. Dans nos données, le Nikkei est à 58 711,11 le 27 novembre (+2,11 %). L'Agefi rapporte qu'Ankara cherche aussi à répondre aux demandes de MSCI, qui menace de rétrograder la Turquie de marché émergent à marché frontière avant la fin de l'année.",
-     "why": "Un fournisseur d'indices comme MSCI classe les pays en marchés développés, émergents, « frontières » ou « standalone ». Le classement détermine si un pays est inclus dans les grands indices suivis par des fonds : un déclassement entraînerait des ventes de la part des fonds indiciels, d'où la sensibilité des autorités. Une manipulation de marché est une pratique visant à fausser les cours ; sa répression est une réponse aux critiques sur l'intégrité du marché local. Ce lien de cause à effet est celui que suggère le FT, dont les extraits ne le détaillent pas.",
-     "impact": "Pour les investisseurs étrangers, un risque de déclassement augmente la volatilité des actions locales et du change : le change local peut rester sensible. Les produits structurés sur des indices émergents ont des options chères et des barrières exposées. Les fonds obligataires émergents sont sensibles aux taux américains et au dollar, d'où la vigilance mentionnée par L'Agefi. Pour les banques, l'intégrité du marché influence l'attractivité du pays pour les capitaux étrangers.",
-     "interview": {
-      "question": "Pourquoi la classification d'un pays par un fournisseur d'indices a-t-elle un effet sur ses marchés d'actions et sa devise ?",
-      "hints": [
-       "Fonds indiciels et flux passifs.",
-       "Critères de classification : liquidité, accès, intégrité.",
-       "Risque de change et volatilité.",
-       "Lien avec les produits structurés sur indices émergents."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "Marché standalone",
-       "definition": "Catégorie de classement d'un pays par un fournisseur d'indices pour des marchés trop petits ou peu accessibles pour figurer dans les catégories principales."
-      }
-     ],
-     "sources": [
-      {
-       "title": "Indonesia arrests three over alleged 'deep fried' market manipulation",
-       "url": "https://www.ft.com/content/50626b00-6d7b-47ac-b1f2-4b150ff9417e?syn-25a6b1a6=1",
-       "source": "Financial Times"
-      },
-      {
-       "title": "Les fonds d'obligations dans les pays émergents à la loupe #190",
-       "url": "https://www.agefi.fr/patrimoine/fonds/les-fonds-dobligations-dans-les-pays-emergents-a-la-loupe-190",
-       "source": "L'Agefi"
-      },
-      {
-       "title": "La Turquie tente de restaurer la confiance dans ses marchés de capitaux",
-       "url": "https://www.agefi.fr/asset-management/actualites/la-turquie-tente-de-restaurer-la-confiance-dans-ses-marches-de-capitaux",
-       "source": "L'Agefi"
-      }
-     ]
-    }
-   ]
   }
  ],
- "updated_at": "2026-12-28T06:10:00Z"
+ "updated_at": "2026-12-29T06:10:00Z"
 }
