@@ -1,5 +1,72 @@
 {
- "generated_at": "2026-12-28T13:11:11+00:00",
- "date": "2026-12-28",
- "jobs": []
+ "generated_at": "2026-12-30T11:55:03+00:00",
+ "date": "2026-12-30",
+ "jobs": [
+  {
+   "id": "engineers-gate-eb4233193cdf",
+   "employer": "Engineers Gate",
+   "employer_type": "hedge_fund",
+   "platform": "greenhouse",
+   "title": "Quantitative Researcher Intern",
+   "location": "New York; New York, NY, United States",
+   "countries": [
+    "US"
+   ],
+   "country_names": [
+    "United States"
+   ],
+   "region": "Rest of world",
+   "family": "Pricing / Quant",
+   "role_level": "high",
+   "score": 50,
+   "score_breakdown": {
+    "role": 50,
+    "geo": 0,
+    "city": 0,
+    "timing": 0
+   },
+   "timing": "unknown",
+   "start": "",
+   "deadline": "",
+   "deadline_source": "",
+   "url": "https://job-boards.greenhouse.io/engineersgate/jobs/8521152",
+   "posted_at": "2026-12-29",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "active": true
+  },
+  {
+   "id": "macquarie-2f26402b09b8",
+   "employer": "Macquarie",
+   "employer_type": "intl_bank",
+   "platform": "generic",
+   "title": "Equities Data Analytics Intern – Client Strategy",
+   "location": "",
+   "countries": [
+    "US"
+   ],
+   "country_names": [
+    "United States"
+   ],
+   "region": "Rest of world",
+   "family": "Markets (other)",
+   "role_level": "low",
+   "score": 10,
+   "score_breakdown": {
+    "role": 10,
+    "geo": 0,
+    "city": 0,
+    "timing": 0
+   },
+   "timing": "unknown",
+   "start": "",
+   "deadline": "",
+   "deadline_source": "",
+   "url": "https://recruitment.macquarie.com/en_US/careers/JobDetail?jobId=25741",
+   "posted_at": "",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "active": true
+  }
+ ]
 }

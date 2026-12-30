@@ -1,6 +1,1720 @@
 {
- "generated_at": "2026-12-28T13:19:41+00:00",
+ "generated_at": "2026-12-30T12:03:15+00:00",
  "items": [
+  {
+   "id": "6497ee21e8c1b0e1",
+   "title": "Wall Street faces two ‘death crosses.’ Can Santa Claus still deliver a rally?",
+   "link": "https://www.marketwatch.com/story/wall-street-faces-two-death-crosses-can-santa-claus-still-deliver-a-rally-9c23e60d?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "sources": [
+    "MarketWatch"
+   ],
+   "published": "2026-12-30T12:01+00:00",
+   "summary": "The S&P 500 and Dow saw their first ‘death crosses’ since April 2025 — but is an end-of-year rally out of reach? Plus, why Wall Street isn’t giving up on Aptiv.",
+   "themes": [
+    "equities"
+   ],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 15
+  },
+  {
+   "id": "719b42c8a754b061",
+   "title": "The SpaceX ‘safety net’ is gone. Now Tesla has to turn hype into reality.",
+   "link": "https://www.marketwatch.com/story/the-spacex-safety-net-is-gone-now-tesla-has-to-turn-hype-into-reality-e88ab099?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "sources": [
+    "MarketWatch"
+   ],
+   "published": "2026-12-30T12:00+00:00",
+   "summary": "In 2027, investors will be looking for Tesla to achieve milestones and not just bank on a nice “narrative.”",
+   "themes": [
+    "banks"
+   ],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 15
+  },
+  {
+   "id": "95d7c0dba1f595aa",
+   "title": "The Fed may be finished hiking sooner than markets think. Why this strategist sees a dovish pivot coming.",
+   "link": "https://www.marketwatch.com/story/the-fed-may-be-finished-hiking-sooner-than-markets-think-why-this-strategist-sees-a-dovish-pivot-coming-ef6173a3?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "sources": [
+    "MarketWatch"
+   ],
+   "published": "2026-12-30T11:47+00:00",
+   "summary": "Tom Lee forecast the Federal Reserve becoming neutral in 2027 before starting to loosen monetary policy.",
+   "themes": [
+    "central_banks"
+   ],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 40
+  },
+  {
+   "id": "7b816ae4b8f8ba23",
+   "title": "Mizuho réitère sa note Surperformance sur Verastem après une mise à jour du portefeuille",
+   "link": "https://fr.investing.com/news/analyst-ratings/mizuho-reitere-sa-note-surperformance-sur-verastem-apres-une-mise-a-jour-du-portefeuille-93CH-3747761",
+   "source": "Investing.com France",
+   "sources": [
+    "Investing.com France"
+   ],
+   "published": "2026-12-30T11:43+00:00",
+   "summary": "",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "031534d14ef483a3",
+   "title": "BTIG relève l’objectif de cours de Healthcare Realty à 24,00$",
+   "link": "https://fr.investing.com/news/analyst-ratings/btig-releve-lobjectif-de-cours-de-healthcare-realty-a-2400-93CH-3747756",
+   "source": "Investing.com France",
+   "sources": [
+    "Investing.com France"
+   ],
+   "published": "2026-12-30T11:38+00:00",
+   "summary": "",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "5bf2b431aca4d2f4",
+   "title": "Grizzly Discoveries cède des claims miniers en Colombie-Britannique pour 3,4 M$",
+   "link": "https://fr.investing.com/news/company-news/grizzly-discoveries-cede-des-claims-miniers-en-colombiebritannique-pour-34-m-93CH-3747755",
+   "source": "Investing.com France",
+   "sources": [
+    "Investing.com France"
+   ],
+   "published": "2026-12-30T11:37+00:00",
+   "summary": "",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "27107a14c3207667",
+   "title": "Susquehanna signale des opportunités sur les puts IWM et calls SMH",
+   "link": "https://fr.investing.com/news/stock-market-news/susquehanna-signale-des-opportunites-sur-les-puts-iwm-et-calls-smh-93CH-3747753",
+   "source": "Investing.com France",
+   "sources": [
+    "Investing.com France"
+   ],
+   "published": "2026-12-30T11:36+00:00",
+   "summary": "",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "22f1af4672d01305",
+   "title": "StoneX abaisse la note de Palo Alto Networks à Conserver en raison de la valorisation",
+   "link": "https://fr.investing.com/news/analyst-ratings/stonex-abaisse-la-note-de-palo-alto-networks-a-conserver-en-raison-de-la-valorisation-93CH-3747748",
+   "source": "Investing.com France",
+   "sources": [
+    "Investing.com France"
+   ],
+   "published": "2026-12-30T11:31+00:00",
+   "summary": "",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "2fa68cd211634906",
+   "title": "Quelles perspectives pour les marchés ? Un analyste partage ses prévisions",
+   "link": "https://fr.investing.com/news/stock-market-news/quelles-perspectives-pour-les-marches--un-analyste-partage-ses-previsions-3747750",
+   "source": "Investing.com France",
+   "sources": [
+    "Investing.com France"
+   ],
+   "published": "2026-12-30T11:31+00:00",
+   "summary": "",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "52868f79296a0d89",
+   "title": "Un dirigeant de Carat GP perd son recours contre l’Autorité des marchés financiers",
+   "link": "https://www.agefi.fr/patrimoine/juridique/un-dirigeant-de-carat-gp-perd-son-recours-contre-lautorite-des-marches-financiers",
+   "source": "L'Agefi",
+   "sources": [
+    "L'Agefi"
+   ],
+   "published": "2026-12-30T11:29+00:00",
+   "summary": "Le Conseil d’Etat a confirmé la décision de la commission des sanctions dans son litige avec un dirigeant du cabinet en investissement financier.",
+   "themes": [
+    "regulation"
+   ],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 20
+  },
+  {
+   "id": "349674d7857b6ff9",
+   "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
+   "link": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "sources": [
+    "MarketWatch"
+   ],
+   "published": "2026-12-30T11:27+00:00",
+   "summary": "Some experts see the coming hearings as just ‘political theater,’ while others say new AI safety regulations could actually help Big Tech by raising costs for their rivals.",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "a93e69751f03d440",
+   "title": "L’inflation au Portugal ralentit à 3,0% en décembre",
+   "link": "https://fr.investing.com/news/economy-news/linflation-au-portugal-ralentit-a-30-en-decembre-3747745",
+   "source": "Investing.com France",
+   "sources": [
+    "Investing.com France"
+   ],
+   "published": "2026-12-30T11:17+00:00",
+   "summary": "",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "6b169c4b1250895b",
+   "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+   "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "sources": [
+    "MarketWatch"
+   ],
+   "published": "2026-12-30T11:15+00:00",
+   "summary": "“Both of my brothers have struggled with mental illness throughout their lives.”",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "a50e47280eb7c455",
+   "title": "NeOnc Technologies annule des attributions d’actions et réduit ses passifs",
+   "link": "https://fr.investing.com/news/sec-filings/neonc-technologies-annule-des-attributions-dactions-et-reduit-ses-passifs-93CH-3747744",
+   "source": "Investing.com France",
+   "sources": [
+    "Investing.com France"
+   ],
+   "published": "2026-12-30T11:15+00:00",
+   "summary": "",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "442ad68ff118f509",
+   "title": "La note de Circle Internet Group réitérée par William Blair malgré les vents contraires crypto",
+   "link": "https://fr.investing.com/news/analyst-ratings/la-note-de-circle-internet-group-reiteree-par-william-blair-malgre-les-vents-contraires-crypto-93CH-3747743",
+   "source": "Investing.com France",
+   "sources": [
+    "Investing.com France"
+   ],
+   "published": "2026-12-30T11:13+00:00",
+   "summary": "",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "1dbc6c70f6c2a3f8",
+   "title": "Comment la Juste Valeur d’InvestingPro a anticipé le bond de 63% de Sirius XM",
+   "link": "https://fr.investing.com/news/investment-ideas/comment-la-juste-valeur-dinvestingpro-a-anticipe-le-bond-de-63-de-sirius-xm-93CH-3747741",
+   "source": "Investing.com France",
+   "sources": [
+    "Investing.com France"
+   ],
+   "published": "2026-12-30T11:12+00:00",
+   "summary": "",
+   "themes": [
+    "credit_sovereign"
+   ],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 25
+  },
+  {
+   "id": "2c8e9a951b73582a",
+   "title": "How to thrive in volatile markets",
+   "link": "https://www.ft.com/content/6a94a2ee-cba9-410a-ad85-e7d09ef7e2d9?syn-25a6b1a6=1",
+   "source": "Financial Times – Markets",
+   "sources": [
+    "Financial Times – Markets"
+   ],
+   "published": "2026-12-30T11:00+00:00",
+   "summary": "Stoicism, diversification and taking a long view can all help",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "502735fe3c66e619",
+   "title": "Tech investors power record year for sports team takeovers",
+   "link": "https://www.ft.com/content/236a090e-fb4d-497c-8bac-1222342a4b0e?syn-25a6b1a6=1",
+   "source": "Financial Times – Markets",
+   "sources": [
+    "Financial Times – Markets"
+   ],
+   "published": "2026-12-30T11:00+00:00",
+   "summary": "Lakers and Seahawks deals lead $62bn M&A boom as the super-rich seek assets immune to AI disruption",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "abde9f200ddc0ec2",
+   "title": "US solar industry fights back against Trump’s renewables crackdown",
+   "link": "https://www.ft.com/content/088b64d3-0010-493e-9626-eecb4b45d060?syn-25a6b1a6=1",
+   "source": "Financial Times – Global economy",
+   "sources": [
+    "Financial Times – Global economy"
+   ],
+   "published": "2026-12-30T11:00+00:00",
+   "summary": "Companies spend millions to lobby allies and undermine opponents",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "d5d036034ef4e5bc",
+   "title": "« Les ménages aisés continuent d’accumuler du patrimoine après leur retraite »",
+   "link": "https://www.lemonde.fr/idees/article/2026/12/30/les-menages-aises-continuent-d-accumuler-du-patrimoine-apres-leur-retraite_6826578_3232.html",
+   "source": "Le Monde – Économie",
+   "sources": [
+    "Le Monde – Économie"
+   ],
+   "published": "2026-12-30T11:00+00:00",
+   "summary": "Comment transférer de grands logements aux jeunes ménages ? L’économiste Pierre-Cyrille Hautcœur analyse, dans sa chronique au « Monde », le choix du gouvernement d’autoriser un don de liquidités à hauteur de 100 000 euros sans taxation, une décision favorable aux plus aisés.",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "ff0c16773916f3e4",
+   "title": "Les données de 35 millions de propriétaires immobiliers volées après une cyberattaque",
+   "link": "https://www.agefi.fr/patrimoine/tech-et-ia/les-donnees-de-35-millions-de-proprietaires-immobiliers-volees-apres-une-cyberattaque",
+   "source": "L'Agefi",
+   "sources": [
+    "L'Agefi"
+   ],
+   "published": "2026-12-30T10:37+00:00",
+   "summary": "Le vol de données est lié à une attaque cyber intervenue entre le 23 et le 24 décembre sur le site du cadastre. Son ampleur serait plus importante qu'initialement estimé d'après plusieurs sites spécialisés.",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "c998ffa028fa1cc2",
+   "title": "Guillaume Allègre, économiste : « La social-démocratie est moins un compromis qu’une double exigence »",
+   "link": "https://www.lemonde.fr/idees/article/2026/12/30/guillaume-allegre-economiste-la-social-democratie-est-moins-un-compromis-qu-une-double-exigence_6826575_3232.html",
+   "source": "Le Monde – Économie",
+   "sources": [
+    "Le Monde – Économie"
+   ],
+   "published": "2026-12-30T10:30+00:00",
+   "summary": "La contrepartie la plus juste à l’acceptation de l’économie de marché passe par un partage des ressources et des richesses qui donne également leur chance aux moins nantis, rappelle le spécialiste de protection sociale et de fiscalité, dans une tribune au « Monde ».",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "882fa2104e82e2c6",
+   "title": "En 2026, la finance a pris le pas de la tokenisation",
+   "link": "https://www.agefi.fr/news/tech-finance/en-2026-la-finance-a-pris-le-pas-de-la-tokenisation",
+   "source": "L'Agefi",
+   "sources": [
+    "L'Agefi"
+   ],
+   "published": "2026-12-30T10:19+00:00",
+   "summary": "Le krach du bitcoin a permis à la tokenisation de se développer. Les actifs réels sur la blockchain ont augmenté de 68% pour atteindre 42 milliards de dollars en 2026. Le marché reste encore peu liquide.",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "7c32bc89567443aa",
+   "title": "‘I found him researching a trip to Japan’: My husband, 62, wants to retire. Is it selfish to ask him to wait?",
+   "link": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "sources": [
+    "MarketWatch"
+   ],
+   "published": "2026-12-30T10:15+00:00",
+   "summary": "“I don’t like the idea of him being retired while I’m still working.”",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "e9d2d2b8456dd1bb",
+   "title": "Stellantis cède à Samsung sa participation dans leur coentreprise de batteries pour 812 millions de dollars",
+   "link": "https://www.agefi.fr/news/entreprises/stellantis-cede-a-samsung-sa-participation-dans-leur-coentreprise-de-batteries-aux-etats-unis",
+   "source": "L'Agefi",
+   "sources": [
+    "L'Agefi"
+   ],
+   "published": "2026-12-30T10:04+00:00",
+   "summary": "Le constructeur franco-italien et le groupe japonais avaient créé cette société aux Etats-Unis en 2022. Stellantis compte concentrer ses investissements sur le développement de sa gamme de véhicules.",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "65bbc4581ef6a0e3",
+   "title": "How NFL star Rob Gronkowski built this $13 million real estate portfolio after frugal lifestyle in his rookie years",
+   "link": "https://www.marketwatch.com/story/how-nfl-star-rob-gronkowski-built-this-13-million-real-estate-portfolio-after-frugal-lifestyle-in-his-rookie-years-8c405eff?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "sources": [
+    "MarketWatch"
+   ],
+   "published": "2026-12-30T10:03+00:00",
+   "summary": "Rob Gronkowski may be known for his larger-than-life personality, Super Bowl rings, and party-boy reputation, but the NFL legend has revealed that when it comes to money, he has been surprisingly conservative.",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "ff8efd6c93653558",
+   "title": "Recyclage textile : le gouvernement fixe un objectif de 165 000 tonnes de vêtements à traiter par an d’ici cinq ans ; le secteur dénonce des buts « disproportionnés »",
+   "link": "https://www.lemonde.fr/planete/article/2026/12/30/recyclage-textile-le-gouvernement-fixe-un-objectif-de-165-000-tonnes-de-vetements-a-traiter-par-an-d-ici-cinq-ans-le-secteur-denonce-des-buts-disproportionnes_6826572_3244.html",
+   "source": "Le Monde – Économie",
+   "sources": [
+    "Le Monde – Économie"
+   ],
+   "published": "2026-12-30T10:01+00:00",
+   "summary": "Le nouveau cahier des charges prévoit un « objectif de réduction de 35 % », à l’horizon 2031, de la quantité des déchets issus des textiles d’habillement, chaussures et linge de maison « ne faisant pas l’objet d’une collecte séparée par rapport à l’année de référence 2024 ».",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "7a30a92a76d46b5f",
+   "title": "Reckitt transige pour éteindre les plaintes américaines sur son lait infantile",
+   "link": "https://www.agefi.fr/news/entreprises/reckitt-transige-pour-eteindre-les-plaintes-americaines-sur-son-lait-infantile",
+   "source": "L'Agefi",
+   "sources": [
+    "L'Agefi"
+   ],
+   "published": "2026-12-30T09:56+00:00",
+   "summary": "Le groupe de biens de consommation versera jusqu'à 425 millions de dollars pour régler plus de 15.000 plaintes. Il suspend son programme de rachat d’actions.",
+   "themes": [
+    "macro_inflation"
+   ],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 20
+  },
+  {
+   "id": "3bfa0a124e6ff8b4",
+   "title": "FirstFT: 2028 campaign impact of Trump’s Cuba strikes",
+   "link": "https://www.ft.com/content/8d3110ff-66ea-49d2-a164-73afe7776481?syn-25a6b1a6=1",
+   "source": "Financial Times – Global economy",
+   "sources": [
+    "Financial Times – Global economy"
+   ],
+   "published": "2026-12-30T09:51+00:00",
+   "summary": "Also in today’s newsletter: big year for large hedge funds",
+   "themes": [
+    "banks"
+   ],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 15
+  },
+  {
+   "id": "c1875ba3c67c107d",
+   "title": "Forte décollecte des fonds obligataires en novembre en Italie",
+   "link": "https://www.agefi.fr/asset-management/actualites/forte-decollecte-des-fonds-obligataires-en-novembre-en-italie",
+   "source": "L'Agefi",
+   "sources": [
+    "L'Agefi"
+   ],
+   "published": "2026-12-30T09:46+00:00",
+   "summary": "Les fonds ouverts commercialisés en Italie ont vu sortir 1,8 milliard d’euros en novembre 2026, selon les dernières statistiques d’Assogestioni, l’association italienne des professionnels de la gestion d’actifs. La décollecte a surtout été tirée par les fonds obligataires, qui ont subi des rachats de plus de 4 milliards d’euros. Les fonds monétaires sont aussi dans le rouge, à 244 millions.",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "c6c6a72fd8faff32",
+   "title": "Le directeur général de Kering compare ses plus gros clients à des vaches que l'on trait",
+   "link": "https://www.agefi.fr/news/entreprises/le-directeur-general-de-kering-compare-ses-plus-gros-clients-a-des-vaches-que-lon-trait",
+   "source": "L'Agefi",
+   "sources": [
+    "L'Agefi"
+   ],
+   "published": "2026-12-30T09:46+00:00",
+   "summary": "Luca de Meo a tenu des propos peu valorisants sur les plus gros clients du groupe de luxe qui entraînent un repli de l'action à la Bourse de Paris.",
+   "themes": [
+    "equities"
+   ],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 15
+  },
+  {
+   "id": "dc1cf9c920ad53f0",
+   "title": "Les grands hedge funds tirent leur épingle du jeu dans une année de collecte exceptionnelle pour le secteur.",
+   "link": "https://www.agefi.fr/asset-management/actualites/les-grands-hedge-funds-tirent-leur-epingle-du-jeu-dans-une-annee-de-collecte-exceptionnelle-pour-le-secteur",
+   "source": "L'Agefi",
+   "sources": [
+    "L'Agefi"
+   ],
+   "published": "2026-12-30T09:02+00:00",
+   "summary": "Les hedge funds ont attiré 124 milliards de dollars de collecte nette sur l’année à fin novembre. Il s’agit du montant le plus élevé depuis 2007, selon les données de HFR citées par le Financial Times. Pourtant, la hausse des levées de capitaux a surtout profité aux plus grands acteurs du secteur. Les fonds gérant plus de 5 milliards de dollars, qui ne représentent que 10 % des sociétés du secteu…",
+   "themes": [
+    "banks"
+   ],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 15
+  },
+  {
+   "id": "6a39caf5fc02a87f",
+   "title": "« You Can See Everything » : pourquoi Elizabeth Holmes a été reconnue coupable de fraudes avec Theranos",
+   "link": "https://www.lemonde.fr/pixels/article/2026/12/30/you-can-see-everything-pourquoi-elizabeth-holmes-a-ete-reconnue-coupable-de-fraudes-avec-theranos_6826568_4408996.html",
+   "source": "Le Monde – Économie",
+   "sources": [
+    "Le Monde – Économie"
+   ],
+   "published": "2026-12-30T09:00+00:00",
+   "summary": "Le long-métrage de Nathan Fielder et Lance Oppenheim, qui sort au cinéma le 30 décembre en France, entretient le flou sur ce qui pouvait réellement être reproché à la fondatrice de la start-up médicale, en prison depuis 2023. Ses condamnations par la justice ne laissent pourtant aucun doute sur sa culpabilité.",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "03c91c31c7535e8b",
+   "title": "Fusions-acquisitions dans la gestion d'actifs en 2026 : Schroders, Janus Henderson, Allfunds et les autres",
+   "link": "https://www.agefi.fr/asset-management/actualites/fusions-acquisitions-dans-la-gestion-dactifs-en-2026-schroders-janus-henderson-allfunds-et-les-autres",
+   "source": "L'Agefi",
+   "sources": [
+    "L'Agefi"
+   ],
+   "published": "2026-12-30T08:50+00:00",
+   "summary": "Trois grosses opérations ont marqué l'actualité de la consolidation dans le secteur de la gestion d'actifs et des services aux gestionnaires cette année.",
+   "themes": [
+    "banks"
+   ],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 15
+  },
+  {
+   "id": "17193f97a5ba1bd1",
+   "title": "Oracle pourrait emprunter 15,7 milliards de dollars à Broadcom pour lui acheter des puces",
+   "link": "https://www.agefi.fr/news/entreprises/oracle-pourrait-emprunter-15-7-milliards-de-dollars-a-broadcom-pour-lui-acheter-des-puces",
+   "source": "L'Agefi",
+   "sources": [
+    "L'Agefi"
+   ],
+   "published": "2026-12-30T08:26+00:00",
+   "summary": "Chacune des deux entreprises a annoncé avoir conclu un tel accord avec un partenaire sans en dévoiler le nom. Oracle pourra emprunter cette somme en plusieurs tranches jusqu'en mars 2029 à un taux fixe annuel de 5,5%.",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "412dd55391e7892d",
+   "title": "Azimut prêt à participer à un grand pôle italien de la gestion d’actifs",
+   "link": "https://www.agefi.fr/asset-management/actualites/azimut-pret-a-participer-a-un-grand-pole-italien-de-la-gestion-dactifs",
+   "source": "L'Agefi",
+   "sources": [
+    "L'Agefi"
+   ],
+   "published": "2026-12-30T08:21+00:00",
+   "summary": "Née dans l’Italie des « Bot people » (les petits épargnants adeptes des bons du Trésor italiens), Azimut est aujourd’hui une plateforme financière présente dans 20 pays, avec un encours total de 181 milliards d’euros et une part de l’activité à l'étranger proche de 60 %. C’est ce que retrace son fondateur et président Pietro Giuliani, dans une interview publiée dans Milano Finanza et reprise par…",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "d8e4b275428316b7",
+   "title": "Gaëtan Bruel, président du CNC : « Le modèle français du cinéma n’a jamais été aussi utile »",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/30/gaetan-bruel-president-du-cnc-le-modele-francais-du-cinema-n-a-jamais-ete-aussi-utile_6826562_3234.html",
+   "source": "Le Monde – Économie",
+   "sources": [
+    "Le Monde – Économie"
+   ],
+   "published": "2026-12-30T05:55+00:00",
+   "summary": "Les salles de cinéma françaises ont enregistré 190 millions d’entrées en 2026, leur meilleur résultat depuis 2020. Un motif de satisfaction pour le président du Centre national de la cinématographie et de l’image animé qui redoute néanmoins, dans un entretien au « Monde », un « hiver culturel » lié à la montée en puissance des plateformes numériques et de l’intelligence artificielle.",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "95fa12625db17261",
+   "title": "Bitcoin heads for worst year since FTX collapse over encryption fears",
+   "link": "https://www.ft.com/content/d0437e9e-4a48-422f-8aa9-c0b269c902b7?syn-25a6b1a6=1",
+   "source": "Financial Times – Markets",
+   "sources": [
+    "Financial Times – Markets"
+   ],
+   "published": "2026-12-30T05:00+00:00",
+   "summary": "Investors worry that advances in AI and quantum computing could leave wallets open to attack",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "fa94e1c6d69c7f52",
+   "title": "Wild swings in metals markets leave traders bracing for turbulence ahead",
+   "link": "https://www.ft.com/content/b793f35d-f81d-440b-bd7c-e6813d89abee?syn-25a6b1a6=1",
+   "source": "Financial Times – Markets",
+   "sources": [
+    "Financial Times – Global economy",
+    "Financial Times – Markets"
+   ],
+   "published": "2026-12-30T05:00+00:00",
+   "summary": "‘Insanely volatile’ trading triggered by geopolitics, speculators and global race for resources",
+   "themes": [
+    "fx_commodities"
+   ],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 35
+  },
+  {
+   "id": "0abf342a73b08b34",
+   "title": "AI boom puts five tech giants on track to outspend rest of S&P 500 combined",
+   "link": "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55?syn-25a6b1a6=1",
+   "source": "Financial Times – Markets",
+   "sources": [
+    "Financial Times – Markets"
+   ],
+   "published": "2026-12-30T05:00+00:00",
+   "summary": "Amazon, Alphabet, Meta, Microsoft and Oracle’s collective capital expenditure is expected to be $1.2tn in 2027",
+   "themes": [
+    "equities"
+   ],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 15
+  },
+  {
+   "id": "4121ad386deeb9ed",
+   "title": "Biggest hedge funds thrive in banner fundraising year for sector",
+   "link": "https://www.ft.com/content/78924e1b-5bf2-4922-8d6f-031efb6d3e99?syn-25a6b1a6=1",
+   "source": "Financial Times – Markets",
+   "sources": [
+    "Financial Times – Markets"
+   ],
+   "published": "2026-12-30T05:00+00:00",
+   "summary": "Industry benefited from investor fatigue with the private equity sector after years of low distributions",
+   "themes": [
+    "banks",
+    "equities"
+   ],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 22
+  },
+  {
+   "id": "424883c20cbfde71",
+   "title": "Year in a word: Chokepoint",
+   "link": "https://www.ft.com/content/84dd0eeb-50b0-4b0b-adf9-3bbbe10e7c5a?syn-25a6b1a6=1",
+   "source": "Financial Times – Markets",
+   "sources": [
+    "Financial Times – Global economy",
+    "Financial Times – Markets"
+   ],
+   "published": "2026-12-30T05:00+00:00",
+   "summary": "A narrow waterway in the Gulf proved to be a source of leverage",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 20
+  },
+  {
+   "id": "8e37960c83134f72",
+   "title": "How Trump is ravaging the Cuban economy",
+   "link": "https://www.ft.com/content/7b119ea3-322b-4245-82ff-5978c5077f46?syn-25a6b1a6=1",
+   "source": "Financial Times – Global economy",
+   "sources": [
+    "Financial Times – Global economy"
+   ],
+   "published": "2026-12-30T05:00+00:00",
+   "summary": "Washington pulls Havana more tightly into its own orbit while seeking to sever the island’s connections to other nations",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "693f8a0e18889e23",
+   "title": "Tariff fears drive record traffic at critical US port for Asian imports",
+   "link": "https://www.ft.com/content/618538c1-015b-42b5-af32-dd4cd960082d?syn-25a6b1a6=1",
+   "source": "Financial Times – Global economy",
+   "sources": [
+    "Financial Times – Global economy"
+   ],
+   "published": "2026-12-30T05:00+00:00",
+   "summary": "Port of Long Beach on track for its busiest year ever as Christmas goods were shipped earlier to avoid duty",
+   "themes": [
+    "macro_inflation"
+   ],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 20
+  },
+  {
+   "id": "26bf0659432a5f40",
+   "title": "How China’s illicit Nvidia chip trade intersects with its AI industry",
+   "link": "https://www.ft.com/content/57666aba-8ea5-4edf-ae60-21bf45c1bf31?syn-25a6b1a6=1",
+   "source": "Financial Times – Global economy",
+   "sources": [
+    "Financial Times – Global economy"
+   ],
+   "published": "2026-12-30T05:00+00:00",
+   "summary": "Corporate ties reveal how companies selling smuggled Nvidia chips are building legitimate technology businesses",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "502c43f9ca561ccb",
+   "title": "« You Can See Everything » : comment Elizabeth Holmes a monté l’une des plus grandes escroqueries de la Silicon Valley ? Comprendre en trois minutes",
+   "link": "https://www.lemonde.fr/comprendre-en-3-minutes/video/2026/12/30/you-can-see-everything-comment-elizabeth-holmes-a-monte-l-une-des-plus-grandes-escroqueries-de-la-silicon-valley-comprendre-en-trois-minutes_6826559_6176282.html",
+   "source": "Le Monde – Économie",
+   "sources": [
+    "Le Monde – Économie"
+   ],
+   "published": "2026-12-30T05:00+00:00",
+   "summary": "Elizabeth Holmes, fondatrice de la start-up Theranos, promettait de révolutionner la technologie des analyses de sang. Le documentaire « You Can See Everything » retrace les trente-quatre jours avant son incarcération pour fraude, en 2022.",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "29580bc2d00d7231",
+   "title": "Dans la tech, le difficile retour sur terre des licornes françaises",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/30/dans-la-tech-le-difficile-retour-sur-terre-des-licornes-francaises_6826555_3234.html",
+   "source": "Le Monde – Économie",
+   "sources": [
+    "Le Monde – Économie"
+   ],
+   "published": "2026-12-30T05:00+00:00",
+   "summary": "La fin de l’argent facile a rebattu les cartes de la French Tech. Certaines « pépites » pourraient ne plus valoir qu’une fraction de leur valorisation passée.",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "69b79bf6f6b4e72b",
+   "title": "A Aix-les-Bains, l’immobilier résiste en dépit de prix élevés",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/30/a-aix-les-bains-l-immobilier-resiste-en-depit-de-prix-eleves_6826554_3234.html",
+   "source": "Le Monde – Économie",
+   "sources": [
+    "Le Monde – Économie"
+   ],
+   "published": "2026-12-30T05:00+00:00",
+   "summary": "Les demandes d’acheteurs venus d’Annecy et de Chambéry soutiennent le marché de la commune savoyarde.",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "939cea028a11a2fd",
+   "title": "Revisiting our estimates for the Fed’s neutral rate",
+   "link": "https://www.ft.com/content/7c2b5186-3fde-4e9c-b0d8-00eba6c6a688",
+   "source": "Financial Times – Global economy",
+   "sources": [
+    "Financial Times – Global economy"
+   ],
+   "published": "2026-12-30T04:30+00:00",
+   "summary": "Rise in AI spending is pushing US equilibrium rate up",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "1214c806dceb4785",
+   "title": "Japanese stock market suffers worst year for listings in over a decade",
+   "link": "https://www.ft.com/content/0cda034c-f23b-4298-8b4f-45b21b93f6de?syn-25a6b1a6=1",
+   "source": "Financial Times – Markets",
+   "sources": [
+    "Financial Times – Markets"
+   ],
+   "published": "2026-12-30T01:36+00:00",
+   "summary": "No companies went public on Tokyo Stock Exchange’s top tier, with the lowest overall total since 2013",
+   "themes": [
+    "equities"
+   ],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 15
+  },
+  {
+   "id": "39663d5b101b6f03",
+   "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
+   "link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "sources": [
+    "MarketWatch"
+   ],
+   "published": "2026-12-30T01:33+00:00",
+   "summary": "The ‘death cross’ is more often than not a lagging indicator. But it is still worth watching, analysts say.",
+   "themes": [
+    "equities"
+   ],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 15
+  },
+  {
+   "id": "d7fe347c719beb93",
+   "title": "Mort de Paul Jorion, anthropologue et économiste belge qui avait anticipé la crise des subprimes",
+   "link": "https://www.lemonde.fr/disparitions/article/2026/12/30/deces-de-paul-jorion-anthropologue-et-economiste-belge-qui-avait-anticipe-la-crise-des-subprimes_6826450_3382.html",
+   "source": "Le Monde – Économie",
+   "sources": [
+    "Le Monde – Économie"
+   ],
+   "published": "2026-12-30T00:56+00:00",
+   "summary": "Auteur de nombreux essais, Paul Jorion a d’abord enseigné l’anthropologie sociale à Bruxelles et à Cambridge avant de s’intéresser à la finance.",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "5b926aec32f839b9",
+   "title": "Le Brésil, interdit d’exporter sa viande et son miel vers l’UE, envisage des mesures de « réciprocité »",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/30/le-bresil-interdit-d-exporter-sa-viande-et-son-miel-vers-l-union-europeenne-envisage-des-mesures-de-reciprocite_6826417_3234.html",
+   "source": "Le Monde – Économie",
+   "sources": [
+    "Le Monde – Économie"
+   ],
+   "published": "2026-12-30T00:36+00:00",
+   "summary": "Le gouvernement de Lula dénonce un traitement discriminatoire de l’UE et menace d’utiliser tous les recours juridiques pour défendre ses exportations agricoles.",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "b53704957f5cb295",
+   "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+   "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "sources": [
+    "MarketWatch"
+   ],
+   "published": "2026-12-29T23:45+00:00",
+   "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "f491e3990e261319",
+   "title": "Selling fast access to Trump’s Truth Social posts probably unconstitutional, judge says",
+   "link": "https://www.ft.com/content/6b075cd8-0712-4931-a827-9a994b77deb9?syn-25a6b1a6=1",
+   "source": "Financial Times – Markets",
+   "sources": [
+    "Financial Times – Markets"
+   ],
+   "published": "2026-12-29T23:02+00:00",
+   "summary": "Court says letting Wall Street firms pay $100,000 a month to view market-moving posts early is most likely against the law",
+   "themes": [
+    "equities"
+   ],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 15
+  },
+  {
+   "id": "6f33ec5b410cc75a",
+   "title": "L’année 2027 ouvre un chemin vers un retour de l’or à 5.000 dollars",
+   "link": "https://www.agefi.fr/news/economie-marches/lannee-2027-ouvre-un-chemin-vers-un-retour-de-lor-a-5-000-dollars",
+   "source": "L'Agefi",
+   "sources": [
+    "L'Agefi"
+   ],
+   "published": "2026-12-29T19:30+00:00",
+   "summary": "Après un record historique à 5.608 dollars l’once le 29 janvier dernier, l’or a reperdu 20% sur le reste de l’année 2026 à cause du conflit en Iran et des anticipations de hausses de taux Fed. Le raffermissement du dollar et la hausse des coûts d’emprunt ont mécaniquement réduit l’attrait des métaux sans rendement.",
+   "themes": [
+    "central_banks",
+    "fx_commodities",
+    "credit_sovereign"
+   ],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 52
+  },
+  {
+   "id": "e94e2af9cdba73f0",
+   "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+   "source": "Fed",
+   "sources": [
+    "Fed"
+   ],
+   "published": "2026-12-29T19:00+00:00",
+   "summary": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+   "themes": [],
+   "official": true,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 15
+  },
+  {
+   "id": "c1b142260c59517e",
+   "title": "Avec Prima, Axa a mis la main sur une pépite technologique",
+   "link": "https://www.agefi.fr/news/banque-assurance/avec-prima-axa-a-mis-la-main-sur-une-pepite-technologique",
+   "source": "L'Agefi",
+   "sources": [
+    "L'Agefi"
+   ],
+   "published": "2026-12-29T17:43+00:00",
+   "summary": "En faisant l’acquisition de Prima, leader de l’assurance auto digitale en Italie, en 2025, Axa s’est offert la possibilité de faire un saut technologique qui va lui faire gagner un temps précieux à l’heure où l’IA bouscule les modèles assurantiels classiques.",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "d1af71de8446f0c4",
+   "title": "Le commerce mondial n’a pas rompu",
+   "link": "https://www.agefi.fr/news/economie-marches/le-commerce-mondial-na-pas-rompu",
+   "source": "L'Agefi",
+   "sources": [
+    "L'Agefi"
+   ],
+   "published": "2026-12-29T17:29+00:00",
+   "summary": "Contrairement aux prédictions pessimistes d’une déglobalisation, amplifiées après la crise Covid, le commerce mondial a mieux que résisté grâce cette année aux investissements dans l’IA. La croissance devrait se poursuivre mais les risques demeurent.",
+   "themes": [
+    "macro_inflation"
+   ],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 20
+  },
+  {
+   "id": "a7d0363bfb94511e",
+   "title": "Huawei, le géant chinois des télécoms, a mis en vente son usine flambant neuve en Alsace",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/29/huawei-le-geant-chinois-des-telecoms-a-mis-en-vente-son-usine-flambant-neuve-en-alsace_6826280_3234.html",
+   "source": "Le Monde – Économie",
+   "sources": [
+    "Le Monde – Économie"
+   ],
+   "published": "2026-12-29T16:15+00:00",
+   "summary": "Menacé de voir ses équipements télécoms bannis de l’Union européenne, ce fleuron de la tech chinoise, qui ambitionnait de fabriquer des antennes 4G et 5G dans ce vaste complexe de 52 000 mètres carrés, a été contraint de changer son projet.",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "f0a7d5082da0aed0",
+   "title": "L’antitrust italien met à l’amende plusieurs fabricants de câbles",
+   "link": "https://www.agefi.fr/news/entreprises/lantitrust-italien-met-a-lamende-plusieurs-fabricants-de-cables",
+   "source": "L'Agefi",
+   "sources": [
+    "L'Agefi"
+   ],
+   "published": "2026-12-29T16:14+00:00",
+   "summary": "La sanction, d’un montant global de 218 millions d’euros, vise huit entreprises ayant mis en place une longue entente commerciale dans les câbles en cuivre à basse tension. Si Prysmian a bénéficié d'une immunité, Nexans, à travers une filiale, est concerné par la sanction.",
+   "themes": [
+    "regulation",
+    "fx_commodities"
+   ],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 30
+  },
+  {
+   "id": "545b129fffc24554",
+   "title": "« La capacité des entreprises à traverser les crises dépend aussi de la solidité des relations nouées avec leurs parties prenantes »",
+   "link": "https://www.lemonde.fr/idees/article/2026/12/29/la-capacite-des-entreprises-a-traverser-les-crises-depend-aussi-de-la-solidite-des-relations-nouees-avec-leurs-parties-prenantes_6826278_3232.html",
+   "source": "Le Monde – Économie",
+   "sources": [
+    "Le Monde – Économie"
+   ],
+   "published": "2026-12-29T16:00+00:00",
+   "summary": "Dans un monde soumis à des chocs répétés, la robustesse des entreprises doit s’appuyer sur « l’économie de la mutualité », soulignent, dans une tribune au « Monde », Patrick Dupoux, président de Quantis, Bruno Roche, fondateur de la plateforme Economics of Mutuality, et Justin Vaïsse, initiateur du Forum de Paris sur la paix.",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "059a51c8f5a0e68c",
+   "title": "UniCredit pourrait s’allier à Generali dans la distribution de produits de gestion d’actifs",
+   "link": "https://www.agefi.fr/asset-management/actualites/unicredit-pourrait-sallier-a-generali-dans-la-distribution-de-produits-de-gestion-dactifs",
+   "source": "L'Agefi",
+   "sources": [
+    "L'Agefi"
+   ],
+   "published": "2026-12-29T15:40+00:00",
+   "summary": "UniCredit a intensifié ses discussions avec Generali en vue d’un partenariat sur la distribution de produits d’assurance et de gestion d’actifs, rapporte Il Giornale. L’idée est d’accroître les synergies dans trois zones : l’Italie, l’Europe de l’Est et l’Allemagne. Dans ce dernier pays, justement, Unicredit est lié à Allianz par un accord de distribution qui expire en 2027, et Generali, déjà tro…",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "048ee6bd6b40b3f1",
+   "title": "Hong Kong injecte un montant record de liquidités",
+   "link": "https://www.agefi.fr/news/economie-marches/hong-kong-injecte-un-montant-record-de-liquidites",
+   "source": "L'Agefi",
+   "sources": [
+    "L'Agefi"
+   ],
+   "published": "2026-12-29T15:29+00:00",
+   "summary": "L’autorité monétaire hongkongaise a prêté lundi un montant record aux banques via sa facilité au jour le jour après que des dysfonctionnements chez Standard Chartered ont perturbé le système de règlement et provoqué des tensions sur le marché interbancaire.",
+   "themes": [
+    "banks"
+   ],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 15
+  },
+  {
+   "id": "132b6238c90248e3",
+   "title": "Le surendettement des femmes, reflet de la monoparentalité et de trajectoires professionnelles plus fragiles",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/29/le-surendettement-des-femmes-reflet-de-la-monoparentalite-et-de-trajectoires-professionnelles-plus-fragiles_6826271_3234.html",
+   "source": "Le Monde – Économie",
+   "sources": [
+    "Le Monde – Économie"
+   ],
+   "published": "2026-12-29T15:15+00:00",
+   "summary": "Plus de la moitié des dossiers de surendettement sont déposés par des femmes. Ce déséquilibre est le reflet de situations familiales et professionnelles plus précaires.",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "c069df623164ef43",
+   "title": "Le cas Theranos, ou quand Hollywood s’empare des déboires de la Silicon Valley",
+   "link": "https://www.agefi.fr/news/entreprises/le-cas-theranos-ou-quand-hollywood-sempare-des-deboires-de-la-silicon-valley",
+   "source": "L'Agefi",
+   "sources": [
+    "L'Agefi"
+   ],
+   "published": "2026-12-29T15:13+00:00",
+   "summary": "Le documentaire de Nathan Fielder et Lance Oppenheim, « You can see everything », consacré à la fondatrice déchue de Theranos, déjà un succès au box-office mondial, sort en France ce mercredi 30 décembre. Il montre la capacité d’Hollywood à révéler à l'écran les coulisses de la Silicon Valley.",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "2dc7d9364ba0d8cb",
+   "title": "L’Indonésie veut taxer davantage les compagnies minières",
+   "link": "https://www.agefi.fr/news/economie-marches/lindonesie-veut-taxer-davantage-les-compagnies-minieres",
+   "source": "L'Agefi",
+   "sources": [
+    "L'Agefi"
+   ],
+   "published": "2026-12-29T15:03+00:00",
+   "summary": "Jakarta taxera à hauteur de 60% les profits de certaines entreprises minières. Au-delà de l’impact comptable, qui a fait chuter les valeurs du secteur, cette nouvelle mesure pourrait peser sur le sentiment des investisseurs avant la décision de MSCI sur le statut de l’Indonésie, qui affiche la pire performance sur les actions en 2026.",
+   "themes": [
+    "equities"
+   ],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 15
+  },
+  {
+   "id": "84bb2566fdf3cc9f",
+   "title": "A Clermont-Ferrand, la politique socioculturelle menée par la droite inquiète l’opposition et le milieu associatif",
+   "link": "https://www.lemonde.fr/politique/article/2026/12/29/a-clermont-ferrand-la-politique-socioculturelle-menee-par-la-droite-inquiete-l-opposition-et-le-milieu-associatif_6826269_823448.html",
+   "source": "Le Monde – Économie",
+   "sources": [
+    "Le Monde – Économie"
+   ],
+   "published": "2026-12-29T15:00+00:00",
+   "summary": "Alors que Le Lieu-Dit s’apprête à fermer ses portes le 31 décembre, de nombreuses structures associatives dénoncent des suppressions de subventions jugées arbitraires et des contrôles préalables opérés par le nouveau maire Les Républicains, Julien Bony.",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "70c28ccf9fe61370",
+   "title": "Le SBF 120 communique encore peu sur son traitement de l’IA, du cyber et de la géopolitique",
+   "link": "https://www.agefi.fr/news/entreprises/le-sbf-120-communique-encore-peu-sur-son-traitement-de-lia-du-cyber-et-de-la-geopolitique",
+   "source": "L'Agefi",
+   "sources": [
+    "L'Agefi"
+   ],
+   "published": "2026-12-29T14:00+00:00",
+   "summary": "Après le récent rapport de l’AMF sur le CAC 40, Scalens l’a étendu à l’ensemble des sociétés françaises du SBF 120.",
+   "themes": [
+    "equities"
+   ],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 15
+  },
+  {
+   "id": "ebb4c497507ca738",
+   "title": "Wall Street banks shrug off IPO trading weakness with fee bonanza",
+   "link": "https://www.ft.com/content/ae8d8fb4-2900-4a9e-9b3c-f12cb0bc8a08?syn-25a6b1a6=1",
+   "source": "Financial Times – Markets",
+   "sources": [
+    "Financial Times – Markets"
+   ],
+   "published": "2026-12-29T14:00+00:00",
+   "summary": "Investment banks’ revenues from listings soar 55% from the previous year to $3.7bn",
+   "themes": [
+    "equities",
+    "banks"
+   ],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 22
+  },
+  {
+   "id": "1ea9d0f38df661be",
+   "title": "« Apple représente aux yeux des marchés la valeur refuge à l’ère de l’IA, qui charrie autant de promesses que d’inquiétudes »",
+   "link": "https://www.lemonde.fr/idees/article/2026/12/29/apple-represente-aux-yeux-des-marches-la-valeur-refuge-a-l-ere-de-l-ia-qui-charrie-autant-de-promesses-que-d-inquietudes_6826258_3232.html",
+   "source": "Le Monde – Économie",
+   "sources": [
+    "Le Monde – Économie"
+   ],
+   "published": "2026-12-29T14:00+00:00",
+   "summary": "Se tenant à l’écart des investissements colossaux que l’intelligence artificielle requiert, la firme à la pomme caracole en tête des entreprises de la tech les plus rentables de Wall Street, observe Nicolas Chapuis dans sa chronique au « Monde ».",
+   "themes": [
+    "equities"
+   ],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 15
+  },
+  {
+   "id": "76b04a59f33d8441",
+   "title": "En Chine, l’effondrement du marché automobile déroute les experts",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/29/en-chine-l-effondrement-du-marche-automobile-deroute-les-experts_6826257_3234.html",
+   "source": "Le Monde – Économie",
+   "sources": [
+    "Le Monde – Économie"
+   ],
+   "published": "2026-12-29T14:00+00:00",
+   "summary": "Les ventes de véhicules sont au point mort dans le pays, notamment en raison de l’atonie de la consommation. Les constructeurs chinois misent tout sur les exportations qui, elles, explosent.",
+   "themes": [
+    "macro_inflation"
+   ],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 20
+  },
+  {
+   "id": "ddfe28b61184030d",
+   "title": "SK hynix prévoit d’apporter 10 milliards de dollars à un nouveau fonds consacré à l’IA",
+   "link": "https://www.agefi.fr/private-equity/actualites/sk-hynix-prevoit-dapporter-10-milliards-de-dollars-a-un-nouveau-fonds-consacre-a-lia",
+   "source": "L'Agefi",
+   "sources": [
+    "L'Agefi"
+   ],
+   "published": "2026-12-29T13:52+00:00",
+   "summary": "Le spécialiste sud-coréen n’a pour l’heure révélé ni le gestionnaire sélectionné, ni les cibles.",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "a8e819b7a8290bf4",
+   "title": "Liberty Global to sell stake in Belgian unit ahead of Ziggo listing",
+   "link": "https://www.ft.com/content/2fece22d-2002-4327-afda-dcd588b94f84",
+   "source": "Financial Times – Markets",
+   "sources": [
+    "Financial Times – Markets"
+   ],
+   "published": "2026-12-29T13:28+00:00",
+   "summary": "Telecoms group to sell majority stake in Wyre to French private equity firm Ardian for €711mn",
+   "themes": [
+    "banks",
+    "equities"
+   ],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 22
+  },
+  {
+   "id": "37d3cb5701d68a18",
+   "title": "Les tarifs des trains Intercités Paris-Clermont et Paris-Toulouse resteront gelés en 2027",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/29/les-tarifs-des-trains-intercites-paris-clermont-et-paris-toulouse-resteront-geles-en-2027_6826250_3234.html",
+   "source": "Le Monde – Économie",
+   "sources": [
+    "Le Monde – Économie"
+   ],
+   "published": "2026-12-29T12:01+00:00",
+   "summary": "Ces deux lignes, qui transportent 4 millions de personnes par an, continuent d’accumuler les incidents malgré les rénovations annoncées.",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "8171d6839f074bec",
+   "title": "BNP Paribas reprend deux places au classement européen des banques d’investissement",
+   "link": "https://www.agefi.fr/news/banque-assurance/bnp-paribas-reprend-deux-places-au-classement-europeen-des-banques-dinvestissement",
+   "source": "L'Agefi",
+   "sources": [
+    "L'Agefi"
+   ],
+   "published": "2026-12-29T11:36+00:00",
+   "summary": "Le palmarès mondial des plus grandes banques d’investissement reste largement dominé par les groupes américains JPMorgan, Goldman Sachs, Morgan Stanley, Bank of America ou encore Citi selon le classement préliminaire de Dealogic pour 2026.",
+   "themes": [
+    "banks"
+   ],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 15
+  },
+  {
+   "id": "0114335b9ffed3f7",
+   "title": "La Caisse des Dépôts et Bain Capital négocient pour déployer l’IA agentique sur le territoire français",
+   "link": "https://www.agefi.fr/investisseurs-institutionnels/actualites/la-caisse-des-depots-et-bain-capital-negocient-pour-deployer-lia-agentique-sur-le-territoire-francais",
+   "source": "L'Agefi",
+   "sources": [
+    "L'Agefi"
+   ],
+   "published": "2026-12-29T11:29+00:00",
+   "summary": "La Caisse des Dépôts a annoncé avoir conclu un accord exclusif avec Bain Capital Europe en vue d’une prise de participation dans un acteur français de l'édition de logiciels pour les secteurs public, parapublic et privé.",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "14bdcb6194ba5b3b",
+   "title": "US takes record share of private capital fundraising despite Trump turbulence",
+   "link": "https://www.ft.com/content/900ee9d3-0862-4a01-aced-cdbc61050030?syn-25a6b1a6=1",
+   "source": "Financial Times – Markets",
+   "sources": [
+    "Financial Times – Markets"
+   ],
+   "published": "2026-12-29T11:00+00:00",
+   "summary": "Funds based in the US received more than three-fifths of new cash allocated to private capital in 2026",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "4dbab14f93ac054a",
+   "title": "Brazil’s corporate defaults reach highest level in a decade",
+   "link": "https://www.ft.com/content/0b200d1e-268f-41bc-ac08-eb90c0356588?syn-25a6b1a6=1",
+   "source": "Financial Times – Global economy",
+   "sources": [
+    "Financial Times – Global economy"
+   ],
+   "published": "2026-12-29T11:00+00:00",
+   "summary": "Elevated interest rates put pressure on companies",
+   "themes": [
+    "central_banks"
+   ],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 40
+  },
+  {
+   "id": "f9966442fbe45a0f",
+   "title": "En Côte d’Ivoire, derrière le cacao labellisé, une grande confusion",
+   "link": "https://www.lemonde.fr/afrique/article/2026/12/29/en-cote-d-ivoire-derriere-le-cacao-labellise-une-grande-confusion_6826238_3212.html",
+   "source": "Le Monde – Économie",
+   "sources": [
+    "Le Monde – Économie"
+   ],
+   "published": "2026-12-29T10:41+00:00",
+   "summary": "Pour compenser la baisse du prix d’achat du cacao, des labels de certification versent des primes aux coopératives qui s’engagent à respecter un cahier des charges social et environnemental. Mais le bénéfice pour les producteurs reste à prouver, tout comme le respect des exigences des labels.",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "cdec9d480c9caae6",
+   "title": "SNCF : des retards de TGV vers le Sud-Est en raison de la panne d’un train entre Le Creusot et Mâcon",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/29/sncf-des-retards-de-tgv-vers-le-sud-est-en-raison-de-la-panne-d-un-train-entre-le-creusot-et-macon_6826237_3234.html",
+   "source": "Le Monde – Économie",
+   "sources": [
+    "Le Monde – Économie"
+   ],
+   "published": "2026-12-29T10:37+00:00",
+   "summary": "Un TGV Paris-Toulon est tombé en panne, lundi, et ses 500 passagers ont dû changer de train. Ils sont finalement arrivés à Toulon avec huit heures de retard.",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "3bca1092db2ecf26",
+   "title": "SFR, M6, réacteurs nucléaires : une fin d’année riche en projets XXL pour Bouygues",
+   "link": "https://www.agefi.fr/news/entreprises/sfr-m6-reacteurs-nucleaires-une-fin-dannee-riche-en-projets-xxl-pour-bouygues",
+   "source": "L'Agefi",
+   "sources": [
+    "L'Agefi"
+   ],
+   "published": "2026-12-29T10:29+00:00",
+   "summary": "Entre la fusion TF1-M6, le rachat de SFR et un méga-contrat avec EDF portant sur six EPR, l'année s'achève sous un feu d'artifice pour le conglomérat. Il mise sur la consolidation pour s'adapter à une conjoncture très mouvante.",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "5692ce6196c94957",
+   "title": "Assurevo dévoile une suite d’agents pour les courtiers et les conseillers patrimoniaux",
+   "link": "https://www.agefi.fr/patrimoine/tech-et-ia/assurevo-devoile-une-suite-dagents-pour-les-courtiers-et-les-conseillers-patrimoniaux",
+   "source": "L'Agefi",
+   "sources": [
+    "L'Agefi"
+   ],
+   "published": "2026-12-29T10:21+00:00",
+   "summary": "Ces nouvelles fonctionnalités à base d’intelligence artificielle seront disponibles dès le mois de janvier. Elles automatisent notamment la prospection.",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "9a2f0cfc99394120",
+   "title": "Vanguard nomme un responsable des affaires institutionnelles",
+   "link": "https://www.agefi.fr/asset-management/actualites/vanguard-nomme-un-responsable-des-affaires-institutionnelles",
+   "source": "L'Agefi",
+   "sources": [
+    "L'Agefi"
+   ],
+   "published": "2026-12-29T09:58+00:00",
+   "summary": "Vanguard vient de nommer John Galloway responsable des affaires institutionnelles (head of global corporate affairs). L’intéressé a rejoint la société de gestion américaine il y a presque dix ans et était dernièrement responsable de l’engagement et de la communication. Il avait auparavant occupé des postes au sein de l’administration américaine entre 2010 et 2016.",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "23603b2144534993",
+   "title": "FirstFT: A look at Cuban drones Trump claims threatened the US",
+   "link": "https://www.ft.com/content/1035e3b4-ccd9-4142-8207-c4dd5ef2b038?syn-25a6b1a6=1",
+   "source": "Financial Times – Global economy",
+   "sources": [
+    "Financial Times – Global economy"
+   ],
+   "published": "2026-12-29T09:57+00:00",
+   "summary": "Also in today’s newsletter: Shell’s court challenges",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "889263e63d9231f3",
+   "title": "Minutes of the Standards Advisory Panel - November 2026",
+   "link": "https://www.bankofengland.co.uk/minutes/2026/november/standards-advisory-panel-november-2026",
+   "source": "Bank of England",
+   "sources": [
+    "Bank of England"
+   ],
+   "published": "2026-12-29T09:52+00:00",
+   "summary": "The latest meeting of the Standards Advisory Panel (SAP)",
+   "themes": [],
+   "official": true,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 15
+  },
+  {
+   "id": "b1dcfd09464f7d61",
+   "title": "Des actions préventives permettent de lutter contre l’excès de confiance des investisseurs",
+   "link": "https://www.agefi.fr/news/economie-marches/des-actions-preventives-permettent-de-lutter-contre-lexces-de-confiance-des-investisseurs",
+   "source": "L'Agefi",
+   "sources": [
+    "L'Agefi"
+   ],
+   "published": "2026-12-29T09:51+00:00",
+   "summary": "Un défaut courant réside dans la tendance à surestimer les performances financières futures des entreprises.",
+   "themes": [
+    "vol_derivatives",
+    "credit_sovereign"
+   ],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 52
+  },
+  {
+   "id": "557e76b1abcdffb8",
+   "title": "Le conseil de la simplification pour les entreprises sera instauré en janvier, avec pour mission d’évaluer l’impact « technique, administratif ou financier » des futurs textes législatifs et réglementaires",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/29/le-conseil-de-la-simplification-pour-les-entreprises-sera-instaure-en-janvier-avec-pour-mission-d-evaluer-l-impact-technique-administratif-ou-financier-des-futurs-textes-reglementaires-et-lois_6826230_3234.html",
+   "source": "Le Monde – Économie",
+   "sources": [
+    "Le Monde – Économie"
+   ],
+   "published": "2026-12-29T09:16+00:00",
+   "summary": "L’ancienne ministre du commerce Véronique Louwagie (Les Républicains) présidera ce conseil, qui aura également comme membre le président du Medef, Patrick Martin.",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "f294e0bf1c7fad67",
+   "title": "Une année 2026 à l'épreuve de la géopolitique pour la finance durable",
+   "link": "https://www.agefi.fr/asset-management/actualites/une-annee-2026-a-lepreuve-de-la-geopolitique-pour-la-finance-durable",
+   "source": "L'Agefi",
+   "sources": [
+    "L'Agefi"
+   ],
+   "published": "2026-12-29T09:08+00:00",
+   "summary": "Retour sur cinq thématiques qui ont marqué l'année 2026 et dont les enjeux devraient continuer à façonner l'actualité de la finance durable en 2027.",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "11a289c6683a4236",
+   "title": "Les fonds maintiennent un rythme soutenu de LBO chez les CGP en 2026",
+   "link": "https://www.agefi.fr/patrimoine/actualites/les-fonds-maintiennent-un-rythme-soutenu-de-lbo-chez-les-cgp-en-2026",
+   "source": "L'Agefi",
+   "sources": [
+    "L'Agefi"
+   ],
+   "published": "2026-12-29T07:19+00:00",
+   "summary": "Les douze derniers mois ont vu se concrétiser trois opérations d'envergure : Cyrus/PAI Partners, Astoria/Carac et Rhétorès/IK Partners. Les plus petites structures, elles, continuent d'attirer les fonds d'investissement.",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "a3dd3ab4ae37bb01",
+   "title": "Analysts’ views: hopes high for better performance in 2027 after difficult year",
+   "link": "https://www.ft.com/content/35ce624b-428c-413a-aa9f-0bae178d050e",
+   "source": "Financial Times – Global economy",
+   "sources": [
+    "Financial Times – Global economy"
+   ],
+   "published": "2026-12-29T05:30+00:00",
+   "summary": "War in Iran hindered accurate forecasts for central bank rate paths",
+   "themes": [
+    "central_banks",
+    "banks"
+   ],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 47
+  },
+  {
+   "id": "77af2c0e8dc7c38d",
+   "title": "European IPOs buck global trend to shrink in 2026",
+   "link": "https://www.ft.com/content/5325fdfe-333f-47cc-89df-28e8b371a901?syn-25a6b1a6=1",
+   "source": "Financial Times – Markets",
+   "sources": [
+    "Financial Times – Markets"
+   ],
+   "published": "2026-12-29T05:00+00:00",
+   "summary": "Many candidates shifted plans due to volatile geopolitics and turmoil in key sectors such as software and defence",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "9d6120b175cf62bf",
+   "title": "10 ‘grey swans’ for markets in 2027",
+   "link": "https://www.ft.com/content/2ec0916f-3e6b-42b9-9f41-86987fb46fc2?syn-25a6b1a6=1",
+   "source": "Financial Times – Markets",
+   "sources": [
+    "Financial Times – Markets"
+   ],
+   "published": "2026-12-29T05:00+00:00",
+   "summary": "Some scenarios that might be underpriced by investors in the year ahead",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "0bc945617e13f2c3",
+   "title": "Tanker profits soar as freight rates hit records amid conflicts and droughts",
+   "link": "https://www.ft.com/content/72d3fbd6-3511-476d-9477-6d137de86b6b?syn-25a6b1a6=1",
+   "source": "Financial Times – Markets",
+   "sources": [
+    "Financial Times – Markets"
+   ],
+   "published": "2026-12-29T05:00+00:00",
+   "summary": "Industry players seeing historic levels of wealth generation as attacks on vessels and bad weather hit critical shipping routes",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "a65d5b489767f1ca",
+   "title": "Shell targeted in series of climate legal test cases",
+   "link": "https://www.ft.com/content/91002361-0c18-452a-bb6f-4acc71f083eb?syn-25a6b1a6=1",
+   "source": "Financial Times – Markets",
+   "sources": [
+    "Financial Times – Markets"
+   ],
+   "published": "2026-12-29T05:00+00:00",
+   "summary": "Oil and gas group has become ‘central character’ in litigation, say experts",
+   "themes": [
+    "fx_commodities"
+   ],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 20
+  },
+  {
+   "id": "5e2aa028220be3f0",
+   "title": "Eight charts that show where the world is heading",
+   "link": "https://www.ft.com/content/9e955f9b-6b0c-4aa0-9301-40aed1784490?syn-25a6b1a6=1",
+   "source": "Financial Times – Global economy",
+   "sources": [
+    "Financial Times – Global economy"
+   ],
+   "published": "2026-12-29T05:00+00:00",
+   "summary": "Will AI transform the economy? And what will happen to Manchester City?",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "f646ee6d6df28d03",
+   "title": "China has a trade advantage — but not because of subsidies",
+   "link": "https://www.ft.com/content/784413d1-e8fd-468d-b311-1e4c989b4384?syn-25a6b1a6=1",
+   "source": "Financial Times – Global economy",
+   "sources": [
+    "Financial Times – Global economy"
+   ],
+   "published": "2026-12-29T05:00+00:00",
+   "summary": "A system devoted to providing cheap labour, land and capital does not need preferential loans",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "606f2a424c697d73",
+   "title": "UK urged to stockpile critical minerals from old batteries",
+   "link": "https://www.ft.com/content/2b059305-76d0-4a0a-991a-94e54a2a46c1?syn-25a6b1a6=1",
+   "source": "Financial Times – Global economy",
+   "sources": [
+    "Financial Times – Global economy"
+   ],
+   "published": "2026-12-29T05:00+00:00",
+   "summary": "‘Black mass’ from discarded power sources contains metals such as lithium and cobalt and is essential to a range of industries",
+   "themes": [
+    "fx_commodities"
+   ],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 20
+  },
+  {
+   "id": "a6c5c613fa6500a4",
+   "title": "Chinese stock markets hit by ‘absolutely brutal’ tech sell-off in 2026",
+   "link": "https://www.ft.com/content/170875c3-557b-4b06-a8a9-0150c325d6c0?syn-25a6b1a6=1",
+   "source": "Financial Times – Markets",
+   "sources": [
+    "Financial Times – Markets"
+   ],
+   "published": "2026-12-29T01:00+00:00",
+   "summary": "CSI 300 index on track for its biggest annual slide since the pandemic",
+   "themes": [
+    "equities"
+   ],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 15
+  },
+  {
+   "id": "103f0ccc538bb7f7",
+   "title": "How an Aussie digger became a test case down under",
+   "link": "https://www.ft.com/content/9a76f9fb-48b5-483c-b9ee-180e1e4322c1?syn-25a6b1a6=1",
+   "source": "Financial Times – Markets",
+   "sources": [
+    "Financial Times – Markets"
+   ],
+   "published": "2026-12-29T00:01+00:00",
+   "summary": "A geopolitical wrangle over a rare earths miner might now be heading for a precedent-setting resolution",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "1859e8c0e5a88d55",
+   "title": "Les changes rejouent pour quelques dollars de moins",
+   "link": "https://www.agefi.fr/news/economie-marches/les-changes-rejouent-pour-quelques-dollars-de-moins",
+   "source": "L'Agefi",
+   "sources": [
+    "L'Agefi"
+   ],
+   "published": "2026-12-28T19:00+00:00",
+   "summary": "Porté par les attentes de taux liées à l’inflation, la résilience de l’économie américaine et les flux boursiers, le billet vert s’apprête à terminer 2026 sur une hausse de 8,5% face à un panier de devises. L’euro-dollar, qui perd 9% sur l’année, ne devrait plus tarder à toucher un point bas, avant un possible rebond quand les banques centrales assoupliront leur discours.",
+   "themes": [
+    "central_banks",
+    "fx_commodities",
+    "banks"
+   ],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 50
+  },
+  {
+   "id": "ec2decf18ed97666",
+   "title": "L’Europe domine le palmarès boursier",
+   "link": "https://www.agefi.fr/news/economie-marches/leurope-domine-le-palmares-boursier",
+   "source": "L'Agefi",
+   "sources": [
+    "L'Agefi"
+   ],
+   "published": "2026-12-28T16:48+00:00",
+   "summary": "Sept places boursières européennes figurent dans le Top 10 des meilleures performances sur les marchés actions en 2026, portées par les secteurs « value ». Les places asiatiques complètent le palmarès, portées par la tech, malgré la correction durant la deuxième partie de l’année.",
+   "themes": [
+    "equities"
+   ],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 15
+  },
+  {
+   "id": "3ca65cd5e1f18cf8",
+   "title": "Les droits fixes augmentent de 15 % pour les fonds étrangers commercialisés en France",
+   "link": "https://www.agefi.fr/asset-management/actualites/les-droits-fixes-augmentent-de-15-pour-les-fonds-etrangers-commercialises-en-france",
+   "source": "L'Agefi",
+   "sources": [
+    "L'Agefi"
+   ],
+   "published": "2026-12-28T15:26+00:00",
+   "summary": "Cette contribution est versée annuellement pour les produits nécessitant une autorisation de commercialisation sur le territoire français.",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "7ad057922ebfcfdf",
+   "title": "Thales profite de la menace cyber pour établir un nouveau record en Bourse",
+   "link": "https://www.agefi.fr/news/entreprises/thales-profite-de-la-menace-cyber-pour-etablir-un-nouveau-record-en-bourse",
+   "source": "L'Agefi",
+   "sources": [
+    "L'Agefi"
+   ],
+   "published": "2026-12-28T15:10+00:00",
+   "summary": "Les besoins de protection face à l’augmentation des risques liés à la cybersécurité vont porter la demande pour les produits du groupe français qui bénéficie par ailleurs du rebond boursier du secteur de la défense.",
+   "themes": [
+    "equities"
+   ],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 15
+  },
+  {
+   "id": "58642f551fb3b0ab",
+   "title": "Les taux bas inquiètent Pékin",
+   "link": "https://www.agefi.fr/news/economie-marches/les-taux-bas-inquietent-pekin",
+   "source": "L'Agefi",
+   "sources": [
+    "L'Agefi"
+   ],
+   "published": "2026-12-28T14:43+00:00",
+   "summary": "La banque centrale chinoise a confirmé son biais modérément accommodant lors de sa réunion trimestrielle mais a surtout alerté sur le niveau bas des taux. Le rendement à 10 ans des emprunts chinois a atteint 1,5% et pourrait continuer de baisser compte tenu de la situation économique.",
+   "themes": [
+    "central_banks",
+    "credit_sovereign",
+    "banks"
+   ],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 52
+  },
+  {
+   "id": "12e4e6becec91802",
+   "title": "Le déblocage anticipé du PER pour les parents d'enfants handicapés entre en vigueur",
+   "link": "https://www.agefi.fr/patrimoine/juridique/le-deblocage-anticipe-du-per-pour-les-parents-denfants-handicapes-entre-en-vigueur",
+   "source": "L'Agefi",
+   "sources": [
+    "L'Agefi"
+   ],
+   "published": "2026-12-28T14:31+00:00",
+   "summary": "Cette faculté de retrait anticipé complète les six causes de déblocage déjà prévues par la loi.",
+   "themes": [],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 5
+  },
+  {
+   "id": "11836f09bdf5495e",
+   "title": "La Banque des Territoires cède le Centre de conservation et de ressources du Mucem",
+   "link": "https://www.agefi.fr/investisseurs-institutionnels/actualites/la-banque-des-territoires-cede-le-centre-de-conservation-et-de-ressources-du-mucem",
+   "source": "L'Agefi",
+   "sources": [
+    "L'Agefi"
+   ],
+   "published": "2026-12-28T13:53+00:00",
+   "summary": "L'entité appartenant au groupe de la Caisse des dépôts a vendu la société titulaire du contrat de partenariat public-privé (PPP) du Centre de conservation et de ressources (CCR) du Mucem, l’emblématique musée de Marseille.",
+   "themes": [
+    "banks"
+   ],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 15
+  },
+  {
+   "id": "cdd491282654a78c",
+   "title": "Bitget fait table rase du passé",
+   "link": "https://www.agefi.fr/news/tech-finance/bitget-fait-table-rase-du-passe",
+   "source": "L'Agefi",
+   "sources": [
+    "L'Agefi"
+   ],
+   "published": "2026-12-28T13:49+00:00",
+   "summary": "L'acteur crypto a figuré sur la liste noire de l'AMF de novembre 2023 à juillet 2026, faute d'enregistrement PSAN. Il a obtenu son agrément MiCA en Autriche le 21 décembre et doit maintenant convaincre ses clients de revenir.",
+   "themes": [
+    "regulation"
+   ],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 20
+  },
   {
    "id": "d08b386dcad29773",
    "title": "La vente d’actifs de Heron Therapeutics à CorMedix progresse après l’expiration du délai HSR",
@@ -612,6 +2326,24 @@
    "official": false,
    "first_seen": "2026-12-28T13:19+00:00",
    "score": 50
+  },
+  {
+   "id": "9d77408424100bcf",
+   "title": "OpenAI’s rocky road to IPO",
+   "link": "https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a?syn-25a6b1a6=1",
+   "source": "Financial Times – Markets",
+   "sources": [
+    "Financial Times – Markets"
+   ],
+   "published": "2026-12-28T05:00+00:00",
+   "summary": "ChatGPT maker must increase revenue substantially to justify what could be a trillion-dollar-plus valuation, its investors say",
+   "themes": [
+    "equities",
+    "fx_commodities"
+   ],
+   "official": false,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 27
   },
   {
    "id": "6a2eb1358b83b338",
@@ -2940,6 +4672,7 @@
    "link": "https://www.lemonde.fr/economie/article/2026/12/23/la-garantie-emeutes-un-nouveau-dispositif-d-indemnisation-abonde-par-les-assureurs-entrera-en-vigueur-le-1-janvier-2027_6824883_3234.html",
    "source": "Le Monde – Économie",
    "sources": [
+    "L'Agefi",
     "Le Monde – Économie"
    ],
    "published": "2026-12-23T14:51+00:00",
@@ -2949,7 +4682,7 @@
    ],
    "official": false,
    "first_seen": "2026-12-24T11:39+00:00",
-   "score": 15
+   "score": 30
   },
   {
    "id": "6095972c7b46f77b",
@@ -7494,6 +9227,23 @@
    "official": false,
    "first_seen": "2026-12-19T10:13+00:00",
    "score": 5
+  },
+  {
+   "id": "69c4640e8d55300f",
+   "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+   "link": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+   "source": "BCE",
+   "sources": [
+    "BCE"
+   ],
+   "published": "2026-12-18T14:00+00:00",
+   "summary": "",
+   "themes": [
+    "central_banks"
+   ],
+   "official": true,
+   "first_seen": "2026-12-30T12:03+00:00",
+   "score": 50
   },
   {
    "id": "5037b89b70957363",
@@ -33303,1450 +35053,6 @@
    "official": false,
    "first_seen": "2026-11-30T15:47+00:00",
    "score": 27
-  },
-  {
-   "id": "38a15b711c3f84c0",
-   "title": "The next phase of the bull market is about to begin. Here’s what to buy, according to Morgan Stanley’s Mike Wilson.",
-   "link": "https://www.marketwatch.com/story/the-next-phase-of-the-bull-market-is-about-to-begin-heres-what-to-buy-according-to-morgan-stanleys-mike-wilson-59e032ac?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "sources": [
-    "MarketWatch"
-   ],
-   "published": "2026-11-30T11:51+00:00",
-   "summary": "A team at the investment bank recommends increasing exposure to quality cyclical stocks and selectively buying beneficiaries of artificial-intelligence capital expenditure.",
-   "themes": [
-    "banks",
-    "equities"
-   ],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 22
-  },
-  {
-   "id": "1feabd0ea39173f7",
-   "title": "Keensight Capital prend une participation majoritaire dans Pearl Group",
-   "link": "https://www.agefi.fr/private-equity/actualites/keensight-capital-prend-une-participation-majoritaire-dans-pearl-group",
-   "source": "L'Agefi",
-   "sources": [
-    "L'Agefi"
-   ],
-   "published": "2026-11-30T11:47+00:00",
-   "summary": "Le fonds français entre au capital du spécialiste norvégien des services SAP avec l’objectif de l’accompagner dans une nouvelle phase de croissance, portée par l'intelligence artificielle et les acquisitions. L'opération doit être finalisée en janvier 2027.",
-   "themes": [
-    "macro_inflation"
-   ],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 20
-  },
-  {
-   "id": "4b05c9638b73557e",
-   "title": "FirstFT: Sánchez ousted as Spain swings to the right",
-   "link": "https://www.ft.com/content/ab1b019d-3fd2-4e06-a62d-b6dd5959c8ae?syn-25a6b1a6=1",
-   "source": "Financial Times – Global economy",
-   "sources": [
-    "Financial Times – Global economy"
-   ],
-   "published": "2026-11-30T11:22+00:00",
-   "summary": "Also in today’s newsletter: equity markets set to end bruising month with gains and Democrats target tax loophole beloved by tech billionaires",
-   "themes": [
-    "equities"
-   ],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 15
-  },
-  {
-   "id": "94e14cfced501db3",
-   "title": "Ardian revend Sintetica au groupe indien Zydus",
-   "link": "https://www.agefi.fr/private-equity/actualites/ardian-revend-sintetica-au-groupe-indien-zydus",
-   "source": "L'Agefi",
-   "sources": [
-    "L'Agefi"
-   ],
-   "published": "2026-11-30T11:17+00:00",
-   "summary": "Le spécialiste helvète des médicaments injectables hospitaliers change de mains pour une valeur d'entreprise de plus de 200 millions d'euros, soit environ 2,4 fois son chiffre d'affaires.",
-   "themes": [
-    "fx_commodities"
-   ],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 20
-  },
-  {
-   "id": "0b51a7493b634a5d",
-   "title": "L’inflation augmente en Italie mais rebaisse en Allemagne",
-   "link": "https://www.agefi.fr/news/economie-marches/linflation-chauffe-pour-le-deuxieme-mois-de-suite-en-italie",
-   "source": "L'Agefi",
-   "sources": [
-    "L'Agefi"
-   ],
-   "published": "2026-11-30T11:14+00:00",
-   "summary": "L’indice des prix à la consommation CPI a encore atteint 5,5% sur un an en novembre en Italie, comme en octobre, mais a diminué en Allemagne, de 2,8% à 2,6% sur un an. Eurostat publiera mardi les chiffres préliminaires pour toute la zone euro.",
-   "themes": [
-    "macro_inflation"
-   ],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 20
-  },
-  {
-   "id": "69a506606787d179",
-   "title": "Avec une nouvelle usine de pompes à chaleur en France, Atlantic mise sur la « tendance de fond » de l’électrification",
-   "link": "https://www.lemonde.fr/economie/article/2026/11/30/avec-une-nouvelle-usine-de-pompes-a-chaleur-en-france-atlantic-mise-sur-la-tendance-de-fond-de-l-electrification_6816620_3234.html",
-   "source": "Le Monde – Économie",
-   "sources": [
-    "Le Monde – Économie"
-   ],
-   "published": "2026-11-30T10:33+00:00",
-   "summary": "Le groupe français inaugure un nouveau site de production en Saône-et-Loire pour répondre à la demande croissante de pompes à chaleur air-eau.",
-   "themes": [],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 5
-  },
-  {
-   "id": "ba435ed71a19432a",
-   "title": "My husband, 60, maintains his dad’s house. His sister lives there for free. Can we evict her when their father dies?",
-   "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "sources": [
-    "MarketWatch"
-   ],
-   "published": "2026-11-30T10:15+00:00",
-   "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
-   "themes": [],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 5
-  },
-  {
-   "id": "51479747984e8547",
-   "title": "Rachat de Parfums de Marly par Puig : « Les fragrances de niche continuent de séduire aussi bien les consommateurs que les géants de l’industrie »",
-   "link": "https://www.lemonde.fr/economie/article/2026/11/30/rachat-de-parfums-de-marly-par-puig-les-fragrances-de-niche-continuent-de-seduire-aussi-bien-les-consommateurs-que-les-geants-de-l-industrie_6816619_3234.html",
-   "source": "Le Monde – Économie",
-   "sources": [
-    "Le Monde – Économie"
-   ],
-   "published": "2026-11-30T10:15+00:00",
-   "summary": "Le Français Julien Sprecher cède 75 % de sa holding Artessence au géant de la beauté haut de gamme espagnol. Un secteur en pleine croissance alors qu’aux Etats-Unis, principal débouché mondial, les parfums de niche représentent désormais 20 % des ventes de parfumerie, relève Isabelle Chaperon, chroniqueuse au service Economie du « Monde ».",
-   "themes": [
-    "macro_inflation"
-   ],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 20
-  },
-  {
-   "id": "162e64cc7dacb0ad",
-   "title": "« Chez Accor, les excès de pouvoir ont changé de nature, mais pas de visage »",
-   "link": "https://www.lemonde.fr/idees/article/2026/11/30/chez-accor-les-exces-de-pouvoir-ont-change-de-nature-mais-pas-de-visage_6816618_3232.html",
-   "source": "Le Monde – Économie",
-   "sources": [
-    "Le Monde – Économie"
-   ],
-   "published": "2026-11-30T10:12+00:00",
-   "summary": "Le premier actionnaire du groupe hôtelier, le fonds Parvus, tente de déloger Sébastien Bazin de la direction du groupe. La méthode ne devrait pas dépayser le patron : c’est celle qu’il a lui-même utilisée pour devenir PDG, décrypte dans sa chronique Stéphane Lauer, éditorialiste au « Monde ».",
-   "themes": [
-    "fx_commodities"
-   ],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 20
-  },
-  {
-   "id": "685c5c8a6e6ea5c1",
-   "title": "Scottish Mortgage warns of ‘fraudulent’ liquidation notice",
-   "link": "https://www.ft.com/content/4e7885bb-3076-4d5c-b822-a2306ccab97c?syn-25a6b1a6=1",
-   "source": "Financial Times – Markets",
-   "sources": [
-    "Financial Times – Markets"
-   ],
-   "published": "2026-11-30T10:02+00:00",
-   "summary": "UK’s largest investment trust targeted by false claims online",
-   "themes": [],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 5
-  },
-  {
-   "id": "e3a7d5c4f076dbdf",
-   "title": "Miley Cyrus got married in Frank Sinatra’s former Palm Springs home, and it’s a vacation rental",
-   "link": "https://www.marketwatch.com/story/miley-cyrus-got-married-in-frank-sinatras-former-palm-springs-home-and-its-a-vacation-rental-6874b413?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "sources": [
-    "MarketWatch"
-   ],
-   "published": "2026-11-30T10:02+00:00",
-   "summary": "After a stunning wedding ceremony in Palm Springs, Calif., Miley Cyrus and Maxx Morando are part of the history of an iconic midcentury modern estate that formerly belonged to Frank Sinatra.",
-   "themes": [],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 5
-  },
-  {
-   "id": "e03957c12c67a6f2",
-   "title": "Steven Spielberg sells palatial L.A. ranch for $22.3 million—that’s $8 million below asking price",
-   "link": "https://www.marketwatch.com/story/steven-spielberg-sells-palatial-l-a-ranch-for-22-3-millionthats-8-million-below-asking-price-0fdef9ef?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "sources": [
-    "MarketWatch"
-   ],
-   "published": "2026-11-30T10:01+00:00",
-   "summary": "Filmmaker Steven Spielberg has sold the sprawling Los Angeles ranch where he housed his horses for $22.3 million—just two months after listing the palatial estate.",
-   "themes": [],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 5
-  },
-  {
-   "id": "2bbfa26bc9b5bd69",
-   "title": "Piero Cipollone: Interview with The Asian Banker",
-   "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
-   "source": "BCE",
-   "sources": [
-    "BCE"
-   ],
-   "published": "2026-11-30T10:00+00:00",
-   "summary": "",
-   "themes": [],
-   "official": true,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 15
-  },
-  {
-   "id": "f4f6e7e331b332d1",
-   "title": "ArcelorMittal cède le contrôle de sa filiale sud-africaine dans le cadre d'une nationalisation",
-   "link": "https://www.agefi.fr/news/entreprises/arcelormittal-cede-le-controle-de-sa-filiale-sud-africaine-dans-le-cadre-dune-nationalisation",
-   "source": "L'Agefi",
-   "sources": [
-    "L'Agefi"
-   ],
-   "published": "2026-11-30T09:47+00:00",
-   "summary": "Le producteur d'acier va vendre une partie de ses parts et ne conservera que 22% de sa filiale, ce qui lui permettra de réduire son endettement de 400 millions de dollars.",
-   "themes": [],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 5
-  },
-  {
-   "id": "983619e95d52a1e1",
-   "title": "DBV Technologies chute en Bourse après une décision décevante de l'Autorité sanitaire américaine",
-   "link": "https://www.agefi.fr/news/entreprises/dbv-technologies-chute-en-bourse-apres-une-decision-decevante-de-lautorite-sanitaire-americaine",
-   "source": "L'Agefi",
-   "sources": [
-    "L'Agefi"
-   ],
-   "published": "2026-11-30T09:32+00:00",
-   "summary": "La FDA n'a pas accordé d'examen prioritaire pour le patch de désensibilisation à l'arachide Viaskin Peanut chez les enfants âgés de 4 à 7 ans de la biotech. Cela va lui faire perdre plusieurs mois et risque de l'obliger à lever de nouveaux fonds.",
-   "themes": [
-    "equities"
-   ],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 15
-  },
-  {
-   "id": "f9b9a71647be1b0c",
-   "title": "Bank of England statement: Bank Sepah International Plc",
-   "link": "https://www.bankofengland.co.uk/news/2026/november/boe-statement-bank-sepah-international-plc",
-   "source": "Bank of England",
-   "sources": [
-    "Bank of England"
-   ],
-   "published": "2026-11-30T09:30+00:00",
-   "summary": "Statement from the Bank of England on Bank Sepah International Plc",
-   "themes": [
-    "central_banks",
-    "banks"
-   ],
-   "official": true,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 57
-  },
-  {
-   "id": "cd17169b3eb87bda",
-   "title": "Le protectionnisme américain rebat les cartes du marché des changes",
-   "link": "https://www.agefi.fr/cash-risk/actualites/le-protectionnisme-americain-rebat-les-cartes-du-marche-des-changes",
-   "source": "L'Agefi",
-   "sources": [
-    "L'Agefi"
-   ],
-   "published": "2026-11-30T09:05+00:00",
-   "summary": "Chaque semaine dans L'Agefi, retrouvez l'oeil de DeftHedge sur le marché des changes.",
-   "themes": [],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 5
-  },
-  {
-   "id": "8d25d32a9b09921c",
-   "title": "Christène Sabin, jeune pâtissière à Vierzon : « C’est dommage que les métiers manuels soient si mal reconnus »",
-   "link": "https://www.lemonde.fr/m-perso/article/2026/11/30/christene-sabin-jeune-patissiere-c-est-dommage-que-les-metiers-manuels-soient-si-mal-reconnus_6816612_4497916.html",
-   "source": "Le Monde – Économie",
-   "sources": [
-    "Le Monde – Économie"
-   ],
-   "published": "2026-11-30T09:00+00:00",
-   "summary": "« La France buissonnière ». A peine son apprentissage achevé, la jeune femme a racheté, a seulement 20 ans, la pâtisserie-chocolaterie où elle se formait. Entre influences guadeloupéennes et envie de bousculer les codes, la jeune artisane entend imprimer sa marque.",
-   "themes": [],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 5
-  },
-  {
-   "id": "d7fb959f2dbc7a49",
-   "title": "Fitch attribue la note «BBB-» à Stellantis, avec une perspective «négative»",
-   "link": "https://www.agefi.fr/cash-risk/actualites/fitch-attribue-la-note-bbb-a-stellantis-avec-une-perspective-negative",
-   "source": "L'Agefi",
-   "sources": [
-    "L'Agefi"
-   ],
-   "published": "2026-11-30T08:57+00:00",
-   "summary": "Cela traduit «les risques liés à la restructuration de l'outil de production et au renouvellement de la gamme de produits de Stellantis».",
-   "themes": [],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 5
-  },
-  {
-   "id": "6a61c84c33d9c54f",
-   "title": "Markets threaten to force hand of policymakers and companies",
-   "link": "https://www.ft.com/content/52b0e15e-e3ea-4dec-af53-b3cc84230340?syn-25a6b1a6=1",
-   "source": "Financial Times – Markets",
-   "sources": [
-    "Financial Times – Global economy",
-    "Financial Times – Markets"
-   ],
-   "published": "2026-11-30T08:30+00:00",
-   "summary": "The just ‘hold it together’ approach risks a disorderly reset in 2027",
-   "themes": [],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 20
-  },
-  {
-   "id": "511156931673ac85",
-   "title": "Elis veut racheter le spécialiste néerlandais des services textiles Blycolin",
-   "link": "https://www.agefi.fr/news/entreprises/elis-veut-racheter-le-specialiste-neerlandais-des-services-textiles-blycolin",
-   "source": "L'Agefi",
-   "sources": [
-    "L'Agefi"
-   ],
-   "published": "2026-11-30T08:28+00:00",
-   "summary": "Le groupe français compte finaliser la reprise de son concurrent d'ici fin mars prochain. Blycolin emploie près de 400 collaborateurs et dispose d'un réseau de dix blanchisseries.",
-   "themes": [],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 5
-  },
-  {
-   "id": "b6a09ca2f602459c",
-   "title": "Quand le sourire du dollar se crispe",
-   "link": "https://www.agefi.fr/news/economie-marches/quand-le-sourire-du-dollar-se-crispe",
-   "source": "L'Agefi",
-   "sources": [
-    "L'Agefi"
-   ],
-   "published": "2026-11-30T08:14+00:00",
-   "summary": "La matérialisation du sourire du dollar dépend en partie de l’équilibre entre deux forces opposées : les ventes de dollars liées au désengagement des investisseurs étrangers des actifs américains et la demande de dollars générée par les passifs en dollars des intermédiaires financiers non bancaires, analyse Michala Marcussen, Chef économiste du groupe Société Générale.",
-   "themes": [
-    "fx_commodities",
-    "banks"
-   ],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 27
-  },
-  {
-   "id": "594d00a05a9aeae9",
-   "title": "L’Union européenne dispose des instruments pour concilier échanges commerciaux et sécurité économique",
-   "link": "https://www.agefi.fr/news/economie-marches/lunion-europeenne-dispose-des-instruments-pour-concilier-echanges-commerciaux-et-securite-economique",
-   "source": "L'Agefi",
-   "sources": [
-    "L'Agefi"
-   ],
-   "published": "2026-11-30T08:12+00:00",
-   "summary": "Une étude de la Banque de France montre que l’UE a développé une doctrine de sécurité économique qui lui permet de cibler les transactions non conformes à ses intérêts, tout en préservant le libre-échange.",
-   "themes": [
-    "banks"
-   ],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 15
-  },
-  {
-   "id": "af7207861f0c5fef",
-   "title": "Présidentielle 2027 : le ministère du travail dénonce la réforme des retraites du RN, chiffres et scénario à l’appui",
-   "link": "https://www.lemonde.fr/politique/article/2026/11/30/presidentielle-2027-le-ministere-du-travail-denonce-la-reforme-des-retraites-du-rn-chiffres-et-scenario-a-l-appui_6816605_823448.html",
-   "source": "Le Monde – Économie",
-   "sources": [
-    "Le Monde – Économie"
-   ],
-   "published": "2026-11-30T07:47+00:00",
-   "summary": "Une note de 14 pages, que « Le Monde » a pu consulter, a été produite par l’entourage de Jean-Pierre Farandou pour cerner les conséquences des propositions de Marine Le Pen, la candidate du Rassemblement national. La réforme aboutirait à un déficit de 18,5 milliards d’euros net en 2032 et pénaliserait les plus précaires, aux carrières hachées.",
-   "themes": [
-    "macro_inflation"
-   ],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 20
-  },
-  {
-   "id": "20bded01aaabc53f",
-   "title": "Les grands groupes miniers, soumis à des risques inédits, privilégient la rentabilité aux nouveaux projets",
-   "link": "https://www.lemonde.fr/economie/article/2026/11/30/soumis-a-des-risques-inedits-les-grands-groupes-miniers-privilegient-la-rentabilite-aux-nouveaux-projets_6816604_3234.html",
-   "source": "Le Monde – Économie",
-   "sources": [
-    "Le Monde – Économie"
-   ],
-   "published": "2026-11-30T07:00+00:00",
-   "summary": "Le cabinet d’audit EY publie son rapport annuel « Top 10 des risques et opportunités du secteur minier ». Il en ressort la forte inquiétude des principales sociétés minières, qui cherchent à sécuriser la production de court terme plutôt qu’à investir sur l’avenir.",
-   "themes": [],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 5
-  },
-  {
-   "id": "f5ef006f919f124c",
-   "title": "En Espagne, la victoire du Parti populaire ouvre les portes du pouvoir à l’extrême droite",
-   "link": "https://www.agefi.fr/news/economie-marches/en-espagne-la-victoire-du-parti-populaire-ouvre-les-portes-du-pouvoir-a-lextreme-droite",
-   "source": "L'Agefi",
-   "sources": [
-    "L'Agefi"
-   ],
-   "published": "2026-11-30T06:45+00:00",
-   "summary": "La formation conservatrice espagnole, dirigée par Alberto Núñez Feijóo, arrive en tête des élections générales anticipées avec plus de 32,5% des suffrages. Pour accéder au pouvoir, elle devra compter sur le soutien de Vox, le parti d’extrême droite, qui a recueilli plus de 4,5 millions de voix.",
-   "themes": [],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 5
-  },
-  {
-   "id": "8b280ae365a0df48",
-   "title": "Whatever happened to the Japan repatriation trade?",
-   "link": "https://www.ft.com/content/1f7983b8-ed66-4c70-b7d6-4a8d521ebffc?syn-25a6b1a6=1",
-   "source": "Financial Times – Markets",
-   "sources": [
-    "Financial Times – Markets"
-   ],
-   "published": "2026-11-30T06:30+00:00",
-   "summary": "Still not happening",
-   "themes": [],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 5
-  },
-  {
-   "id": "00e1bf24a985fe30",
-   "title": "La Corée du Sud veut renforcer son fonds de stabilisation boursière",
-   "link": "https://www.agefi.fr/asset-management/actualites/la-coree-du-sud-veut-renforcer-son-fonds-de-stabilisation-boursiere",
-   "source": "L'Agefi",
-   "sources": [
-    "L'Agefi"
-   ],
-   "published": "2026-11-30T06:26+00:00",
-   "summary": "Les établissements financiers sud-coréens vont lancer une levée de capitaux pour renforcer le fonds de stabilisation boursière, a annoncé la Commission des services financiers, citée par Reuters. Le gouvernement avait indiqué une semaine plus tôt qu’il était prêt à mobiliser les fonds de stabilisation si les conditions de marché continuaient de se dégrader.",
-   "themes": [],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 5
-  },
-  {
-   "id": "fd4280452179bcc6",
-   "title": "Les Américains se ruent sur les actions, même en pleine débâcle de l'IA",
-   "link": "https://www.agefi.fr/asset-management/actualites/les-americains-se-ruent-sur-les-actions-meme-en-pleine-debacle-de-lia",
-   "source": "L'Agefi",
-   "sources": [
-    "L'Agefi"
-   ],
-   "published": "2026-11-30T06:25+00:00",
-   "summary": "Un torrent d’argent s’est déversé dans les ETF et les fonds exposés aux actions américaines aux Etats-Unis, à un rythme presque sans précédent dans l’histoire récente, écrit le Wall Street Journal. Ces fonds ont attiré plus de 450 milliards de dollars de capitaux frais cette année, en passe d'établir un record, selon les données d’EPFR analysées par Deutsche Bank.",
-   "themes": [
-    "equities",
-    "banks"
-   ],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 22
-  },
-  {
-   "id": "024b47cebb9852a9",
-   "title": "Singapour va sélectionner les gérants d'une épargne retraite en gestion pilotée",
-   "link": "https://www.agefi.fr/investisseurs-institutionnels/appels-offres/singapour-va-selectionner-les-gerants-dune-epargne-retraite-en-gestion-pilotee",
-   "source": "L'Agefi",
-   "sources": [
-    "L'Agefi"
-   ],
-   "published": "2026-11-30T06:24+00:00",
-   "summary": "Le Central Provident Fund Board retiendra en 2027 deux à trois fournisseurs pour son futur dispositif d'épargne retraite facultatif, dont le lancement est prévu en 2028.",
-   "themes": [],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 5
-  },
-  {
-   "id": "f3a0aa16efbc1ab5",
-   "title": "L'industrie des fonds de pension australiens doit poursuivre ses réformes réglementaires",
-   "link": "https://www.agefi.fr/investisseurs-institutionnels/actualites/lindustrie-des-fonds-de-pension-australiens-doit-poursuivre-ses-reformes-reglementaires",
-   "source": "L'Agefi",
-   "sources": [
-    "L'Agefi"
-   ],
-   "published": "2026-11-30T06:22+00:00",
-   "summary": "Le Fonds monétaire international (FMI) vient de publier une note technique évaluant les risques du secteur des fonds de pension australiens et l’efficacité de son cadre de surveillance.",
-   "themes": [],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 5
-  },
-  {
-   "id": "9b4ceb2ceebfb8e9",
-   "title": "Amundi accélère le développement de son offre d'ETF en marque blanche",
-   "link": "https://www.agefi.fr/etf/amundi-accelere-le-developpement-de-son-offre-detf-en-marque-blanche",
-   "source": "L'Agefi",
-   "sources": [
-    "L'Agefi"
-   ],
-   "published": "2026-11-30T06:13+00:00",
-   "summary": "Un an après le lancement de son offre «ETF-as-a-service» , le gestionnaire d’actifs du groupe Crédit Agricole enchaîne les annonces de partenariats. Lors de l’ETF Day organisé par L’Agefi, la société de gestion est revenue sur cette activité, développée notamment auprès des acteurs allemands.",
-   "themes": [
-    "credit_sovereign",
-    "banks"
-   ],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 32
-  },
-  {
-   "id": "9a3f5da9a6f90df2",
-   "title": "Congratulations to Citi for winning ‘QIS house of the year’",
-   "link": "https://www.ft.com/content/5fe0d34b-79b1-4e18-9055-da14b41c266f",
-   "source": "Financial Times – Markets",
-   "sources": [
-    "Financial Times – Markets"
-   ],
-   "published": "2026-11-30T06:00+00:00",
-   "summary": "We’re not saying it’s an omen of the apocalypse, but . . .",
-   "themes": [],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 5
-  },
-  {
-   "id": "971f338826df5be7",
-   "title": "Private equity industry ‘grew too fast’ on low rates, says GTCR’s Roche",
-   "link": "https://www.ft.com/content/eda79566-017a-479b-aef5-e9c60104d05e?syn-25a6b1a6=1",
-   "source": "Financial Times – Markets",
-   "sources": [
-    "Financial Times – Markets"
-   ],
-   "published": "2026-11-30T05:00+00:00",
-   "summary": "Chief of Chicago firm says buyout opportunities have returned as deal prices fall",
-   "themes": [
-    "banks",
-    "equities"
-   ],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 22
-  },
-  {
-   "id": "e2e73c3f70cccc44",
-   "title": "UK’s Ministry of Defence agrees £500mn private capital deal with Bridgepoint",
-   "link": "https://www.ft.com/content/3c3a81b9-26a7-4e47-9ada-6cf9ef40fae3?syn-25a6b1a6=1",
-   "source": "Financial Times – Markets",
-   "sources": [
-    "Financial Times – Markets"
-   ],
-   "published": "2026-11-30T05:00+00:00",
-   "summary": "Partnership to invest in British military, security and dual-use businesses",
-   "themes": [],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 5
-  },
-  {
-   "id": "7ee7bc4ce49a215e",
-   "title": "European petrol prices near Iran war lows as refineries crank up production",
-   "link": "https://www.ft.com/content/4e71f1d6-d71d-4aeb-857b-d6c08861eec1?syn-25a6b1a6=1",
-   "source": "Financial Times – Markets",
-   "sources": [
-    "Financial Times – Markets"
-   ],
-   "published": "2026-11-30T05:00+00:00",
-   "summary": "Refiners are now well stocked with crude, while overall margins remain attractive",
-   "themes": [
-    "fx_commodities"
-   ],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 20
-  },
-  {
-   "id": "80149e6b2a52254b",
-   "title": "America’s retirees are more vulnerable than they might think",
-   "link": "https://www.ft.com/content/efac7d69-5804-409b-9ab7-a5eaefbfebca?syn-25a6b1a6=1",
-   "source": "Financial Times – Markets",
-   "sources": [
-    "Financial Times – Markets"
-   ],
-   "published": "2026-11-30T05:00+00:00",
-   "summary": "People are more dependent on equity wealth than ever at a time when big market downturns could derail pension expectations",
-   "themes": [
-    "equities"
-   ],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 15
-  },
-  {
-   "id": "fd97b74110f2295b",
-   "title": "Gold industry calls for crackdown on $90bn illicit trade",
-   "link": "https://www.ft.com/content/3acfa994-06b6-48e8-89c1-d8986c321ed0?syn-25a6b1a6=1",
-   "source": "Financial Times – Markets",
-   "sources": [
-    "Financial Times – Global economy",
-    "Financial Times – Markets"
-   ],
-   "published": "2026-11-30T05:00+00:00",
-   "summary": "Letter complains of money laundering, sanctions evasion, financing of conflicts and fraud",
-   "themes": [
-    "fx_commodities",
-    "regulation"
-   ],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 45
-  },
-  {
-   "id": "cbdb3d49884c9bc5",
-   "title": "Energy sector confronts $675bn bill for ‘just in case’ system to reduce disruption",
-   "link": "https://www.ft.com/content/7629f8ea-daa6-4e9d-a91a-4f48b1e1235f?syn-25a6b1a6=1",
-   "source": "Financial Times – Markets",
-   "sources": [
-    "Financial Times – Markets"
-   ],
-   "published": "2026-11-30T05:00+00:00",
-   "summary": "Investment in pipelines, emergency reserves and shipping fleets needed to guard against disruption",
-   "themes": [],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 5
-  },
-  {
-   "id": "57154473ac703ac4",
-   "title": "‘We drilled all the easy wells’: Is America’s fracking boom over?",
-   "link": "https://www.ft.com/content/68be9c58-2789-4f90-aecc-6ff3f2374353?syn-25a6b1a6=1",
-   "source": "Financial Times – Markets",
-   "sources": [
-    "Financial Times – Markets"
-   ],
-   "published": "2026-11-30T05:00+00:00",
-   "summary": "Oil groups cut investment as Permian Basin output expected to peak in 2033",
-   "themes": [
-    "fx_commodities"
-   ],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 20
-  },
-  {
-   "id": "0069f121d5ae8bbe",
-   "title": "Panama aligns with Saudi Arabia and US to hold out on global shipping carbon tax",
-   "link": "https://www.ft.com/content/e92c46ab-fd2d-4cdf-b098-26958e0457d8?syn-25a6b1a6=1",
-   "source": "Financial Times – Global economy",
-   "sources": [
-    "Financial Times – Global economy"
-   ],
-   "published": "2026-11-30T05:00+00:00",
-   "summary": "One of the biggest industry players resists ‘disproportionate costs’ despite being vocal on climate change",
-   "themes": [
-    "fx_commodities"
-   ],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 20
-  },
-  {
-   "id": "e43aac3d71cd7a0f",
-   "title": "Nearly half of BoE policymakers to leave within a week next year",
-   "link": "https://www.ft.com/content/2a9b2a1e-f109-4672-befe-0c26fc05d120?syn-25a6b1a6=1",
-   "source": "Financial Times – Global economy",
-   "sources": [
-    "Financial Times – Global economy"
-   ],
-   "published": "2026-11-30T05:00+00:00",
-   "summary": "Alan Taylor will not seek a second term, central bank says, meaning four of its nine members will change in 2027",
-   "themes": [
-    "central_banks",
-    "fx_commodities",
-    "banks"
-   ],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 50
-  },
-  {
-   "id": "a714e138f85dc8ad",
-   "title": "Warsh needs to end the ‘Fed put’",
-   "link": "https://www.ft.com/content/5507b51f-d06e-4eb3-b618-df5e28fbc10f?syn-25a6b1a6=1",
-   "source": "Financial Times – Global economy",
-   "sources": [
-    "Financial Times – Global economy"
-   ],
-   "published": "2026-11-30T05:00+00:00",
-   "summary": "And stop the central bank’s habit of favouring Wall Street over Main Street",
-   "themes": [
-    "central_banks",
-    "banks",
-    "equities"
-   ],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 47
-  },
-  {
-   "id": "a3a3afb383f414a8",
-   "title": "IA : l’essor exponentiel des data centers en Ile-de-France devient un enjeu énergétique et environnemental majeur",
-   "link": "https://www.lemonde.fr/economie/article/2026/11/30/ia-comment-l-essor-exponentiel-des-data-centers-en-ile-de-france-devient-un-enjeu-energetique-et-environnemental-majeur_6816599_3234.html",
-   "source": "Le Monde – Économie",
-   "sources": [
-    "Le Monde – Économie"
-   ],
-   "published": "2026-11-30T05:00+00:00",
-   "summary": "L’Institut Paris Région, l’agence d’urbanisme financée par le conseil régional, alerte sur les multiples défis liés aux centres de données pour l’intelligence artificielle, dont la puissance électrique pourrait être presque multipliée par six d’ici à 2035 sur le territoire francilien.",
-   "themes": [],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 5
-  },
-  {
-   "id": "7f2c8d1d7dd49e62",
-   "title": "Immobilier : comment vendre un bien démembré",
-   "link": "https://www.lemonde.fr/argent/article/2026/11/30/comment-vendre-un-bien-immobilier-demembre_6816597_1657007.html",
-   "source": "Le Monde – Économie",
-   "sources": [
-    "Le Monde – Économie"
-   ],
-   "published": "2026-11-30T05:00+00:00",
-   "summary": "Le partage de la pleine propriété permet de conserver l’usufruit d’un bien jusqu’à son décès mais peut complexifier la succession.",
-   "themes": [],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 5
-  },
-  {
-   "id": "c0ae37c49e266f33",
-   "title": "Les négociations commerciales sur les prix alimentaires s’ouvrent en pleines crises du pouvoir d’achat et du monde agricole",
-   "link": "https://www.lemonde.fr/economie/article/2026/11/30/les-negociations-commerciales-sur-les-prix-alimentaires-s-ouvrent-en-pleines-crises-du-pouvoir-d-achat-et-du-monde-agricole_6816588_3234.html",
-   "source": "Le Monde – Économie",
-   "sources": [
-    "Le Monde – Économie"
-   ],
-   "published": "2026-11-30T04:30+00:00",
-   "summary": "Les négociations annuelles entre les industriels de l’agroalimentaire et les distributeurs, qui démarrent mardi pour s’achever fin février 2027, s’annoncent une nouvelle fois tendues. Elles vont se traduire par une hausse des prix à partir du 1ᵉʳ mars 2027.",
-   "themes": [],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 5
-  },
-  {
-   "id": "decb306e6ff12be8",
-   "title": "Les défis opérationnels et financiers s’amoncellent dans le secteur minier",
-   "link": "https://www.agefi.fr/news/entreprises/les-defis-operationnels-et-financiers-samoncellent-dans-le-secteur-minier",
-   "source": "L'Agefi",
-   "sources": [
-    "L'Agefi"
-   ],
-   "published": "2026-11-30T00:00+00:00",
-   "summary": "L’épuisement des réserves réduit la marge de manœuvre des intervenants en cas de perturbation de leur production, selon le dernier rapport d'EY.",
-   "themes": [],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 5
-  },
-  {
-   "id": "605875e132a10e8c",
-   "title": "Bruxelles repousse la mise à jour de ses règles sur les véhicules hybrides rechargeables",
-   "link": "https://www.agefi.fr/news/entreprises/bruxelles-repousse-la-mise-a-jour-de-ses-regles-sur-les-vehicules-hybrides-rechargeables",
-   "source": "L'Agefi",
-   "sources": [
-    "L'Agefi"
-   ],
-   "published": "2026-11-29T20:28+00:00",
-   "summary": "Le changement de la méthode de calcul des rejets de CO2, qui devait s’appliquer fin novembre, n’interviendra qu’en 2030.",
-   "themes": [],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 5
-  },
-  {
-   "id": "8d87e4485d16f436",
-   "title": "L’OPEP+, en proie à des divisions internes, reporte sa décision sur les quotas de production de pétrole",
-   "link": "https://www.lemonde.fr/economie/article/2026/11/29/l-opep-en-proie-a-des-divisions-internes-reporte-sa-decision-sur-les-quotas-de-production-de-petrole_6816382_3234.html",
-   "source": "Le Monde – Économie",
-   "sources": [
-    "Le Monde – Économie"
-   ],
-   "published": "2026-11-29T19:11+00:00",
-   "summary": "Réunis, dimanche, à Vienne, l’Arabie saoudite et ses partenaires de l’alliance pétrolière ont échoué à résoudre un débat épineux sur les capacités d’extraction de chacun des pays membres.",
-   "themes": [
-    "fx_commodities"
-   ],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 20
-  },
-  {
-   "id": "cb437f60a5e0ae62",
-   "title": "Canon français : Mathilde Panot, cheffe de file des députés LFI, prône l’interdiction de ces banquets, où ont lieu « des agressions » et « des insultes homophobes et racistes »",
-   "link": "https://www.lemonde.fr/societe/article/2026/11/29/canon-francais-mathilde-panot-cheffe-de-file-des-deputes-lfi-prone-l-interdiction-de-ces-banquets_6816379_3224.html",
-   "source": "Le Monde – Économie",
-   "sources": [
-    "Le Monde – Économie"
-   ],
-   "published": "2026-11-29T18:57+00:00",
-   "summary": "Interrogée par LCI sur ces banquets après des heurts à Biarritz, la députée « insoumise » a affirmé qu’à Caen, « mais dans d’autres villes aussi », des participants auraient, selon elle, commis « des agressions de passants » et proféré « des insultes homophobes et racistes ».",
-   "themes": [],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 5
-  },
-  {
-   "id": "0dde8908974e39df",
-   "title": "Nvidia’s governance back in spotlight as Huang heads to Washington",
-   "link": "https://www.ft.com/content/9d6d2dd9-6511-484e-bb15-528d65330d20?syn-25a6b1a6=1",
-   "source": "Financial Times – Global economy",
-   "sources": [
-    "Financial Times – Global economy"
-   ],
-   "published": "2026-11-29T18:15+00:00",
-   "summary": "Chipmaker’s CEO subject of Senate hearings, BBC boss questioned by MPs, US jobs update",
-   "themes": [],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 5
-  },
-  {
-   "id": "33c86389050aadcf",
-   "title": "US corn farmers’ push for ethanol ‘lifeline’ rankles oil refiners",
-   "link": "https://www.ft.com/content/1b1d3763-be97-4cd1-9766-53362d12d30c?syn-25a6b1a6=1",
-   "source": "Financial Times – Markets",
-   "sources": [
-    "Financial Times – Markets"
-   ],
-   "published": "2026-11-29T16:00+00:00",
-   "summary": "Growers urge Congress to approve year-round sales of E15 as producers struggle to cover farm input costs",
-   "themes": [
-    "fx_commodities"
-   ],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 20
-  },
-  {
-   "id": "c985b63675717304",
-   "title": "Margaret Atwood takes on trading titan in flap over ‘bird sushi’ radio tower",
-   "link": "https://www.ft.com/content/4b9127cc-6c87-433d-821e-54b307de681e?syn-25a6b1a6=1",
-   "source": "Financial Times – Markets",
-   "sources": [
-    "Financial Times – Markets"
-   ],
-   "published": "2026-11-29T15:52+00:00",
-   "summary": "Author says Donald Wilson’s plan to speed up data transmission threatens a key migratory habitat on Canadian island",
-   "themes": [],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 5
-  },
-  {
-   "id": "beaad7ceabfc3871",
-   "title": "Manifestation contre les violences faites aux femmes : le collectif Nous vivrons, qui combat l’antisémitisme, porte plainte contre le service d’ordre de la CGT",
-   "link": "https://www.lemonde.fr/societe/article/2026/11/29/manifestation-contre-les-violences-faites-aux-femmes-le-collectif-nous-vivrons-porte-plainte-contre-le-service-d-ordre-de-la-cgt_6816357_3224.html",
-   "source": "Le Monde – Économie",
-   "sources": [
-    "Le Monde – Économie"
-   ],
-   "published": "2026-11-29T15:46+00:00",
-   "summary": "Le syndicat, qui avait appelé à manifester, samedi, à Paris avec le collectif d’associations Grève féministe, s’est dit « scandalisé » de l’attitude de Nous vivrons, dont des membres ont voulu intégrer le cortège avant de le quitter après quelques tensions, entourés de forces de l’ordre.",
-   "themes": [],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 5
-  },
-  {
-   "id": "f41e121a25d737b3",
-   "title": "«Nous anticipons un ajustement mesuré de la politique monétaire de la Fed»",
-   "link": "https://www.agefi.fr/news/economie-marches/nous-anticipons-un-ajustement-mesure-de-la-politique-monetaire-de-la-fed",
-   "source": "L'Agefi",
-   "sources": [
-    "L'Agefi"
-   ],
-   "published": "2026-11-29T15:01+00:00",
-   "summary": "Jean-Francois Ouvrard, chef économiste adjoint Europe et Luca Salford, responsable des stratégies de taux européens, Morgan Stanley.",
-   "themes": [
-    "central_banks",
-    "banks"
-   ],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 47
-  },
-  {
-   "id": "a89b7e0fb761f7d7",
-   "title": "Mobilisation du 1ᵉʳ décembre : « pas d’impact » sur le trafic SNCF et RATP, assurent les deux transporteurs",
-   "link": "https://www.lemonde.fr/politique/article/2026/11/29/mobilisation-du-1-decembre-pas-d-impact-sur-le-trafic-sncf-et-ratp-assurent-les-deux-transporteurs_6816351_823448.html",
-   "source": "Le Monde – Économie",
-   "sources": [
-    "Le Monde – Économie"
-   ],
-   "published": "2026-11-29T14:50+00:00",
-   "summary": "Mardi, les 5,8 millions d’agents publics sont appelés à se mobiliser et à faire grève pour de meilleurs salaires ; Deux des principaux syndicats ont appelé le privé à les rejoindre.",
-   "themes": [
-    "macro_inflation"
-   ],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 20
-  },
-  {
-   "id": "318419487d82d7c7",
-   "title": "My friends play ‘credit-card roulette’ to see who pays for dinner — but one ‘winner’ still Venmoed me afterward. Should I say something?",
-   "link": "https://www.marketwatch.com/story/my-friends-play-credit-card-roulette-to-see-who-pays-for-dinner-but-one-winner-still-venmoed-me-afterward-should-i-say-something-0a657eee?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "sources": [
-    "MarketWatch"
-   ],
-   "published": "2026-11-29T13:34+00:00",
-   "summary": "‘I was stunned! I’ve lost my fair share, and won my fair share, and truly believe it all evens out over time.’",
-   "themes": [
-    "credit_sovereign"
-   ],
-   "official": false,
-   "first_seen": "2026-11-29T13:56+00:00",
-   "score": 25
-  },
-  {
-   "id": "7530c860cd4a8589",
-   "title": "Louis Vuitton s’apprête à remplacer son directeur en Chine",
-   "link": "https://fr.investing.com/news/company-news/louis-vuitton-sapprete-a-remplacer-son-directeur-en-chine-3715061",
-   "source": "Investing.com France",
-   "sources": [
-    "Investing.com France"
-   ],
-   "published": "2026-11-29T13:32+00:00",
-   "summary": "",
-   "themes": [],
-   "official": false,
-   "first_seen": "2026-11-29T13:56+00:00",
-   "score": 5
-  },
-  {
-   "id": "0be32555a846942b",
-   "title": "La filiale de GE HealthCare soumet deux nouveaux outils d’IA pour IRM cérébrale à la FDA",
-   "link": "https://fr.investing.com/news/company-news/la-filiale-de-ge-healthcare-soumet-deux-nouveaux-outils-dia-pour-irm-cerebrale-a-la-fda-93CH-3715059",
-   "source": "Investing.com France",
-   "sources": [
-    "Investing.com France"
-   ],
-   "published": "2026-11-29T13:05+00:00",
-   "summary": "",
-   "themes": [],
-   "official": false,
-   "first_seen": "2026-11-29T13:56+00:00",
-   "score": 5
-  },
-  {
-   "id": "9bb079aa5385ed29",
-   "title": "Le monde agricole cherche à peser dans les négociations entre distributeurs et industriels : « Nous voulons savoir qui nous ment le plus »",
-   "link": "https://www.lemonde.fr/economie/article/2026/11/29/le-monde-agricole-cherche-a-peser-dans-les-negociations-entre-distributeurs-et-industriels-nous-voulons-savoir-qui-nous-ment-le-plus_6816341_3234.html",
-   "source": "Le Monde – Économie",
-   "sources": [
-    "Le Monde – Économie"
-   ],
-   "published": "2026-11-29T13:00+00:00",
-   "summary": "A l’approche des négociations sur les prix des produits alimentaires dans la grande distribution, le secteur agricole craint une année 2027 très compliquée pour ses revenus. Les syndicats d’agriculteurs sont partagés sur les actions à mener.",
-   "themes": [
-    "equities"
-   ],
-   "official": false,
-   "first_seen": "2026-11-29T13:56+00:00",
-   "score": 15
-  },
-  {
-   "id": "7e6e670e28f8d432",
-   "title": "Europe needs to learn to choose greed over fear",
-   "link": "https://www.ft.com/content/99ba356f-6c2f-4459-bf63-a413af583214?syn-25a6b1a6=1",
-   "source": "Financial Times – Global economy",
-   "sources": [
-    "Financial Times – Global economy"
-   ],
-   "published": "2026-11-29T13:00+00:00",
-   "summary": "Both China and the US demonstrate how eminently possible it is to break new ground in industry and technology",
-   "themes": [],
-   "official": false,
-   "first_seen": "2026-11-30T15:47+00:00",
-   "score": 5
-  },
-  {
-   "id": "46414a47bf1f113c",
-   "title": "Les démocrates ciblent la faille fiscale des \"GRATs\" prisée par les milliardaires de la tech",
-   "link": "https://fr.investing.com/news/economy-news/les-democrates-ciblent-la-faille-fiscale-des--grats--prisee-par-les-milliardaires-de-la-tech-3715057",
-   "source": "Investing.com France",
-   "sources": [
-    "Investing.com France"
-   ],
-   "published": "2026-11-29T12:50+00:00",
-   "summary": "",
-   "themes": [],
-   "official": false,
-   "first_seen": "2026-11-29T13:56+00:00",
-   "score": 5
-  },
-  {
-   "id": "165274b9e7e5ef8c",
-   "title": "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
-   "link": "https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "sources": [
-    "MarketWatch"
-   ],
-   "published": "2026-11-29T12:26+00:00",
-   "summary": "A good quarter from Adobe and Salesforce could show investors that the tech sector is about more than just artificial intelligence, analyst says.",
-   "themes": [
-    "equities"
-   ],
-   "official": false,
-   "first_seen": "2026-11-29T13:56+00:00",
-   "score": 15
-  },
-  {
-   "id": "ae616a0ca6127854",
-   "title": "The new ECB team could quickly be tested",
-   "link": "https://www.ft.com/content/e65fbe02-e7ec-452b-b0b4-85ae60abd064?syn-25a6b1a6=1",
-   "source": "Financial Times – Global economy",
-   "sources": [
-    "Financial Times – Global economy"
-   ],
-   "published": "2026-11-29T12:11+00:00",
-   "summary": "Pablo Hernández de Cos and his colleagues have no time to be complacent",
-   "themes": [
-    "central_banks"
-   ],
-   "official": false,
-   "first_seen": "2026-11-29T13:56+00:00",
-   "score": 40
-  },
-  {
-   "id": "16352533dbae8352",
-   "title": "The trouble with net migration",
-   "link": "https://www.ft.com/content/c97c3995-0e48-4071-818b-6494d897018f?syn-25a6b1a6=1",
-   "source": "Financial Times – Global economy",
-   "sources": [
-    "Financial Times – Global economy"
-   ],
-   "published": "2026-11-29T12:00+00:00",
-   "summary": "Who comes and goes, and whether the country has the capacity to absorb them, matters more than any headline figure",
-   "themes": [],
-   "official": false,
-   "first_seen": "2026-11-29T13:56+00:00",
-   "score": 5
-  },
-  {
-   "id": "ce32c30bbf6c02c5",
-   "title": "Will US jobs data ease calls for higher interest rates?",
-   "link": "https://www.ft.com/content/567a3d79-2502-4cd3-8e28-5d57f2841261?syn-25a6b1a6=1",
-   "source": "Financial Times – Global economy",
-   "sources": [
-    "Financial Times – Global economy"
-   ],
-   "published": "2026-11-29T12:00+00:00",
-   "summary": "Market Questions is the FT’s guide to the week ahead",
-   "themes": [
-    "central_banks"
-   ],
-   "official": false,
-   "first_seen": "2026-11-29T13:56+00:00",
-   "score": 40
-  },
-  {
-   "id": "1f577442759278ff",
-   "title": "Tecnoglass a bondi de 65 % après le signal de Juste Valeur d’InvestingPro",
-   "link": "https://fr.investing.com/news/investment-ideas/tecnoglass-a-bondi-de-65--apres-le-signal-de-juste-valeur-dinvestingpro-93CH-3715055",
-   "source": "Investing.com France",
-   "sources": [
-    "Investing.com France"
-   ],
-   "published": "2026-11-29T11:12+00:00",
-   "summary": "",
-   "themes": [],
-   "official": false,
-   "first_seen": "2026-11-29T13:56+00:00",
-   "score": 5
-  },
-  {
-   "id": "de890a48f0a0fc89",
-   "title": "L’action SiTime a chuté de 48 % après un signal de surévaluation d’InvestingPro",
-   "link": "https://fr.investing.com/news/investment-ideas/laction-sitime-a-chute-de-48--apres-un-signal-de-surevaluation-dinvestingpro-93CH-3715054",
-   "source": "Investing.com France",
-   "sources": [
-    "Investing.com France"
-   ],
-   "published": "2026-11-29T11:04+00:00",
-   "summary": "",
-   "themes": [],
-   "official": false,
-   "first_seen": "2026-11-29T13:56+00:00",
-   "score": 5
-  },
-  {
-   "id": "d51423ea5145c176",
-   "title": "L’OPEC+ s’accorde en principe pour maintenir les quotas pétroliers au T1 2027",
-   "link": "https://fr.investing.com/news/economy-news/lopec-saccorde-en-principe-pour-maintenir-les-quotas-petroliers-au-t1-2027-3715052",
-   "source": "Investing.com France",
-   "sources": [
-    "Investing.com France"
-   ],
-   "published": "2026-11-29T10:37+00:00",
-   "summary": "",
-   "themes": [],
-   "official": false,
-   "first_seen": "2026-11-29T13:56+00:00",
-   "score": 5
-  },
-  {
-   "id": "ec320879af9eb279",
-   "title": "Les abonnés Netflix et Amazon au Royaume-Uni pourraient devoir payer la redevance BBC",
-   "link": "https://fr.investing.com/news/stock-market-news/les-abonnes-netflix-et-amazon-au-royaumeuni-pourraient-payer-la-redevance-bbc-3715050",
-   "source": "Investing.com France",
-   "sources": [
-    "Investing.com France"
-   ],
-   "published": "2026-11-29T10:27+00:00",
-   "summary": "",
-   "themes": [],
-   "official": false,
-   "first_seen": "2026-11-29T13:56+00:00",
-   "score": 5
-  },
-  {
-   "id": "f1f2c83312b8a79f",
-   "title": "« Démocratiser le mécénat, c’est permettre à un commerçant, à un cabinet d’avocats ou à une PME de soutenir un projet culturel qu’aucun ne financerait seul »",
-   "link": "https://www.lemonde.fr/idees/article/2026/11/29/democratiser-le-mecenat-c-est-permettre-a-un-commercant-a-un-cabinet-d-avocats-ou-a-une-pme-de-soutenir-un-projet-culturel-qu-aucun-ne-financerait-seul_6816330_3232.html",
-   "source": "Le Monde – Économie",
-   "sources": [
-    "Le Monde – Économie"
-   ],
-   "published": "2026-11-29T10:00+00:00",
-   "summary": "La proposition de Jean-Luc Mélenchon, à la tête de La France insoumise, de supprimer les avantages fiscaux attachés au mécénat culturel pénaliserait les associations, selon le consultant en politiques publiques Alexis Gibellini. Il plaide plutôt pour une mutualisation des dons par l’intermédiaire de fondations territoriales.",
-   "themes": [],
-   "official": false,
-   "first_seen": "2026-11-29T13:56+00:00",
-   "score": 5
-  },
-  {
-   "id": "cb7c361ae053a4c2",
-   "title": "« La classe d’actifs crédit est correctement valorisée »",
-   "link": "https://www.agefi.fr/news/economie-marches/la-classe-dactifs-credit-est-correctement-valorisee",
-   "source": "L'Agefi",
-   "sources": [
-    "L'Agefi"
-   ],
-   "published": "2026-11-29T09:50+00:00",
-   "summary": "Hervé Boiral, responsable gestion crédit chez Amundi",
-   "themes": [
-    "credit_sovereign"
-   ],
-   "official": false,
-   "first_seen": "2026-11-29T13:56+00:00",
-   "score": 25
-  },
-  {
-   "id": "89968f496ef54143",
-   "title": "Le Pakistan déploie des troupes en Arabie Saoudite face aux tensions régionales",
-   "link": "https://fr.investing.com/news/economy-news/le-pakistan-deploie-des-troupes-en-arabie-saoudite-face-aux-tensions-regionales-3715048",
-   "source": "Investing.com France",
-   "sources": [
-    "Investing.com France"
-   ],
-   "published": "2026-11-29T09:24+00:00",
-   "summary": "",
-   "themes": [],
-   "official": false,
-   "first_seen": "2026-11-29T13:56+00:00",
-   "score": 5
-  },
-  {
-   "id": "981dba9a03b2084c",
-   "title": "«Divers facteurs pourraient à nouveau soutenir l’euro à l’approche de l’été»",
-   "link": "https://www.agefi.fr/news/economie-marches/divers-facteurs-pourraient-a-nouveau-soutenir-leuro-a-lapproche-de-lete",
-   "source": "L'Agefi",
-   "sources": [
-    "L'Agefi"
-   ],
-   "published": "2026-11-29T09:00+00:00",
-   "summary": "Roberto Cobo Garcia, responsable stratégie devises chez BBVA.",
-   "themes": [
-    "fx_commodities"
-   ],
-   "official": false,
-   "first_seen": "2026-11-29T13:56+00:00",
-   "score": 20
-  },
-  {
-   "id": "b04ebc09d8f5c6d9",
-   "title": "Budget de la Sécurité sociale : près de 300 patrons appellent Emmanuel Macron à préserver l’intéressement des salariés",
-   "link": "https://www.lemonde.fr/economie-francaise/article/2026/11/29/budget-de-la-securite-sociale-pres-de-300-patrons-appellent-emmanuel-macron-a-preserver-l-interessement-des-salaries_6816324_1656968.html",
-   "source": "Le Monde – Économie",
-   "sources": [
-    "Le Monde – Économie"
-   ],
-   "published": "2026-11-29T08:30+00:00",
-   "summary": "En plein débat sur le budget de la Sécurité sociale pour 2027, ils demandent à Emmanuel Macron de faire retirer une mesure inscrite dans le texte qui réduirait les allègements de cotisations patronales sur les bas salaires.",
-   "themes": [
-    "macro_inflation"
-   ],
-   "official": false,
-   "first_seen": "2026-11-29T13:56+00:00",
-   "score": 20
-  },
-  {
-   "id": "18a1dfe015e5543f",
-   "title": "La Corée du Sud envisage de doubler son fonds de soutien boursier à 15 milliards $",
-   "link": "https://fr.investing.com/news/stock-market-news/la-coree-du-sud-envisage-de-doubler-son-fonds-de-soutien-boursier-a-20000-milliards-de-wons-3715043",
-   "source": "Investing.com France",
-   "sources": [
-    "Investing.com France"
-   ],
-   "published": "2026-11-29T07:31+00:00",
-   "summary": "",
-   "themes": [],
-   "official": false,
-   "first_seen": "2026-11-29T13:56+00:00",
-   "score": 5
-  },
-  {
-   "id": "df1620ad4c91f74d",
-   "title": "Avec la fin du cumul AAH-ASS, des personnes en situation de handicap vont perdre un tiers de leur allocation en 2027 : « J’ai peur d’atterrir dans la rue »",
-   "link": "https://www.lemonde.fr/societe/article/2026/11/29/avec-la-fin-du-cumul-aah-ass-des-personnes-en-situation-de-handicap-vont-perdre-un-tiers-de-leur-allocation-en-2027-j-ai-peur-d-atterrir-dans-la-rue_6816320_3224.html",
-   "source": "Le Monde – Économie",
-   "sources": [
-    "Le Monde – Économie"
-   ],
-   "published": "2026-11-29T07:00+00:00",
-   "summary": "Le cumul de l’allocation aux adultes handicapés et de l’allocation de solidarité spécifique va prendre fin après dix ans de dérogation, faisant perdre 600 euros par mois à près de 8 000 bénéficiaires, souvent âgés et éloignés de l’emploi.",
-   "themes": [],
-   "official": false,
-   "first_seen": "2026-11-29T13:56+00:00",
-   "score": 5
-  },
-  {
-   "id": "58ebb5fe78076b41",
-   "title": "AI disruption prompts US law firms to delay private equity deals",
-   "link": "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1",
-   "source": "Financial Times – Markets",
-   "sources": [
-    "Financial Times – Markets"
-   ],
-   "published": "2026-11-29T05:01+00:00",
-   "summary": "Investors seek assurance that firms will adapt to the technology with new billing practices",
-   "themes": [
-    "banks",
-    "equities"
-   ],
-   "official": false,
-   "first_seen": "2026-11-29T13:56+00:00",
-   "score": 22
-  },
-  {
-   "id": "9239e9b422882c4f",
-   "title": "UK housebuilders embark on share buyback spree",
-   "link": "https://www.ft.com/content/029a0a0c-0e96-41cc-b751-f40c74426203?syn-25a6b1a6=1",
-   "source": "Financial Times – Markets",
-   "sources": [
-    "Financial Times – Markets"
-   ],
-   "published": "2026-11-29T05:00+00:00",
-   "summary": "Sector hit hard by economic uncertainty, higher interest rates and lower consumer confidence",
-   "themes": [
-    "central_banks",
-    "equities"
-   ],
-   "official": false,
-   "first_seen": "2026-11-29T13:56+00:00",
-   "score": 47
-  },
-  {
-   "id": "f3fd19239f755b71",
-   "title": "Russian attacks on Ukraine’s steel plants prompt fears of ‘zombie cities’",
-   "link": "https://www.ft.com/content/f58be509-0b9a-48b2-abc3-afe88b876c6a",
-   "source": "Financial Times – Markets",
-   "sources": [
-    "Financial Times – Markets"
-   ],
-   "published": "2026-11-29T05:00+00:00",
-   "summary": "Bombings halt production in Ukraine for first time in the country’s post-Soviet history",
-   "themes": [],
-   "official": false,
-   "first_seen": "2026-11-29T13:56+00:00",
-   "score": 5
-  },
-  {
-   "id": "4ece9615ef6a76de",
-   "title": "Forget fintechs: it’s Victorian building societies driving UK competition",
-   "link": "https://www.ft.com/content/0c8b61ec-8b46-44b9-a521-ba34783f11b3?syn-25a6b1a6=1",
-   "source": "Financial Times – Markets",
-   "sources": [
-    "Financial Times – Markets"
-   ],
-   "published": "2026-11-29T05:00+00:00",
-   "summary": "It is not surprising that challengers have found it hard to catch up with big banks established generations before them",
-   "themes": [
-    "banks"
-   ],
-   "official": false,
-   "first_seen": "2026-11-29T13:56+00:00",
-   "score": 15
-  },
-  {
-   "id": "8c7da5d682bb865e",
-   "title": "Fraude sur Airbnb : enquête sur les milliers d’annonces illégales que la plateforme laisse prospérer",
-   "link": "https://www.lemonde.fr/societe/video/2026/11/29/fraude-sur-airbnb-enquete-sur-les-milliers-d-annonces-illegales-que-la-plateforme-laisse-prosperer_6816241_3224.html",
-   "source": "Le Monde – Économie",
-   "sources": [
-    "Le Monde – Économie"
-   ],
-   "published": "2026-11-29T05:00+00:00",
-   "summary": "Alors qu’une grave crise du logement touche la France, « Le Monde » a enquêté sur la fraude aux meublés touristiques, et dénombré pour la première fois les annonces illégales dans la capitale. Grâce à la complicité passive des plateformes de location, il est très facile de contourner la loi.",
-   "themes": [],
-   "official": false,
-   "first_seen": "2026-11-29T13:56+00:00",
-   "score": 5
-  },
-  {
-   "id": "1bc4d5664aec00ff",
-   "title": "Arnaques bancaires : à quelles conditions les victimes sont-elles remboursées ?",
-   "link": "https://www.lemonde.fr/argent/article/2026/11/29/arnaques-bancaires-a-quelles-conditions-les-victimes-sont-elles-remboursees_6816238_1657007.html",
-   "source": "Le Monde – Économie",
-   "sources": [
-    "Le Monde – Économie"
-   ],
-   "published": "2026-11-29T05:00+00:00",
-   "summary": "Fraude au président, aux faux investissements… la jurisprudence tente de s’adapter aux nouveaux modes opératoires des escrocs. Le remboursement dépend du statut de l’opération en cause.",
-   "themes": [],
-   "official": false,
-   "first_seen": "2026-11-29T13:56+00:00",
-   "score": 5
-  },
-  {
-   "id": "bb3a036fea06ecba",
-   "title": "Après le faux départ de Jensen Huang de Nvidia, la guerre des puces entre les Etats-Unis et la Chine se durcit",
-   "link": "https://www.lemonde.fr/economie/article/2026/11/29/apres-le-faux-depart-de-jensen-huang-de-nvidia-la-guerre-des-puces-entre-les-etats-unis-et-la-chine-se-durcit_6816220_3234.html",
-   "source": "Le Monde – Économie",
-   "sources": [
-    "Le Monde – Économie"
-   ],
-   "published": "2026-11-29T04:00+00:00",
-   "summary": "A la faveur de l’affaire Jensen Huang, le patron du géant des semi-conducteurs, l’administration Trump a restreint l’accès des entreprises chinoises aux puces américaines, notamment via l’Asie du Sud-Est. Une nouvelle étape dans une stratégie d’endiguement dont l’efficacité reste débattue à Washington.",
-   "themes": [],
-   "official": false,
-   "first_seen": "2026-11-29T13:56+00:00",
-   "score": 5
-  },
-  {
-   "id": "e0667fa89ba051dd",
-   "title": "Le ministre du commerce, Serge Papin, juge « inévitable » une hausse des prix des produits alimentaires",
-   "link": "https://www.lemonde.fr/economie/article/2026/11/28/le-ministre-du-commerce-serge-papin-juge-inevitable-une-hausse-des-prix-des-produits-alimentaires_6816151_3234.html",
-   "source": "Le Monde – Économie",
-   "sources": [
-    "Le Monde – Économie"
-   ],
-   "published": "2026-11-28T22:52+00:00",
-   "summary": "Les prix des denrées ont déjà progressé de 1,3 % sur un an en novembre, selon les données publiées vendredi par l’Insee. Cette augmentation s’explique notamment par la forte hausse des étiquettes sur les produits frais, qui ont bondi de 9,4 % par rapport à novembre 2025.",
-   "themes": [],
-   "official": false,
-   "first_seen": "2026-11-29T13:56+00:00",
-   "score": 5
-  },
-  {
-   "id": "a2baf74492b3e630",
-   "title": "I’m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?",
-   "link": "https://www.marketwatch.com/story/were-in-our-50s-and-terrified-of-a-market-crash-should-we-put-400-000-of-our-1-million-retirement-savings-into-an-annuity-1943f240?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "sources": [
-    "MarketWatch"
-   ],
-   "published": "2026-11-28T22:15+00:00",
-   "summary": "“We have a house worth $450,000. Our combined annual income is $125,000.”",
-   "themes": [],
-   "official": false,
-   "first_seen": "2026-11-29T13:56+00:00",
-   "score": 5
-  },
-  {
-   "id": "f6fa5fc5ef419b71",
-   "title": "The Russian billionaire with a secret stake in Tether",
-   "link": "https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?syn-25a6b1a6=1",
-   "source": "Financial Times – Markets",
-   "sources": [
-    "Financial Times – Markets"
-   ],
-   "published": "2026-11-28T17:00+00:00",
-   "summary": "Little-known venture capitalist Vitaly Bezrodnykh was an early investor in the private crypto giant",
-   "themes": [],
-   "official": false,
-   "first_seen": "2026-11-29T13:56+00:00",
-   "score": 5
-  },
-  {
-   "id": "8936e58d6f8f8b2f",
-   "title": "«La correction sur les actions a assaini les valorisations»",
-   "link": "https://www.agefi.fr/news/economie-marches/la-correction-sur-les-actions-a-assaini-les-valorisations",
-   "source": "L'Agefi",
-   "sources": [
-    "L'Agefi"
-   ],
-   "published": "2026-11-28T16:24+00:00",
-   "summary": "Louis Jambut, responsable de la gestion de portefeuilles Multi-Asset de Swiss Life Asset Managers France.",
-   "themes": [
-    "equities"
-   ],
-   "official": false,
-   "first_seen": "2026-11-29T13:56+00:00",
-   "score": 15
-  },
-  {
-   "id": "5b597e707ca7ba6d",
-   "title": "«Nous restons constructifs sur le marché américain à moyen terme»",
-   "link": "https://www.agefi.fr/news/economie-marches/nous-restons-constructifs-sur-le-marche-americain-a-moyen-terme",
-   "source": "L'Agefi",
-   "sources": [
-    "L'Agefi"
-   ],
-   "published": "2026-11-28T14:20+00:00",
-   "summary": "Stéphanie Faibis, directrice Gestions Actions & Convertibles, Groupama AM",
-   "themes": [],
-   "official": false,
-   "first_seen": "2026-11-29T13:56+00:00",
-   "score": 5
-  },
-  {
-   "id": "2b055c684cd8a8cc",
-   "title": "Argentina loses bid to halt Falklands oil drilling",
-   "link": "https://www.ft.com/content/b9308f74-c823-4144-83ce-7229836bbe59?syn-25a6b1a6=1",
-   "source": "Financial Times – Markets",
-   "sources": [
-    "Financial Times – Markets"
-   ],
-   "published": "2026-11-28T14:07+00:00",
-   "summary": "UN-backed court rejects Javier Milei’s attempt to stymie the islands’ nascent offshore oil industry",
-   "themes": [
-    "fx_commodities"
-   ],
-   "official": false,
-   "first_seen": "2026-11-29T13:56+00:00",
-   "score": 20
   }
  ]
 }
