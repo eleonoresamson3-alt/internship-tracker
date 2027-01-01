@@ -1,6 +1,140 @@
 {
  "days": [
   {
+   "date": "2027-01-01",
+   "generated_at": "2027-01-01T06:10:00Z",
+   "brief": [
+    "1er janvier : marchés fermés ; les chiffres ci-dessous datent des 29–30 décembre, veille de la dernière séance de 2026.",
+    "Pétrole : le FT indique que les prix montent alors que Donald Trump envisage de nouvelles frappes en Iran, sans décision finale ; Brent à 88,09 $ au 29 décembre (−2,2 %), donnée antérieure à cette information.",
+    "Cuivre : de nouveaux droits de douane américains font flamber les prix et les mineurs (MarketWatch).",
+    "Actions : S&P 500 à 7 331,44 (−0,84 %) et Nasdaq à 24 729,82 (−0,83 %) au 30 décembre ; le SMI suisse a gagné 14 % sur 2026 (L'Agefi).",
+    "France : le Conseil constitutionnel valide l'essentiel du budget 2027 ; OAT 10 ans à 4,751 % au 30 décembre. CAC 40, EuroStoxx 50, VSTOXX indisponibles."
+   ],
+   "articles": [
+    {
+     "title": "Pétrole : le FT signale une hausse alors que Trump envisage de nouvelles frappes sur l'Iran",
+     "theme": "fx_commodities",
+     "lead": "Le président américain pèse une action militaire sans avoir pris de décision finale.",
+     "what": "Selon le Financial Times, le pétrole monte alors que Donald Trump envisage de nouvelles frappes en Iran ; le président américain examine une action militaire mais n'a pas encore pris de décision finale. La source disponible ne chiffre pas la hausse. Côté marché, nos données donnent un Brent à 88,09 dollars au 29 décembre, en baisse de 2,24 % sur la séance et de 5,3 % sur une semaine, soit avant cette information.",
+     "why": "Le prix du pétrole intègre une prime de risque liée à l'offre dans le Golfe ; une menace de frappes peut la faire remonter avant tout acte, ce qui explique les réactions rapides du marché. La baisse récente du Brent, de 93,05 dollars au 22 décembre à 88,09 au 29, montre aussi que cette prime fluctue. Pour un candidat, il faut distinguer le prix observé des anticipations et raisonner en scénarios plutôt qu'en certitudes.",
+     "impact": "Matières premières : Brent à 88,09 dollars au 29 décembre ; le niveau actuel a pu changer. Taux : un pétrole plus cher nourrirait l'inflation, ce qui limite la baisse des taux courts ; €STR à 2,699 % au 30 décembre, US 10 ans à 5,07 % au 29. FX : EUR/USD à 1,0597 au 30 décembre (−0,61 %) ; le dollar tend à se renforcer en période de tension, sans que la source l'établisse. Actions : énergéticiens favorisés, transporteurs pénalisés. Volatilité : VIX à 15,55 au 29 décembre. Crédit et banques : effet indirect. Structurés : les sous-jacents pétrole offrent des coupons élevés avec un risque de barrière.",
+     "interview": {
+      "question": "Comment une menace géopolitique se traduit-elle dans le prix du pétrole avant tout événement réel ?",
+      "hints": [
+       "Distinguer prime de risque et perturbation effective de l'offre.",
+       "Parler de la volatilité implicite des options sur Brent.",
+       "Relier à la réaction des anticipations d'inflation."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Prime de risque",
+       "definition": "Supplément de prix exigé par le marché pour compenser un risque, ici d'interruption d'offre."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Oil rises as Trump considers new strikes on Iran",
+       "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
+       "source": "Financial Times"
+      }
+     ]
+    },
+    {
+     "title": "Cuivre : de nouveaux droits de douane américains font flamber les prix et portent les mineurs",
+     "theme": "fx_commodities",
+     "lead": "Les mineurs de cuivre progressent tandis que les secteurs sensibles, comme la construction résidentielle, reculent légèrement.",
+     "what": "Selon MarketWatch, les prix du cuivre flambent après la dernière action tarifaire de Donald Trump. Les mineurs ont progressé à l'annonce, tandis que les industries sensibles à la hausse, dont les constructeurs de logements, ont légèrement reculé. Investing.com indique que les mineurs de cuivre et la cybersécurité brillent en avant-Bourse lors de la dernière séance de 2026 et relaie un commentaire de BMO Capital, dont nous n'avons pas le contenu.",
+     "why": "Un droit de douane sur un métal industriel renchérit le coût des importations aux États-Unis, favorise les producteurs et alourdit les coûts des utilisateurs, comme le bâtiment. Le cuivre est suivi comme baromètre de l'activité. Ce lien est une lecture générale ; la source se limite aux réactions sectorielles. Pour un candidat, c'est un cas concret de transmission d'une mesure commerciale à des secteurs gagnants et perdants.",
+     "impact": "Matières premières : hausse du cuivre, sans niveau chiffré dans nos sources. Actions : mineurs en hausse, constructeurs en léger repli ; S&P 500 à 7 331,44 au 30 décembre (−0,84 %). Taux : des coûts plus élevés pourraient alimenter l'inflation, US 10 ans à 5,07 % au 29 décembre. FX : EUR/USD à 1,0597 au 30 décembre. Volatilité : VIX à 15,55 au 29 décembre. Crédit : les émetteurs de la construction subissent des coûts accrus. Banques : pas d'effet direct. Structurés : des produits indexés sur un panier de matières premières profiteraient d'une volatilité plus haute, avec un risque de barrière.",
+     "interview": {
+      "question": "Qui gagne et qui perd d'un droit de douane sur le cuivre ?",
+      "hints": [
+       "Distinguer producteurs domestiques et utilisateurs industriels.",
+       "Parler du prix mondial contre le prix local.",
+       "Mentionner l'effet sur l'inflation et les marges."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Droit de douane",
+       "definition": "Taxe sur les importations qui renchérit le produit sur le marché domestique."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Copper prices are surging. Here are the winners and losers from Trump's latest tariff action.",
+       "url": "https://www.marketwatch.com/story/copper-prices-are-surging-here-are-the-winners-and-losers-from-trumps-latest-tariff-action-0bbc7af1?mod=mw_rss_topstories",
+       "source": "MarketWatch"
+      }
+     ]
+    },
+    {
+     "title": "Actions suisses : le SMI gagne 14 % en 2026, porté par la rotation vers les valeurs défensives",
+     "theme": "equities",
+     "lead": "La Bourse suisse signe une deuxième bonne année, devant Wall Street, selon L'Agefi.",
+     "what": "L'Agefi écrit que la Bourse helvétique a réalisé une deuxième belle année, soutenue par la rotation vers les valeurs défensives et par le rebond du secteur pharmaceutique. L'indice SMI a progressé de 14 %, dépassant Wall Street. Le statut de valeur refuge, aidé par la force de la devise, lui offre de sérieux atouts pour 2027, selon le journal. La période de référence exacte de ces 14 % n'est pas précisée.",
+     "why": "Cette performance illustre la rotation des investisseurs vers les titres défensifs, un thème aussi relevé par le FT pour Wall Street. La force du franc est à double tranchant : elle soutient le statut refuge mais pèse sur les exportateurs, ce qui est une lecture générale. Pour un candidat, c'est un exemple de lien entre style défensif, devises et performance relative entre indices.",
+     "impact": "Actions : SMI +14 % sur 2026 selon L'Agefi, devant le S&P 500, dont nous n'avons pas de performance annuelle ; S&P 500 à 7 331,44 au 30 décembre. FX : EUR/USD à 1,0597 au 30 décembre ; un franc fort pèse sur les résultats convertis. Taux : OAT 10 ans à 4,751 % et Bund à 3,38 % au 30 décembre. Volatilité : VIX à 15,55 au 29 décembre. Crédit et banques : pas d'effet direct. Structurés : des autocalls sur le SMI, indice moins volatil, offrent des coupons plus faibles que sur des indices technologiques.",
+     "interview": {
+      "question": "Pourquoi une devise forte peut-elle soutenir un indice refuge mais pénaliser ses exportateurs ?",
+      "hints": [
+       "Distinguer statut refuge et résultats convertis.",
+       "Parler de la couverture de change.",
+       "Citer la rotation défensive comme facteur de performance."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Valeur refuge",
+       "definition": "Actif recherché en période d'incertitude pour sa stabilité relative."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Les actions suisses jouent les vedettes",
+       "url": "https://www.agefi.fr/news/economie-marches/les-actions-suisses-jouent-les-vedettes",
+       "source": "L'Agefi"
+      }
+     ]
+    },
+    {
+     "title": "France : le Conseil constitutionnel valide l'essentiel du budget 2027, et les banques revalorisent les salaires",
+     "theme": "credit_sovereign",
+     "lead": "Dernier obstacle franchi pour le budget ; les grandes banques accordent de substantielles hausses de rémunération.",
+     "what": "Selon L'Agefi, le Conseil constitutionnel a validé la quasi-totalité des mesures fiscales et sociales du budget 2027, n'écartant que quelques dispositions, dont la taxe dite lapin. Dans un autre article, L'Agefi rapporte que la quasi-totalité des grandes banques françaises ont accordé fin 2026 de substantielles hausses de rémunération, BNP Paribas, le Crédit Mutuel et la Société Générale se montrant particulièrement généreux. Les montants ne sont pas précisés.",
+     "why": "L'adoption définitive d'un budget réduit l'incertitude politique qui pèse sur la prime de risque de la dette française. L'écart OAT–Bund est un baromètre de cette prime. Le titre de L'Agefi sur les banques évoque une année 2027 « périlleuse » mais ne détaille pas les risques. Pour un candidat, les deux sujets se rejoignent dans la lecture des résultats bancaires : le coût de la main-d'œuvre pèse sur la rentabilité, que la conjoncture pourrait mettre à l'épreuve.",
+     "impact": "Taux : OAT 10 ans à 4,751 % au 30 décembre (−0,6 pb), Bund à 3,38 % ; écart d'environ 137 pb, calculé sur des dates proches. Crédit : un budget voté limite le risque de tension sur les spreads, sans garantie. Banques : des hausses de salaires alourdissent les coûts ; les marges dépendent de la pente des taux. Actions : CAC 40 indisponible, donc non chiffré. FX : EUR/USD à 1,0597 au 30 décembre. Volatilité : VIX à 15,55 au 29 décembre. Structurés : les taux élevés favorisent le capital protégé.",
+     "interview": {
+      "question": "Que signifie l'adoption définitive d'un budget pour la prime de risque de la dette française ?",
+      "hints": [
+       "Distinguer risque politique et risque budgétaire de fond.",
+       "Utiliser l'écart OAT–Bund comme indicateur.",
+       "Rappeler que la trajectoire du déficit reste déterminante."
+      ]
+     },
+     "glossary": [
+      {
+       "term": "Conseil constitutionnel",
+       "definition": "Institution française qui contrôle la conformité des lois à la Constitution."
+      }
+     ],
+     "sources": [
+      {
+       "title": "Le Conseil constitutionnel valide les grandes lignes du budget 2027",
+       "url": "https://www.agefi.fr/gestion-privee/actualites/le-conseil-constitutionnel-valide-les-grandes-lignes-du-budget-2027",
+       "source": "L'Agefi"
+      },
+      {
+       "title": "Les banques françaises gâtent leurs salariés à l'aube d'une périlleuse année 2027",
+       "url": "https://www.agefi.fr/news/banque-assurance/les-banques-francaises-gatent-leurs-salaries-a-laube-dune-perilleuse-annee-2027",
+       "source": "L'Agefi"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-31",
    "generated_at": "2026-12-31T06:10:00Z",
    "brief": [
@@ -4559,175 +4693,7 @@
      ]
     }
    ]
-  },
-  {
-   "date": "2026-12-01",
-   "generated_at": "2026-12-01T05:55:00+00:00",
-   "brief": [
-    "Inflation : l'indice des prix italien reste à 5,5 % sur un an en novembre, comme en octobre, alors que l'Allemagne passe de 2,8 % à 2,6 % ; Eurostat publie ce mardi les chiffres préliminaires pour la zone euro (L'Agefi).",
-    "Taux : le 10 ans français est à 4,651 % au 30 novembre (-9 points de base sur la séance, -27,9 sur un mois) contre 3,34 % pour le Bund, soit environ 131 points de base d'écart ; le taux de dépôt de la BCE reste à 2,5 %.",
-    "Actions : le FT parle d'un mois de novembre « meurtrissant » pour la tech américaine, qui rebondit en fin de mois ; le S&P 500 était à 7 297,49 au 27 novembre (+1,6 %), le VIX à 23,81 (-11,16 % sur la séance, +40,8 % sur un mois), le Nikkei à 60 070,75 au 30 novembre (+2,32 %). Les chiffres de l'emploi américain tombent vendredi, avant la Fed (8-9 décembre).",
-    "Change : l'EUR/USD recule de 0,57 % à 1,0894 au 30 novembre ; SocGen analyse la tension entre ventes de dollars des investisseurs étrangers et demande de dollars des intermédiaires non bancaires (L'Agefi).",
-    "Iran : le rial passe sous 3 millions pour un dollar, un plus bas historique selon le FT, et la filiale britannique de la banque Sepah s'effondre après les sanctions."
-   ],
-   "articles": [
-    {
-     "title": "Inflation : l'Italie reste à 5,5 %, l'Allemagne ralentit, la zone euro attendue mardi",
-     "theme": "macro_inflation",
-     "lead": "Des trajectoires divergentes dans la zone euro avant le chiffre préliminaire d'Eurostat et la BCE du 16-17 décembre.",
-     "what": "Selon L'Agefi, l'indice des prix à la consommation italien a atteint 5,5 % sur un an en novembre, comme en octobre, alors qu'il a diminué en Allemagne, de 2,8 % à 2,6 %. Eurostat doit publier mardi les chiffres préliminaires pour l'ensemble de la zone euro. Christine Lagarde a par ailleurs été entendue lundi par la commission des affaires économiques et monétaires du Parlement européen ; le contenu de son intervention n'est pas détaillé dans nos données. Le taux de dépôt de la BCE est à 2,5 % et l'€STR à 2,443 % au 27 novembre. Le 10 ans allemand est à 3,34 % au 30 novembre (-2 points de base sur la séance).",
-     "why": "La BCE fixe une politique unique pour des économies dont l'inflation diverge : un niveau de 5,5 % en Italie face à 2,6 % en Allemagne rend l'agrégat de la zone moins informatif. Le chiffre préliminaire de la zone, et surtout son inflation sous-jacente (hors énergie et alimentation), pèseront sur les anticipations pour la réunion du 16-17 décembre. Nos sources ne donnent ni la prévision de consensus, ni les composantes ; il n'est donc pas possible de dire si le chiffre sera une surprise.",
-     "impact": "Une inflation plus forte que prévu pousserait à la hausse les taux courts et réduirait les anticipations de baisse de taux de la BCE ; le contraire les soutiendrait. L'écart de rendement entre pays est un indicateur de la prime de risque : le 10 ans français est à 4,651 %, soit environ 131 points de base au-dessus du Bund. Pour les produits structurés en euros, des taux plus élevés augmentent le budget disponible pour acheter l'option d'une note à capital protégé, donc peuvent relever la participation offerte ; l'effet inverse joue en cas de baisse des taux. Les obligations indexées sur l'inflation européenne ont un intérêt accru quand les chiffres divergent entre pays.",
-     "interview": {
-      "question": "L'inflation italienne est à 5,5 % et l'allemande à 2,6 % : comment la BCE conduit-elle une politique unique, et quel impact sur les spreads souverains et les produits de taux ?",
-      "hints": [
-       "Inflation totale versus sous-jacente.",
-       "Pondérations par pays dans l'indice de la zone euro.",
-       "Spreads souverains et fragmentation.",
-       "Taux et budget d'option d'un produit à capital protégé."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "Inflation sous-jacente",
-       "definition": "Inflation hors composantes volatiles comme l'énergie et l'alimentation, suivie de près par les banques centrales."
-      }
-     ],
-     "sources": [
-      {
-       "title": "L'inflation augmente en Italie mais rebaisse en Allemagne",
-       "url": "https://www.agefi.fr/news/economie-marches/linflation-chauffe-pour-le-deuxieme-mois-de-suite-en-italie",
-       "source": "L'Agefi"
-      },
-      {
-       "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
-       "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
-       "source": "BCE"
-      }
-     ]
-    },
-    {
-     "title": "Fin d'un novembre difficile : rebond des valeurs technologiques et débat sur les valorisations",
-     "theme": "equities",
-     "lead": "Le marché termine le mois en hausse, mais les analystes divergent sur le caractère bon marché de la tech.",
-     "what": "Selon le FT, les valeurs technologiques américaines ont rebondi à la fin d'un mois marqué par des échanges volatils, alors que la conviction des investisseurs dans le « trade IA » est mise à l'épreuve. MarketWatch note que les actions viennent de connaître leur meilleure semaine de Thanksgiving depuis 2008, mais rappelle qu'en 2008 le S&P 500 avait chuté le lundi suivant ; il avertit aussi que les valeurs technologiques peuvent paraître bon marché parce que les analystes n'ont pas encore révisé leurs estimations à la baisse. Morgan Stanley recommande d'augmenter l'exposition aux cycliques de qualité et de sélectionner les bénéficiaires des dépenses d'investissement liées à l'IA. Le S&P 500 était à 7 297,49 au 27 novembre (+1,6 %, -5,77 % sur un mois), le VIX à 23,81 (-11,16 % sur la séance, +40,8 % sur un mois) ; le Nikkei est à 60 070,75 au 30 novembre.",
-     "why": "Le ratio cours/bénéfices d'une action est calculé sur des bénéfices anticipés : si les analystes n'ont pas encore abaissé leurs prévisions, le multiple apparent est trop bas. La valeur « bon marché » peut alors être un piège de valorisation. Un rebond de fin de mois, où des flux de rééquilibrage de portefeuilles jouent un rôle, ne dit rien de la tendance. Les avis de MarketWatch et de Morgan Stanley relèvent de l'opinion et ne constituent pas un conseil.",
-     "impact": "Un VIX à 23,81 reste élevé historiquement mais en baisse : la volatilité implicite des options sur indices diminue, ce qui réduit les coupons des autocalls nouvellement émis par rapport à la semaine dernière, à niveau de taux inchangé. La baisse de 33,7 % du VIX en une semaine illustre la sensibilité du pricing. Pour les produits worst-of sur titres technologiques, les corrélations restent élevées. Sur le crédit, un rebond des actions est généralement associé à des spreads stables, mais nos données ne contiennent pas de série de spreads.",
-     "interview": {
-      "question": "Les valeurs technologiques semblent bon marché après une correction : comment évaluer si c'est réel, et comment la baisse du VIX affecte-t-elle le prix d'un autocall ?",
-      "hints": [
-       "P/E sur bénéfices anticipés et révisions des analystes.",
-       "Volatilité implicite et coupon d'un autocall.",
-       "Corrélation d'un panier tech.",
-       "Biais de saisonnalité et de fin de mois."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "VIX",
-       "definition": "Indice de volatilité implicite à un mois des options sur le S&P 500."
-      }
-     ],
-     "sources": [
-      {
-       "title": "US tech stocks rise at end of bruising month",
-       "url": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
-       "source": "Financial Times"
-      },
-      {
-       "title": "Before buying cheap tech stocks, consider this warning sign",
-       "url": "https://www.marketwatch.com/story/before-buying-cheap-tech-stocks-consider-this-warning-sign-99e87a03?mod=mw_rss_topstories",
-       "source": "MarketWatch"
-      },
-      {
-       "title": "Stocks just had their best Thanksgiving week since 2008. Back then, the S&P 500 plunged on Cyber Monday.",
-       "url": "https://www.marketwatch.com/story/stocks-just-had-their-best-thanksgiving-week-since-2008-back-then-the-s-p-500-plunged-on-cyber-monday-ea623627?mod=mw_rss_topstories",
-       "source": "MarketWatch"
-      },
-      {
-       "title": "The next phase of the bull market is about to begin. Here's what to buy, according to Morgan Stanley's Mike Wilson.",
-       "url": "https://www.marketwatch.com/story/the-next-phase-of-the-bull-market-is-about-to-begin-heres-what-to-buy-according-to-morgan-stanleys-mike-wilson-59e032ac?mod=mw_rss_topstories",
-       "source": "MarketWatch"
-      }
-     ]
-    },
-    {
-     "title": "Le « sourire du dollar » se crispe : flux étrangers contre demande de dollars",
-     "theme": "fx_commodities",
-     "lead": "Selon SocGen, deux forces opposées déterminent l'évolution du dollar, alors que l'EUR/USD recule.",
-     "what": "Dans L'Agefi, Michala Marcussen, cheffe économiste de Société Générale, explique que la matérialisation du « sourire du dollar » dépend de l'équilibre entre deux forces : les ventes de dollars liées au désengagement des investisseurs étrangers des actifs américains, et la demande de dollars générée par les passifs en dollars des intermédiaires financiers non bancaires. Une autre chronique de L'Agefi (DeftHedge) traite de l'effet du protectionnisme américain sur le marché des changes ; son contenu n'est pas détaillé. L'EUR/USD est à 1,0894 au 30 novembre (-0,57 % sur la séance, -2,49 % sur un mois).",
-     "why": "Le « sourire du dollar » décrit un dollar qui se renforce à la fois en période de crise (valeur refuge) et en période de forte croissance américaine, et faiblit entre les deux. Les intermédiaires non bancaires, comme les fonds ou les assureurs, ont des engagements en dollars qu'ils doivent financer, ce qui crée une demande structurelle de dollars, notamment via les swaps de change. À l'inverse, des investisseurs étrangers qui réduisent leurs actifs américains vendent des dollars. Lequel l'emporte reste incertain.",
-     "impact": "Un dollar plus fort pèse sur l'EUR/USD et sur les résultats traduits en euros des entreprises européennes exposées aux États-Unis, mais aide leurs exportations. Pour les investisseurs européens détenant des actifs américains non couverts, la variation du change s'ajoute au rendement ; la couverture a un coût lié à l'écart de taux entre les deux zones, ce qui compte pour la jambe obligataire des produits structurés. La volatilité implicite des options de change influence le coût des produits multi-devises.",
-     "interview": {
-      "question": "Qu'est-ce que le « sourire du dollar » et quels flux déterminent aujourd'hui l'évolution de l'EUR/USD ?",
-      "hints": [
-       "Dollar valeur refuge versus dollar de croissance.",
-       "Demande de dollars des intermédiaires non bancaires et swaps.",
-       "Coût de la couverture de change et écart de taux.",
-       "Effet sur les résultats des entreprises européennes."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "Sourire du dollar",
-       "definition": "Hypothèse selon laquelle le dollar se renforce lors des fortes crises et des phases de forte croissance américaine, et s'affaiblit dans les situations intermédiaires."
-      }
-     ],
-     "sources": [
-      {
-       "title": "Quand le sourire du dollar se crispe",
-       "url": "https://www.agefi.fr/news/economie-marches/quand-le-sourire-du-dollar-se-crispe",
-       "source": "L'Agefi"
-      },
-      {
-       "title": "Le protectionnisme américain rebat les cartes du marché des changes",
-       "url": "https://www.agefi.fr/cash-risk/actualites/le-protectionnisme-americain-rebat-les-cartes-du-marche-des-changes",
-       "source": "L'Agefi"
-      }
-     ]
-    },
-    {
-     "title": "Iran : le rial à un plus bas historique et la filiale britannique de Bank Sepah s'effondre",
-     "theme": "banks",
-     "lead": "Les sanctions américaines pèsent sur la monnaie iranienne et sur les canaux bancaires du pays.",
-     "what": "Selon le FT, le rial iranien est passé sous la barre de 3 millions pour un dollar, un plus bas historique, alors qu'un blocus américain porte les difficultés économiques à des niveaux historiques. Le FT rapporte aussi que la filiale britannique de Bank Sepah, banque détenue par l'État iranien, s'est effondrée après avoir été frappée par des sanctions ; la banque sert les forces armées iraniennes ainsi que le public. La Bank of England a publié une déclaration sur Bank Sepah International Plc ; son contenu n'est pas détaillé dans nos données. Les mécanismes de la faillite ne sont pas précisés dans les résumés.",
-     "why": "Une monnaie qui perd autant de valeur renchérit les importations et alimente l'inflation, et pousse les ménages vers des actifs refuges. Une filiale bancaire placée en difficulté dans un pays tiers pose des questions de résolution : protection des déposants, rôle du régulateur, gestion des actifs. Les sanctions rendent les banques étrangères très prudentes dans leurs relations avec les établissements concernés, ce qui constitue un risque de conformité pour elles.",
-     "impact": "L'effet direct sur les marchés développés est limité, l'Iran étant peu intégré aux marchés financiers mondiaux ; le risque est plutôt géopolitique, via le pétrole (le Brent était à 91,8 dollars au 24 novembre, donnée ancienne) et le détroit d'Ormuz évoqué samedi par le FT. Pour les banques, le sujet est la conformité aux sanctions et le risque de contrepartie. Pour les produits structurés, une escalade accroîtrait la volatilité implicite et la corrélation entre actifs risqués, ce qui est une hypothèse et non une observation.",
-     "interview": {
-      "question": "Comment les sanctions financières affectent-elles une banque étrangère et la monnaie du pays visé, et quels risques de conformité en découlent pour les banques internationales ?",
-      "hints": [
-       "Accès au dollar et aux systèmes de paiement.",
-       "Résolution d'une filiale étrangère et garantie des dépôts.",
-       "Dépréciation de change et inflation.",
-       "Obligations de conformité (KYC, sanctions)."
-      ]
-     },
-     "glossary": [
-      {
-       "term": "Résolution bancaire",
-       "definition": "Procédure encadrée par une autorité pour gérer la défaillance d'une banque en limitant l'impact sur les déposants et le système."
-      }
-     ],
-     "sources": [
-      {
-       "title": "Iran's currency falls to record low",
-       "url": "https://www.ft.com/content/ec74a5d7-9f38-4332-9ce8-9df6cebfbd96?syn-25a6b1a6=1",
-       "source": "Financial Times"
-      },
-      {
-       "title": "UK arm of Iran's Bank Sepah collapses after being hit by sanctions",
-       "url": "https://www.ft.com/content/2b010518-3995-462e-833e-642a52798292?syn-25a6b1a6=1",
-       "source": "Financial Times"
-      },
-      {
-       "title": "Bank of England statement: Bank Sepah International Plc",
-       "url": "https://www.bankofengland.co.uk/news/2026/november/boe-statement-bank-sepah-international-plc",
-       "source": "Bank of England"
-      }
-     ]
-    }
-   ]
   }
  ],
- "updated_at": "2026-12-31T06:10:00Z"
+ "updated_at": "2027-01-01T06:10:00Z"
 }
