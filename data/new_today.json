@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-30T11:55:03+00:00",
- "date": "2026-12-30",
+ "generated_at": "2026-12-31T12:22:26+00:00",
+ "date": "2026-12-31",
  "jobs": [
   {
-   "id": "engineers-gate-eb4233193cdf",
-   "employer": "Engineers Gate",
-   "employer_type": "hedge_fund",
-   "platform": "greenhouse",
-   "title": "Quantitative Researcher Intern",
-   "location": "New York; New York, NY, United States",
+   "id": "bmo-capital-markets-d84dc4760120",
+   "employer": "BMO Capital Markets",
+   "employer_type": "intl_bank",
+   "platform": "phenom",
+   "title": "Enterprise Risk Management, Summer 2027 (Co-op/Internship) - 10 Weeks",
+   "location": "Chicago, IL 60603, United States of America",
    "countries": [
     "US"
    ],
@@ -16,32 +16,65 @@
     "United States"
    ],
    "region": "Rest of world",
-   "family": "Pricing / Quant",
-   "role_level": "high",
-   "score": 50,
+   "family": "Risk",
+   "role_level": "low",
+   "score": 22,
    "score_breakdown": {
-    "role": 50,
+    "role": 10,
     "geo": 0,
     "city": 0,
-    "timing": 0
+    "timing": 12
    },
-   "timing": "unknown",
-   "start": "",
+   "timing": "summer",
+   "start": "2027",
    "deadline": "",
    "deadline_source": "",
-   "url": "https://job-boards.greenhouse.io/engineersgate/jobs/8521152",
+   "url": "https://jobs.bmo.com/us/en/job/R260032865",
    "posted_at": "2026-12-29",
-   "first_seen": "2026-12-30",
-   "last_seen": "2026-12-30",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
    "active": true
   },
   {
-   "id": "macquarie-2f26402b09b8",
-   "employer": "Macquarie",
+   "id": "bmo-capital-markets-dda732edd465",
+   "employer": "BMO Capital Markets",
    "employer_type": "intl_bank",
-   "platform": "generic",
-   "title": "Equities Data Analytics Intern – Client Strategy",
-   "location": "",
+   "platform": "phenom",
+   "title": "Risk Analyst, Summer 2027 (Co-op/Internship) - 10 Weeks",
+   "location": "Chicago, IL 60603, United States of America",
+   "countries": [
+    "US"
+   ],
+   "country_names": [
+    "United States"
+   ],
+   "region": "Rest of world",
+   "family": "Risk",
+   "role_level": "low",
+   "score": 22,
+   "score_breakdown": {
+    "role": 10,
+    "geo": 0,
+    "city": 0,
+    "timing": 12
+   },
+   "timing": "summer",
+   "start": "2027",
+   "deadline": "",
+   "deadline_source": "",
+   "url": "https://jobs.bmo.com/us/en/job/R260032864",
+   "posted_at": "2026-12-29",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "active": true
+  },
+  {
+   "id": "state-street-1552fe1ae5bf",
+   "employer": "State Street",
+   "employer_type": "intl_bank",
+   "platform": "workday",
+   "title": "Sales Enablement- Summer internship - CRD",
+   "location": "Burlington Massachusetts",
    "countries": [
     "US"
    ],
@@ -51,21 +84,21 @@
    "region": "Rest of world",
    "family": "Markets (other)",
    "role_level": "low",
-   "score": 10,
+   "score": 22,
    "score_breakdown": {
     "role": 10,
     "geo": 0,
     "city": 0,
-    "timing": 0
+    "timing": 12
    },
-   "timing": "unknown",
+   "timing": "summer",
    "start": "",
    "deadline": "",
    "deadline_source": "",
-   "url": "https://recruitment.macquarie.com/en_US/careers/JobDetail?jobId=25741",
-   "posted_at": "",
-   "first_seen": "2026-12-30",
-   "last_seen": "2026-12-30",
+   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Burlington-Massachusetts/Sales-Enablement--Summer-internship---CRD_R-802510",
+   "posted_at": "2026-12-17",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
    "active": true
   }
  ]
