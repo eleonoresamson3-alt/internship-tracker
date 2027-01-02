@@ -1,6 +1,17 @@
 {
- "generated_at": "2026-12-31T12:30:41+00:00",
- "errors": [],
+ "generated_at": "2027-01-01T12:59:42+00:00",
+ "errors": [
+  {
+   "source": "BRI",
+   "url": "https://www.bis.org/doclist/all_pressrels.rss",
+   "error": "stale feed: newest item published 2026-12-18"
+  },
+  {
+   "source": "AMF",
+   "url": "https://www.amf-france.org/fr/flux-rss/display/23",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.amf-france.org/fr/flux-rss/display/23"
+  }
+ ],
  "stats": [
   {
    "source": "BCE",
@@ -33,46 +44,40 @@
    "oldest": "2026-11-10T00:00+00:00"
   },
   {
-   "source": "AMF",
-   "items": 0,
-   "newest": "",
-   "oldest": ""
-  },
-  {
    "source": "L'Agefi",
    "items": 250,
-   "newest": "2026-12-31T10:28+00:00",
-   "oldest": "2026-12-17T00:30+00:00"
+   "newest": "2027-01-01T08:00+00:00",
+   "oldest": "2026-12-17T01:30+00:00"
   },
   {
    "source": "Financial Times – Markets",
    "items": 25,
-   "newest": "2026-12-31T12:02+00:00",
-   "oldest": "2026-12-29T14:00+00:00"
+   "newest": "2027-01-01T02:55+00:00",
+   "oldest": "2026-12-30T01:36+00:00"
   },
   {
    "source": "Financial Times – Global economy",
    "items": 25,
-   "newest": "2026-12-31T11:00+00:00",
-   "oldest": "2026-12-27T23:35+00:00"
+   "newest": "2027-01-01T11:00+00:00",
+   "oldest": "2026-12-29T05:30+00:00"
   },
   {
    "source": "MarketWatch",
    "items": 10,
-   "newest": "2026-12-31T12:15+00:00",
-   "oldest": "2026-12-31T02:00+00:00"
+   "newest": "2027-01-01T12:16+00:00",
+   "oldest": "2026-12-31T18:01+00:00"
   },
   {
    "source": "Investing.com France",
    "items": 10,
-   "newest": "2026-12-31T12:17+00:00",
-   "oldest": "2026-12-31T11:52+00:00"
+   "newest": "2027-01-01T11:11+00:00",
+   "oldest": "2027-01-01T04:11+00:00"
   },
   {
    "source": "Le Monde – Économie",
    "items": 20,
-   "newest": "2026-12-31T11:13+00:00",
-   "oldest": "2026-12-30T05:55+00:00"
+   "newest": "2027-01-01T12:30+00:00",
+   "oldest": "2026-12-31T11:00+00:00"
   }
  ]
 }
